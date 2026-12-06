@@ -149,6 +149,7 @@ export const DEVICE_FIELD = [
   "owner_id",
   // "owner_type",
   "is_active",
+  "notifications",
   "created_at",
   "updated_at"
 ];

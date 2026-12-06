@@ -2,6 +2,7 @@
  * @file Validation schemas for hardware device routes.
  */
 import Joi from 'joi';
+import { NOTIFICATIONS } from '../constants';
 
 export const device = {
   getDeviceList: {
@@ -39,6 +40,7 @@ export const device = {
       sim_number: Joi.string().trim().optional().allow('', null),
       owner_id: Joi.number().integer().positive().optional().allow(null),
       owner_type: Joi.string().valid('USER', 'DISTRIBUTOR', 'ADMIN').optional().allow(null),
+      notifications: Joi.object().keys(NOTIFICATIONS).optional().allow(null),
       is_active: Joi.boolean().optional()
     }
   },

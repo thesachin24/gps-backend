@@ -3,6 +3,7 @@ import sequelize from "./index";
 import DeviceAssetMap from "./deviceAssetMap";
 import DeviceState from "./deviceState";
 import Order from "./order";
+import { NOTIFICATIONS } from "../constants";
 
 const Device = sequelize.define(
   "devices",
@@ -54,6 +55,11 @@ const Device = sequelize.define(
       type: Sequelize.BOOLEAN, 
       defaultValue: true,
       allowNull: false,
+    },
+    notifications: {
+      allowNull: true,
+      type: Sequelize.JSONB,
+      defaultValue: NOTIFICATIONS
     },
     created_at: {
       allowNull: false,

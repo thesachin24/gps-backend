@@ -260,6 +260,20 @@ export const saveHeartbeat = async ({ deviceId, parsed }) => {
     if(ignitionOn != ignitionState) {
        //Notify User
       //  console.log(ignitionOn, deviceState.ignition)
+
+    // IGNITION Notification Logic--------------------------------------------------
+    let sendIgnitionNotification = false;
+    //Check if notification is enabled for ignition state started
+    if(device.notifications['IGNITION_ON'] && ignitionOn) { 
+      sendIgnitionNotification = true;
+    }
+
+    //Check if notification is enabled for ignition state stopped
+    if(device.notifications['IGNITION_OFF'] && !ignitionOn) {
+      sendIgnitionNotification = true;
+    }
+
+    if(sendIgnitionNotification) {
     void _notify(NOTIFY.IGNITION_STATE_CHANGED, device.owner_id, {
       device_name: device.device_name,
       ignition_state: ignitionOn ? 'Started' : 'Stopped',
@@ -267,6 +281,8 @@ export const saveHeartbeat = async ({ deviceId, parsed }) => {
       time: formatDateTime(new Date(), 'time'),
       device_id: device.id
     });
+    }
+    // IGNITION Notification Logic--------------------------------------------------
     
     // Create event for ignition state changed
     await createEvent({
@@ -320,6 +336,10 @@ const _emitDeviceEvent = async ({ type, device, asset, telemetryPayload, metadat
     notifyType = NOTIFY.DEVICE_ALARM;
   }
   if (!notifyType) return;
+  
+  //Notification Logic--------------------------------------------------
+  //Check if notification is enabled for the event
+  if(device.notifications[type]){
   void _notify(notifyType, device.owner_id, {
     device_name: device.device_name,
     type: type,
@@ -329,6 +349,8 @@ const _emitDeviceEvent = async ({ type, device, asset, telemetryPayload, metadat
     time: formatDateTime(new Date(), 'time'),
     device_id: device.id
   });
+  }
+  //End of Notification Logic--------------------------------------------------
 
   logger.info(`Event emitted: deviceId=${device.id} type=${type}`);
 };

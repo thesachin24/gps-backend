@@ -107,6 +107,14 @@ export const FORCE_UPDATE = {
   MIN_VERSION: 1.5
 }
 
+export const NOTIFICATIONS = Object.freeze({
+  IGNITION_ON: true,
+  IGNITION_OFF: true,
+  OVERSPEED: true,
+  GEOFENCE_ENTER: true,
+  GEOFENCE_EXIT: true,
+})
+
 export const MOBILE = 'phone';
 
 
