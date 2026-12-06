@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "title": "Acceptance of Terms",
+    "content": "By selecting \"I Agree\", you confirm that you have read and accepted these Terms of Use. If you do not agree, you must not use Tracker Pilot or its associated GPS tracking services."
+  },
+  {
+    "id": 2,
+    "title": "Permitted Use",
+    "content": "Tracker Pilot provides GPS-based vehicle and asset tracking services, including location monitoring, trip history, speed information, device status and related features. You agree to use these services only for lawful purposes and in accordance with applicable laws."
+  },
+  {
+    "id": 3,
+    "title": "User Responsibility and Authorization",
+    "content": "You confirm that you own the vehicle or asset being tracked or have the necessary legal authority and permissions to track it. You are responsible for obtaining required consent, providing legally required notices and ensuring that your tracking activities comply with applicable laws. The Company does not independently verify the legal authorization for every tracking activity."
+  },
+  {
+    "id": 4,
+    "title": "Prohibited Activities",
+    "content": "You must not use the App or GPS device for stalking, harassment, intimidation, unauthorized surveillance, tracking without required legal authority or consent, theft, fraud, blackmail or facilitating any criminal or unlawful activity. You must immediately stop any tracking activity that you know or reasonably suspect is unauthorized or unlawful."
+  },
+  {
+    "id": 5,
+    "title": "GPS Accuracy and Service Limitations",
+    "content": "GPS locations, speed readings, trip history, alerts and device status may be delayed, inaccurate, incomplete or unavailable due to weak GPS signals, network interruptions, power loss, device issues or technical failures. The Company does not guarantee uninterrupted tracking, vehicle recovery, theft prevention or emergency response. Do not rely on the App as the sole means of ensuring personal or vehicle safety."
+  },
+  {
+    "id": 6,
+    "title": "Account Security and Device Usage",
+    "content": "You are responsible for protecting your account credentials and preventing unauthorized access. You must not tamper with the device, misuse tracking information or permit unauthorized access. You must notify the Company if you suspect account misuse or unauthorized access."
+  },
+  {
+    "id": 7,
+    "title": "Suspension and Termination",
+    "content": "To the extent permitted by law, the Company may restrict, suspend or terminate access where it reasonably suspects unlawful tracking, fraud, misuse, a material breach of these Terms or a legal requirement. The Company may investigate credible complaints and cooperate with competent authorities as required or permitted by law."
+  },
+  {
+    "id": 8,
+    "title": "Limitation of Liability",
+    "content": "To the maximum extent permitted by applicable law, the Company shall not be liable for losses arising from unlawful activities independently undertaken by users or GPS and network limitations beyond its reasonable control. Nothing in these Terms excludes or limits liability that cannot lawfully be excluded or limited."
+  },
+  {
+    "id": 9,
+    "title": "Indemnification",
+    "content": "To the extent permitted by law, you agree to indemnify the Company against third-party claims, losses and reasonable legal expenses arising directly from your unlawful tracking, misuse of the App, fraud or material breach of these Terms, to the extent attributable to your conduct."
+  },
+  {
+    "id": 10,
+    "title": "Privacy and Data Protection",
+    "content": "The Company may process account information, device identifiers, location data and tracking records to provide and secure its services in accordance with applicable law and its Privacy Policy. The Privacy Policy explains data collection, use, sharing, retention and applicable rights. Any separately required consent will be obtained as required by law."
+  },
+  {
+    "id": 11,
+    "title": "Changes and Governing Law",
+    "content": "The Company may update these Terms and provide notice or obtain renewed acceptance where required by law. These Terms are governed by the laws of India, subject to applicable mandatory legal requirements and the jurisdiction of competent courts."
+  },
+  {
+    "id": 12,
+    "title": "User Declaration",
+    "content": "By accepting these Terms, you confirm that you have read and understood them, have the necessary authority to track the relevant vehicle or asset, will not use the App for unlawful activities, and understand that misuse may result in account suspension, reporting to competent authorities where appropriate, and legal consequences under applicable law."
+  }
+]

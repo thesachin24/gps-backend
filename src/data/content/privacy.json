@@ -1,0 +1,246 @@
+{
+  "title": "Privacy Policy",
+  "lastUpdated": "November 13, 2026",
+  "introduction": [
+    "Tracker Pilot (“we”, “our”, or “us”) respects your privacy. This Privacy Policy explains how we collect, use, store, and protect information when you use the Tracker Pilot mobile application, website, GPS tracking devices, and related services.",
+    "By using Tracker Pilot, you acknowledge this Privacy Policy. Where consent is required by law, we will obtain it separately."
+  ],
+  "sections": [
+    {
+      "id": 1,
+      "title": "Information We Collect",
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "Depending on the features you use, we may collect the following information:"
+        },
+        {
+          "type": "subheading",
+          "text": "Account Information"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Name, phone number, email address, and account details.",
+            "Login and authentication information."
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "Location and Tracking Information"
+        },
+        {
+          "type": "list",
+          "items": [
+            "GPS coordinates, vehicle location, speed, direction, and movement history.",
+            "Device status, such as ignition, connectivity, and other supported tracking indicators.",
+            "Location timestamps and tracking records."
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "Device and Technical Information"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Device identifiers, GPS tracker identifiers, mobile device information, app version, IP address, and diagnostic logs where applicable."
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "Support and Communication Information"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Information you provide when contacting customer support or reporting a problem."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "We collect only the information reasonably necessary to provide, maintain, secure, and improve our services, subject to applicable law."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "How We Use Your Information",
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "We may use your information to:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Display live vehicle locations and tracking history.",
+            "Provide vehicle status updates and supported alerts.",
+            "Register and manage accounts and connected devices.",
+            "Maintain subscriptions and provide customer support.",
+            "Diagnose technical problems, improve performance, and protect against fraud or unauthorised access.",
+            "Meet legal obligations and respond to lawful requests."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "We do not use location information for purposes unrelated to our services unless permitted by law or supported by the required consent."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "Location Permissions",
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "Tracker Pilot may request location permission or access location information through a connected GPS tracking device, depending on the features you use."
+        },
+        {
+          "type": "paragraph",
+          "text": "Some tracking features may require background location access or location updates while the app is not open. You can manage mobile app permissions through your device settings. Disabling relevant permissions or disconnecting a tracker may affect certain features."
+        },
+        {
+          "type": "paragraph",
+          "text": "Only track vehicles, assets, or individuals where you have the legal authority and any required consent. Do not use Tracker Pilot to secretly or unlawfully monitor another person."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "Sharing of Information",
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "We do not sell your personal information to third parties."
+        },
+        {
+          "type": "paragraph",
+          "text": "We may share relevant information:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "With service providers that support hosting, connectivity, notifications, maps, payments, or technical operations.",
+            "With people you authorise to access your account or tracking devices.",
+            "When required by law, a court, or a lawful government request.",
+            "When reasonably necessary to investigate fraud, protect users, or secure our services."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Service providers should receive only the information needed for their assigned functions and be subject to appropriate contractual or legal safeguards."
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "Data Storage and Retention",
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "We retain information for as long as reasonably necessary to provide the services, maintain account and tracking records, meet legal obligations, resolve disputes, and protect our legitimate interests."
+        },
+        {
+          "type": "paragraph",
+          "text": "Retention periods may vary depending on the type of information, your subscription, device activity, and legal requirements. We may delete or anonymise information when it is no longer required, subject to applicable law."
+        },
+        {
+          "type": "notice",
+          "text": "Important: Before publishing, confirm and specify retention periods for GPS history, inactive devices, and closed accounts."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "Data Security",
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "We use reasonable technical and organisational measures designed to protect information against unauthorised access, loss, misuse, alteration, or disclosure."
+        },
+        {
+          "type": "paragraph",
+          "text": "However, no internet-based service, wireless network, or electronic storage system can be guaranteed completely secure. You are responsible for keeping your login credentials confidential and notifying us if you suspect unauthorised access."
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "Your Privacy Rights",
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "Subject to applicable law, you may be able to:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Request access to or correction of your personal information.",
+            "Request deletion of information that we are not legally required or otherwise permitted to retain.",
+            "Withdraw consent where processing is based on consent.",
+            "Raise a privacy complaint or grievance."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "To make a request, contact us using the details in Section 10. We may need to verify your identity before processing the request."
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "Third-Party Services",
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "Tracker Pilot may rely on third-party services such as mapping providers, mobile platforms, messaging services, and payment providers. These services may process information under their own privacy policies and terms."
+        },
+        {
+          "type": "paragraph",
+          "text": "We encourage you to review the relevant third-party policies. Our handling of information remains subject to applicable law."
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "Children’s Privacy and Policy Updates",
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "Tracker Pilot is not intended for use by children without any legally required authorisation or supervision. We do not knowingly collect children's personal information in violation of applicable law."
+        },
+        {
+          "type": "paragraph",
+          "text": "We may update this Privacy Policy when our services, practices, or legal obligations change. We will publish the revised policy with an updated date and provide notice where required by law. Material changes will be handled in accordance with applicable consent and notification requirements."
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "Contact and Grievances",
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "For privacy questions, data requests, or complaints, contact:"
+        },
+        {
+          "type": "contact",
+          "details": {
+            "company": "Tracker Pilot",
+            "website": "https://trackerpilot.com",
+            "email": "[Insert Official Privacy/Support Email]"
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": "We will handle privacy requests and grievances in accordance with applicable law."
+        }
+      ]
+    }
+  ],
+  "bottomNotice": {
+    "title": "Your privacy is important to us",
+    "content": "For questions about your personal information or GPS tracking data, please contact the Tracker Pilot team using the official contact details provided above."
+  }
+}

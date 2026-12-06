@@ -1,0 +1,175 @@
+
+[
+    {
+      "id": 1,
+      "category": "Subscription & Account",
+      "questions": [
+        {
+          "id": 1,
+          "q": "What are SIM card fees and management charges?",
+          "a": "SIM card fees and management charges may cover mobile network connectivity, data usage, server infrastructure, location-data processing, and backend support required to operate Tracker Pilot. Applicable charges depend on your device and subscription plan."
+        },
+        {
+          "id": 2,
+          "q": "How can I check my subscription validity?",
+          "a": "Open the subscription or account section of the Tracker Pilot application, if available. If you cannot find your plan details, contact customer support."
+        },
+        {
+          "id": 3,
+          "q": "Can I track multiple vehicles?",
+          "a": "Multiple-vehicle tracking depends on your account permissions, registered devices, and subscription plan. Check your plan details or contact support for confirmation."
+        },
+        {
+          "id": 4,
+          "q": "How can I change my vehicle details or registration number?",
+          "a": "Open the relevant vehicle or device details section in Tracker Pilot, if editing is supported, and update the information. If the option is unavailable, contact support for assistance."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "category": "GPS Tracking & Connectivity",
+      "questions": [
+        {
+          "id": 5,
+          "q": "Will Tracker Pilot work in remote areas of India?",
+          "a": "Tracker Pilot can work wherever the tracking device receives compatible mobile network coverage and a usable GPS signal. Coverage varies by location and network operator. Check network availability in your area before installation."
+        },
+        {
+          "id": 6,
+          "q": "Does Tracker Pilot require an internet connection?",
+          "a": "Yes. Your mobile phone needs internet access to view tracking information from our servers. The GPS tracker generally needs mobile network connectivity to transmit location and status updates."
+        },
+        {
+          "id": 7,
+          "q": "Why is my vehicle's location not updating?",
+          "a": "The tracker may have a weak GPS signal, poor mobile network coverage, an interrupted power supply, or a device configuration issue.",
+          "steps": [
+            "Move the vehicle to an open area away from basements, tunnels, and tall buildings.",
+            "Check whether the tracker has power and is properly connected.",
+            "Check the device's network and GPS status in the app, if available.",
+            "If the problem continues, contact Tracker Pilot support."
+          ]
+        },
+        {
+          "id": 8,
+          "q": "Why is my vehicle showing an incorrect location?",
+          "a": "GPS signals may be affected by buildings, covered parking, tunnels, and poor satellite reception. Wait for the device to obtain a reliable GPS fix and check the location again. If the issue persists in an open area, contact support."
+        },
+        {
+          "id": 9,
+          "q": "Why does my GPS show no fix?",
+          "a": "The tracker may be indoors, underground, surrounded by obstructions, or unable to receive sufficient satellite signals. Move the vehicle to an open area and allow time for the tracker to acquire GPS signals. If it still cannot obtain a GPS fix, contact support for further diagnosis."
+        },
+        {
+          "id": 10,
+          "q": "Why is my device showing offline or unreachable?",
+          "a": "This can happen when the tracker loses mobile network coverage, has no power, has a SIM or connectivity issue, or experiences a hardware or configuration problem. Check the power connection and network conditions. If the device remains offline, contact support."
+        },
+        {
+          "id": 11,
+          "q": "Why is my device not sending any data?",
+          "a": "Common causes include:",
+          "steps": [
+            "Weak or unavailable mobile network coverage.",
+            "No usable GPS signal.",
+            "Power supply or wiring problems.",
+            "SIM card or device configuration issues.",
+            "A possible hardware fault."
+          ],
+          "note": "Check the device status and installation. If the problem persists, our support team can help identify the cause."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "category": "Trips & Reports",
+      "questions": [
+        {
+          "id": 12,
+          "q": "Why is my recorded route or distance incorrect?",
+          "a": "Route and distance calculations depend on the GPS coordinates received by the tracker. Signal interruptions, inaccurate coordinates, and gaps between location updates may affect the recorded route or distance. If the problem continues, share the affected time period and device details with support."
+        },
+        {
+          "id": 13,
+          "q": "Why can't I see my vehicle's trip or location history?",
+          "a": "History may not be available if the tracker did not record or transmit the required location data, the server has not finished processing it, or the selected period contains no records. Check your internet connection, date range, and device status. Contact support if the data is still missing."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "category": "Alerts & Notifications",
+      "questions": [
+        {
+          "id": 14,
+          "q": "Why am I not receiving notifications?",
+          "a": "Check that the relevant notifications are enabled in Tracker Pilot settings. Also ensure that your phone has internet access, app notifications are allowed, and background activity and data usage are not restricted. If notifications still do not arrive, restart the app and contact support."
+        },
+        {
+          "id": 15,
+          "q": "Why are my notifications delayed?",
+          "a": "Notifications may be delayed because of weak mobile connectivity, delayed tracker updates, server processing, or restrictions on background activity and notifications on your phone. Check both the tracker's connection and your phone's notification settings."
+        },
+        {
+          "id": 16,
+          "q": "Why am I receiving incorrect vehicle or ignition notifications?",
+          "a": "Incorrect ignition or vehicle-status notifications may result from device configuration, installation, wiring, or sensor issues. If your tracker supports ignition calibration, it may need to be checked by a qualified installer or our support team.",
+          "note": "Do not modify vehicle wiring unless you are qualified to do so."
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "category": "Device & Installation",
+      "questions": [
+        {
+          "id": 17,
+          "q": "Why does my tracker show that the main power is off?",
+          "a": "This may indicate that the tracker has lost its external power supply, the wiring is disconnected, or the device is experiencing a power-related issue. Check the installation and power connections safely. An unexpected power-disconnection alert may also indicate tampering. If you suspect theft, take appropriate action and contact the relevant authorities."
+        },
+        {
+          "id": 18,
+          "q": "Why is my tracker draining the vehicle battery?",
+          "a": "Battery consumption can vary by device model, configuration, network conditions, and operating mode. Incorrect installation, continuous activity, or a device that fails to enter its intended low-power mode may increase consumption. Have the wiring, ignition configuration, and power usage checked by a qualified installer or Tracker Pilot support."
+        },
+        {
+          "id": 19,
+          "q": "How do I install my GPS tracking device?",
+          "a": "Installation depends on your tracker model and vehicle. Follow the installation instructions provided with your device or arrange installation through a qualified technician. Ensure that the power connections are correct before operating the tracker."
+        },
+        {
+          "id": 20,
+          "q": "Can I install Tracker Pilot on any vehicle?",
+          "a": "Compatibility depends on the GPS tracking device, its power requirements, installation method, and supported features. Confirm compatibility with Tracker Pilot before installing the device on a vehicle."
+        },
+        {
+          "id": 21,
+          "q": "Can I move my tracker to another vehicle?",
+          "a": "This depends on your device model and installation method. Before transferring a tracker, update the vehicle details in Tracker Pilot and follow the device's approved removal and installation procedure. Professional assistance may be required."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "category": "Features & Security",
+      "questions": [
+        {
+          "id": 22,
+          "q": "Does Tracker Pilot support geofencing?",
+          "a": "Geofencing availability depends on the Tracker Pilot platform and your account or subscription. If enabled, a geofence lets you define a virtual boundary around a location and receive supported alerts when a vehicle enters or leaves that area."
+        },
+        {
+          "id": 23,
+          "q": "Is Tracker Pilot a theft-prevention service?",
+          "a": "Tracker Pilot helps monitor vehicle location and status but cannot guarantee theft prevention, uninterrupted tracking, or vehicle recovery. It should not be treated as a replacement for physical security or emergency services."
+        },
+        {
+          "id": 24,
+          "q": "How can I protect my tracking account?",
+          "a": "Use a strong, unique password, keep your login details private, secure your phone, and sign out of shared devices. Contact support immediately if you suspect unauthorised access."
+        }
+      ]
+    }
+  ]
+  

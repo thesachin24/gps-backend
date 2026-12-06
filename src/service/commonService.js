@@ -15,7 +15,8 @@ import {
   CUSTOMER_SUPPORT,
   MAINTENANCE,
   QUESTION_STATUS,
-  OPTIONS
+  OPTIONS,
+  CONTENT_TYPE
 } from '../constants';
 import {
   getAllAreaOfLaw,
@@ -260,3 +261,24 @@ export const foregroundBackgroundData = async (body, registration_id) => {
   };
 };
 
+const getJsonData = async (type) => {
+  const data = await import(`../data/content/${type}.json`);
+  return data.default;
+};
+
+export const getContentData = async (type) => {
+  try {
+    console.log("type", type)
+    const jsonData = await getJsonData(type);
+
+    return {
+      message: MESSAGE_CONSTANTS.SUCCESS,
+      data: jsonData,
+    };
+  } catch (error) {
+    return {
+      message: MESSAGE_CONSTANTS.ERROR,
+      data: null,
+    };
+  }
+};

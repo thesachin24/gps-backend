@@ -4,6 +4,7 @@ import { authenticate,catchValidationErrors } from '../middleware';
 import {
   contentGeneration,
   foregroundBackground,
+  getContent,
   getCoupons,
   getDashboard, getFAQs, getListing, getService, getServices, getSubscriptionPlans, imageGeneration
 } from '../controller';
@@ -248,6 +249,28 @@ commonRoutes.get(
   catchValidationErrors,
   authenticate,
   contentGeneration
+  );
+
+  /**
+ * @swagger
+ * /common/content:
+ *   get:
+ *     description: Content
+ *     summary: Content
+ *     security:
+ *     - Bearer: []
+ *     tags:
+ *     - Common
+ *     responses:
+ *       200:
+ *         description: Content
+ */
+ commonRoutes.get(
+  '/content',
+  validate(common.content),
+  catchValidationErrors,
+  authenticate,
+  getContent
   );
 
 export default commonRoutes;

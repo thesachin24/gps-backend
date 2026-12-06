@@ -2,7 +2,7 @@
  * @file This file define the validation used in auth routes.
  */
 import Joi from 'joi';
-import { MESSAGE_CONSTANTS } from '../constants';
+import { CONTENT_TYPES, MESSAGE_CONSTANTS } from '../constants';
 
 export const common = {
   getListing: {
@@ -26,6 +26,11 @@ export const common = {
   contentGeneration: {
     query: Joi.object({
       keyword: Joi.string().allow('', null)
+    })
+  },
+  content: {
+    query: Joi.object({
+      type: Joi.string().valid(Object.values(CONTENT_TYPES)).required()
     })
   }
 };

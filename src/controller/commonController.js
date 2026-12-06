@@ -7,6 +7,7 @@ import {
   contentGenerationOpenAI,
   foregroundBackgroundData,
   getAllFAQs,
+  getContentData,
   getCouponData,
   getDashboardData, getListingData, getServiceData, getServiceDetails, getSubscriptionPlansData, imageGenerationOpenAI,
 } from '../service';
@@ -19,6 +20,21 @@ export const getDashboard = async (req, res) => {
     const dashboard = await getDashboardData(user_id);
     return res.status(OK).json(dashboard);
   } catch (err) {
+    logger.error(err);
+    return res.status(err.status || SERVER_ERROR).json({ ...err, message: err.message });
+  }
+};
+
+//Content API
+export const getContent = async (req, res) => {
+  const {
+    query: { type }
+  } = req;
+  try {
+    const content = await getContentData(type);
+    return res.status(OK).json(content);
+  }
+  catch (err) {
     logger.error(err);
     return res.status(err.status || SERVER_ERROR).json({ ...err, message: err.message });
   }

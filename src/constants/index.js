@@ -6,3 +6,4 @@ export * from './field';
 export * from './numeric';
 export * from './business';
 export * from './deviceCommand';
+export * from './content';
