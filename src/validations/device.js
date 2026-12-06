@@ -40,7 +40,16 @@ export const device = {
       sim_number: Joi.string().trim().optional().allow('', null),
       owner_id: Joi.number().integer().positive().optional().allow(null),
       owner_type: Joi.string().valid('USER', 'DISTRIBUTOR', 'ADMIN').optional().allow(null),
-      notifications: Joi.object().keys(NOTIFICATIONS).optional().allow(null),
+      notifications: Joi.object()
+      .keys({
+        IGNITION_ON: Joi.boolean(),
+        IGNITION_OFF: Joi.boolean(),
+        OVERSPEED: Joi.boolean(),
+        GEOFENCE_ENTER: Joi.boolean(),
+        GEOFENCE_EXIT: Joi.boolean(),
+      })
+      .optional()
+      .allow(null),
       is_active: Joi.boolean().optional()
     }
   },
