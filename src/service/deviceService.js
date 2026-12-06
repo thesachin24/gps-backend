@@ -8,7 +8,8 @@ import {
   UN_PROCESSABLE_ENTITY,
   OFFSET,
   PAGE_LIMIT,
-  INVENTORY_STATUS
+  INVENTORY_STATUS,
+  NOTIFICATIONS
 } from '../constants';
 import {
   getDeviceList,
@@ -34,7 +35,8 @@ const pickUpdatableFields = payload => {
     'sim_number',
     'owner_id',
     'owner_type',
-    'is_active'
+    'is_active',
+    'notifications'
   ];
   const out = {};
   allowed.forEach(key => {
