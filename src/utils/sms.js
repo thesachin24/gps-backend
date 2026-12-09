@@ -9,9 +9,9 @@ export const sendSMS = params => {
   const message = i18n.__(`${template}.SMS`, data)
   const text = encodeURIComponent(message.replace(/&#x2F;/g, "/"))
   const options = {
-    hostname: "m1.sarv.com",
-    path: "/api/v2.0/sms_campaign.php?token=635150004664b42b0cd2434.05906472&user_id=85780102&route=TR&template_id=15468&sender_id=PURPND&language=EN&template="+text+"&contact_numbers="+to,
-    method: 'POST',
+    hostname: "www.smsgatewayhub.com",
+    path: "/api/mt/SendSMS?APIKey=WXBkbrfNvE6rRbhZsoJo9w&senderid=CPEXEL&channel=2&DCS=0&flashsms=0&number="+to+"&text="+text+"&route=31",
+    method: 'GET',
     headers: {
       'Content-Type': 'text/plain',
    }

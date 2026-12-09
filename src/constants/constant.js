@@ -186,7 +186,7 @@ export const SUBSCRIPTION_STATUS = Object.freeze({
 });
 
 export const TEST_NUMBERS = [
-  '+919871102231',
+  // '+919871102231',
 ]
 
 export const EVENT = Object.freeze({

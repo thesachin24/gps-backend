@@ -4,7 +4,7 @@
   		"NOTIFICATION": "{{device_name}}'s {{vehicle_name}} engine has {{ignition_state}} at {{time}}."
 	},
 	"OTP_CONFIRM": {
-		"SMS": " <#> Please use OTP {{verification_code}} to login to your GPS account - Ohhk2MMRcEd"
+		"SMS": "Your OTP for login is {{verification_code}}. Do not share it with anyone. kZbLKG+6oUh - CloudPexel Technologies"
 	},
 	"OVERSPEED": {
 		"SUBJECT": "{{vehicle_name}} • {{event_title}}",
