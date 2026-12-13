@@ -196,6 +196,9 @@ export const MESSAGE_CONSTANTS = Object.freeze({
     DEVICE_NOT_MAPPED_TO_ASSET: 'Device is not mapped to this asset.',
     DEVICE_UNASSIGNED_FROM_ASSET: 'Device has been successfully unassigned from the asset.',
 
+    /* Device Inventory */
+    DEVICE_INVENTORY_NOT_FOUND: 'Device Inventory not found.',
+
     /* Geofence */
     GEOFENCE_CREATE_SUCCESS: 'Geofence has been successfully created.',
     GEOFENCE_UPDATE_SUCCESS: 'Geofence has been successfully updated.',

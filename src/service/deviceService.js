@@ -97,13 +97,21 @@ export const getDeviceDetail = async (id, owner_id) => {
 
 export const createDevices = async (payload, owner_id, owner_type) => {
   const qr_uuid = String(payload.qr_uuid || '').trim();
-  if (!qr_uuid) {
-    throw new CustomError(UN_PROCESSABLE_ENTITY, 'device_id is required.');
+  const id = String(payload.device_id || '').trim();
+  if (!qr_uuid && !id) {
+    throw new CustomError(UN_PROCESSABLE_ENTITY, 'id is required.');
   }
 
-  const deviceInventory = await getDeviceInventory({ qr_uuid });
+  const where = {};
+  if (qr_uuid) {
+    where.qr_uuid = qr_uuid;
+  }
+  if (id) {
+    where.device_id = id;
+  }
+  const deviceInventory = await getDeviceInventory(where);
   if (!deviceInventory) {
-    throw new CustomError(NOT_FOUND, MESSAGE_CONSTANTS.RESOURCE_NOT_FOUND);
+    throw new CustomError(NOT_FOUND, MESSAGE_CONSTANTS.DEVICE_INVENTORY_NOT_FOUND);
   }
 
   const { device_id, device_type, sim_number, name  } = deviceInventory;
