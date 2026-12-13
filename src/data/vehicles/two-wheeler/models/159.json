@@ -1,0 +1,18 @@
+{
+  "type": 1,
+  "vehicle": "Two Wheeler",
+  "make": {
+    "id": 159,
+    "name": "Rhyno EV's"
+  },
+  "status": "complete",
+  "totalModels": 1,
+  "generatedAt": "2026-12-09T13:24:07.955Z",
+  "models": [
+    {
+      "id": 2803,
+      "name": "Rhyno",
+      "mileage": null
+    }
+  ]
+}

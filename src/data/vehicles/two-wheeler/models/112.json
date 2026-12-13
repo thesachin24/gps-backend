@@ -1,0 +1,63 @@
+{
+  "type": 1,
+  "vehicle": "Two Wheeler",
+  "make": {
+    "id": 112,
+    "name": "Benelli"
+  },
+  "status": "complete",
+  "totalModels": 10,
+  "generatedAt": "2026-12-09T13:23:43.349Z",
+  "models": [
+    {
+      "id": 1201,
+      "name": "302R",
+      "mileage": 25
+    },
+    {
+      "id": 1202,
+      "name": "TNT 25",
+      "mileage": 25
+    },
+    {
+      "id": 1203,
+      "name": "TNT 300",
+      "mileage": 25
+    },
+    {
+      "id": 1204,
+      "name": "TNT 600GT",
+      "mileage": 19
+    },
+    {
+      "id": 1205,
+      "name": "TNT 899",
+      "mileage": 17
+    },
+    {
+      "id": 1206,
+      "name": "TNT R",
+      "mileage": 12
+    },
+    {
+      "id": 1207,
+      "name": "TNT600i",
+      "mileage": 19
+    },
+    {
+      "id": 12,
+      "name": "TRK 502 X",
+      "mileage": null
+    },
+    {
+      "id": 22,
+      "name": "Imperiale 400",
+      "mileage": null
+    },
+    {
+      "id": 175,
+      "name": "Zontes 350R",
+      "mileage": null
+    }
+  ]
+}

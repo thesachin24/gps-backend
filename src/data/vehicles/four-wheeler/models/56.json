@@ -1,0 +1,12 @@
+{
+  "type": 2,
+  "vehicle": "Four Wheeler",
+  "make": {
+    "id": 56,
+    "name": "Intra V"
+  },
+  "status": "complete",
+  "totalModels": 0,
+  "generatedAt": "2026-12-09T13:23:19.865Z",
+  "models": []
+}

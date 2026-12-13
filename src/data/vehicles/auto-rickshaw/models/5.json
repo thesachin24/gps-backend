@@ -1,0 +1,28 @@
+{
+  "type": 3,
+  "vehicle": "Auto Rickshaw",
+  "make": {
+    "id": 5,
+    "name": "Piaggio"
+  },
+  "status": "complete",
+  "totalModels": 3,
+  "generatedAt": "2026-12-09T13:27:35.832Z",
+  "models": [
+    {
+      "id": 500,
+      "name": "Ape",
+      "mileage": null
+    },
+    {
+      "id": 501,
+      "name": "Ape City Diesel",
+      "mileage": null
+    },
+    {
+      "id": 11,
+      "name": "APE cargo D600",
+      "mileage": null
+    }
+  ]
+}

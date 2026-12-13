@@ -1,0 +1,18 @@
+{
+  "type": 3,
+  "vehicle": "Auto Rickshaw",
+  "make": {
+    "id": 15,
+    "name": "Quantum"
+  },
+  "status": "complete",
+  "totalModels": 1,
+  "generatedAt": "2026-12-09T13:27:41.339Z",
+  "models": [
+    {
+      "id": 15,
+      "name": "Rapid EV Pro 2.1",
+      "mileage": null
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "type": 1,
+  "vehicle": "Two Wheeler",
+  "make": {
+    "id": 115,
+    "name": "Hero Electric"
+  },
+  "status": "complete",
+  "totalModels": 11,
+  "generatedAt": "2026-12-09T13:23:44.994Z",
+  "models": [
+    {
+      "id": 1501,
+      "name": "Cruz Li",
+      "mileage": 0
+    },
+    {
+      "id": 1502,
+      "name": "E-Sprint",
+      "mileage": 0
+    },
+    {
+      "id": 1503,
+      "name": "Flash",
+      "mileage": 0
+    },
+    {
+      "id": 1504,
+      "name": "Maxi",
+      "mileage": 0
+    },
+    {
+      "id": 1506,
+      "name": "Optima Plus",
+      "mileage": 0
+    },
+    {
+      "id": 1507,
+      "name": "Photon",
+      "mileage": 0
+    },
+    {
+      "id": 1508,
+      "name": "Wave Dx",
+      "mileage": 0
+    },
+    {
+      "id": 1509,
+      "name": "Zion",
+      "mileage": 0
+    },
+    {
+      "id": 62,
+      "name": "Atria",
+      "mileage": null
+    },
+    {
+      "id": 89,
+      "name": "NYX",
+      "mileage": null
+    },
+    {
+      "id": 2820,
+      "name": "NYX HX (Duel battery)",
+      "mileage": null
+    }
+  ]
+}

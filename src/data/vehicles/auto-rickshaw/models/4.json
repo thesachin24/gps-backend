@@ -1,0 +1,28 @@
+{
+  "type": 3,
+  "vehicle": "Auto Rickshaw",
+  "make": {
+    "id": 4,
+    "name": "Mahindra"
+  },
+  "status": "complete",
+  "totalModels": 3,
+  "generatedAt": "2026-12-09T13:27:35.271Z",
+  "models": [
+    {
+      "id": 400,
+      "name": "Alfa",
+      "mileage": null
+    },
+    {
+      "id": 401,
+      "name": "GIO Compact Cab",
+      "mileage": null
+    },
+    {
+      "id": 8,
+      "name": "Treo",
+      "mileage": null
+    }
+  ]
+}

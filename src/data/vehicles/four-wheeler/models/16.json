@@ -1,0 +1,63 @@
+{
+  "type": 2,
+  "vehicle": "Four Wheeler",
+  "make": {
+    "id": 16,
+    "name": "Ford"
+  },
+  "status": "complete",
+  "totalModels": 10,
+  "generatedAt": "2026-12-09T13:22:57.808Z",
+  "models": [
+    {
+      "id": 1600,
+      "name": "Aspire",
+      "mileage": 20.4
+    },
+    {
+      "id": 1601,
+      "name": "EcoSport",
+      "mileage": 17
+    },
+    {
+      "id": 1602,
+      "name": "EcoSport [2015-2017]",
+      "mileage": 22.7
+    },
+    {
+      "id": 1603,
+      "name": "Endeavour",
+      "mileage": 12.62
+    },
+    {
+      "id": 1604,
+      "name": "Escort",
+      "mileage": 13.6
+    },
+    {
+      "id": 1605,
+      "name": "Figo",
+      "mileage": 18.16
+    },
+    {
+      "id": 1606,
+      "name": "Freestyle",
+      "mileage": 19
+    },
+    {
+      "id": 1607,
+      "name": "Mondeo",
+      "mileage": 13
+    },
+    {
+      "id": 1608,
+      "name": "Mustang",
+      "mileage": 8
+    },
+    {
+      "id": 31,
+      "name": "Fiesta",
+      "mileage": null
+    }
+  ]
+}

@@ -1,0 +1,198 @@
+{
+  "type": 2,
+  "vehicle": "Four Wheeler",
+  "make": {
+    "id": 27,
+    "name": "Mahindra"
+  },
+  "status": "complete",
+  "totalModels": 37,
+  "generatedAt": "2026-12-09T13:23:03.867Z",
+  "models": [
+    {
+      "id": 2700,
+      "name": "Bolero",
+      "mileage": 16.5
+    },
+    {
+      "id": 2701,
+      "name": "e2o PLUS",
+      "mileage": 110
+    },
+    {
+      "id": 2702,
+      "name": "KUV100 NXT",
+      "mileage": 18.15
+    },
+    {
+      "id": 2703,
+      "name": "KUV100 [2016-2017]",
+      "mileage": 25.32
+    },
+    {
+      "id": 2704,
+      "name": "NuvoSport",
+      "mileage": 17.4
+    },
+    {
+      "id": 2705,
+      "name": "Scorpio",
+      "mileage": 9
+    },
+    {
+      "id": 2706,
+      "name": "Scorpio Getaway",
+      "mileage": 9
+    },
+    {
+      "id": 2707,
+      "name": "Scorpio [2014-2017]",
+      "mileage": 9
+    },
+    {
+      "id": 2708,
+      "name": "Thar",
+      "mileage": 13
+    },
+    {
+      "id": 2709,
+      "name": "TUV300",
+      "mileage": 18.49
+    },
+    {
+      "id": 2710,
+      "name": "TUV300 PLUS",
+      "mileage": 18.49
+    },
+    {
+      "id": 2711,
+      "name": "Verito",
+      "mileage": 21
+    },
+    {
+      "id": 2712,
+      "name": "Verito Vibe CS",
+      "mileage": 20.8
+    },
+    {
+      "id": 2713,
+      "name": "XUV500",
+      "mileage": 14
+    },
+    {
+      "id": 2714,
+      "name": "XUV500 [2015-2018]",
+      "mileage": 14
+    },
+    {
+      "id": 2715,
+      "name": "Xylo",
+      "mileage": 13.9
+    },
+    {
+      "id": 2,
+      "name": "Marazzo",
+      "mileage": 17.6
+    },
+    {
+      "id": 4,
+      "name": "Bolero Maxi Truck Plus",
+      "mileage": 15.96
+    },
+    {
+      "id": 7,
+      "name": "Jeeto",
+      "mileage": null
+    },
+    {
+      "id": 15,
+      "name": "Alturas G4",
+      "mileage": null
+    },
+    {
+      "id": 24,
+      "name": "TUV 400",
+      "mileage": null
+    },
+    {
+      "id": 29,
+      "name": "XUV 300",
+      "mileage": null
+    },
+    {
+      "id": 38,
+      "name": "Maximo",
+      "mileage": null
+    },
+    {
+      "id": 60,
+      "name": "Bolero neo",
+      "mileage": null
+    },
+    {
+      "id": 62,
+      "name": "Bolero B6",
+      "mileage": null
+    },
+    {
+      "id": 66,
+      "name": "XUV300 W4",
+      "mileage": null
+    },
+    {
+      "id": 68,
+      "name": "Armada",
+      "mileage": null
+    },
+    {
+      "id": 71,
+      "name": "MM540",
+      "mileage": null
+    },
+    {
+      "id": 72,
+      "name": "540XD3",
+      "mileage": null
+    },
+    {
+      "id": 77,
+      "name": "XUV 700",
+      "mileage": null
+    },
+    {
+      "id": 82,
+      "name": "Bolero camper 2wD",
+      "mileage": null
+    },
+    {
+      "id": 88,
+      "name": "Thar",
+      "mileage": null
+    },
+    {
+      "id": 99,
+      "name": "EV",
+      "mileage": null
+    },
+    {
+      "id": 112,
+      "name": "XUV 3XO",
+      "mileage": null
+    },
+    {
+      "id": 114,
+      "name": "BOLERO CAMPER 4X4",
+      "mileage": null
+    },
+    {
+      "id": 119,
+      "name": "Bolero pickup",
+      "mileage": null
+    },
+    {
+      "id": 124,
+      "name": "THAAR (ROXX)",
+      "mileage": null
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "type": 1,
+  "vehicle": "Two Wheeler",
+  "make": {
+    "id": 202,
+    "name": "BEAM"
+  },
+  "status": "complete",
+  "totalModels": 3,
+  "generatedAt": "2026-12-09T13:24:28.879Z",
+  "models": [
+    {
+      "id": 2850,
+      "name": "BL1.0",
+      "mileage": null
+    },
+    {
+      "id": 2851,
+      "name": "BL2.0",
+      "mileage": null
+    },
+    {
+      "id": 2852,
+      "name": "BL3.0",
+      "mileage": null
+    }
+  ]
+}

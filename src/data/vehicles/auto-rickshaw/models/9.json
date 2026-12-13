@@ -1,0 +1,18 @@
+{
+  "type": 3,
+  "vehicle": "Auto Rickshaw",
+  "make": {
+    "id": 9,
+    "name": "Udaan E Vehicles"
+  },
+  "status": "complete",
+  "totalModels": 1,
+  "generatedAt": "2026-12-09T13:27:38.034Z",
+  "models": [
+    {
+      "id": 6,
+      "name": "Udaan E Vehicles",
+      "mileage": null
+    }
+  ]
+}

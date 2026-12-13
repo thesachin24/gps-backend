@@ -1,0 +1,73 @@
+{
+  "type": 2,
+  "vehicle": "Four Wheeler",
+  "make": {
+    "id": 14,
+    "name": "Fiat"
+  },
+  "status": "complete",
+  "totalModels": 12,
+  "generatedAt": "2026-12-09T13:22:56.713Z",
+  "models": [
+    {
+      "id": 1400,
+      "name": "Abarth 595",
+      "mileage": 15
+    },
+    {
+      "id": 1401,
+      "name": "Abarth Punto",
+      "mileage": 16.3
+    },
+    {
+      "id": 1402,
+      "name": "Adventure",
+      "mileage": 15.5
+    },
+    {
+      "id": 1403,
+      "name": "Avventura",
+      "mileage": 20.5
+    },
+    {
+      "id": 1404,
+      "name": "Linea",
+      "mileage": 14.9
+    },
+    {
+      "id": 1405,
+      "name": "Linea Classic",
+      "mileage": 14.9
+    },
+    {
+      "id": 1406,
+      "name": "Petra",
+      "mileage": 15.5
+    },
+    {
+      "id": 1407,
+      "name": "Petra D",
+      "mileage": 15.5
+    },
+    {
+      "id": 1408,
+      "name": "Punto Evo",
+      "mileage": 15
+    },
+    {
+      "id": 1409,
+      "name": "Punto Pure [2016-2017]",
+      "mileage": 21
+    },
+    {
+      "id": 1410,
+      "name": "Uno",
+      "mileage": 18
+    },
+    {
+      "id": 1411,
+      "name": "Urban Cross",
+      "mileage": 20
+    }
+  ]
+}

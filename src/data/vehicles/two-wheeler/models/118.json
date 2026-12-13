@@ -1,0 +1,63 @@
+{
+  "type": 1,
+  "vehicle": "Two Wheeler",
+  "make": {
+    "id": 118,
+    "name": "Indian"
+  },
+  "status": "complete",
+  "totalModels": 10,
+  "generatedAt": "2026-12-09T13:23:46.634Z",
+  "models": [
+    {
+      "id": 1801,
+      "name": "Chief Classic",
+      "mileage": 20
+    },
+    {
+      "id": 1802,
+      "name": "Chief Dark Horse",
+      "mileage": 20
+    },
+    {
+      "id": 1803,
+      "name": "Chief Vintage",
+      "mileage": 20
+    },
+    {
+      "id": 1804,
+      "name": "Chieftain",
+      "mileage": 20
+    },
+    {
+      "id": 1805,
+      "name": "Chieftain Dark Horse",
+      "mileage": 20
+    },
+    {
+      "id": 1806,
+      "name": "Roadmaster",
+      "mileage": 20
+    },
+    {
+      "id": 1807,
+      "name": "Roadmaster Classic",
+      "mileage": 20
+    },
+    {
+      "id": 1808,
+      "name": "Scout",
+      "mileage": 25
+    },
+    {
+      "id": 1809,
+      "name": "Scout Sixty",
+      "mileage": 25
+    },
+    {
+      "id": 1810,
+      "name": "Springfield",
+      "mileage": 20
+    }
+  ]
+}

@@ -1,0 +1,193 @@
+{
+  "type": 1,
+  "vehicle": "Two Wheeler",
+  "make": {
+    "id": 110,
+    "name": "Harley Davidson"
+  },
+  "status": "complete",
+  "totalModels": 36,
+  "generatedAt": "2026-12-09T13:23:41.809Z",
+  "models": [
+    {
+      "id": 1001,
+      "name": "1200 Custom",
+      "mileage": 22
+    },
+    {
+      "id": 1002,
+      "name": "883 Roadster",
+      "mileage": 17
+    },
+    {
+      "id": 1003,
+      "name": "Breakout",
+      "mileage": 14
+    },
+    {
+      "id": 1004,
+      "name": "CVO",
+      "mileage": 17.5
+    },
+    {
+      "id": 1005,
+      "name": "CVO Limited",
+      "mileage": 15
+    },
+    {
+      "id": 1006,
+      "name": "Fat Bob",
+      "mileage": 18
+    },
+    {
+      "id": 1007,
+      "name": "Fat Boy",
+      "mileage": 18
+    },
+    {
+      "id": 1008,
+      "name": "Fat Boy Special",
+      "mileage": 18
+    },
+    {
+      "id": 1009,
+      "name": "Forty Eight",
+      "mileage": 20
+    },
+    {
+      "id": 1010,
+      "name": "Heritage Classic",
+      "mileage": 16
+    },
+    {
+      "id": 1011,
+      "name": "Heritage Softail Classic",
+      "mileage": 18
+    },
+    {
+      "id": 1012,
+      "name": "Iron 883",
+      "mileage": 20
+    },
+    {
+      "id": 1013,
+      "name": "Night Rod",
+      "mileage": 18
+    },
+    {
+      "id": 1014,
+      "name": "Nightster",
+      "mileage": 16
+    },
+    {
+      "id": 1015,
+      "name": "Road Glide Special",
+      "mileage": 15
+    },
+    {
+      "id": 1016,
+      "name": "Road King",
+      "mileage": 18
+    },
+    {
+      "id": 1018,
+      "name": "Roadster",
+      "mileage": 20.4
+    },
+    {
+      "id": 1019,
+      "name": "Roadster XL 883 R",
+      "mileage": 20.4
+    },
+    {
+      "id": 1020,
+      "name": "Softtail Fatboy",
+      "mileage": 14
+    },
+    {
+      "id": 1021,
+      "name": "Sportster",
+      "mileage": 17
+    },
+    {
+      "id": 1022,
+      "name": "Sportster XL 1200 N",
+      "mileage": 14
+    },
+    {
+      "id": 1023,
+      "name": "Sportster XL883 L",
+      "mileage": 18
+    },
+    {
+      "id": 1024,
+      "name": "Sportster XL883 R",
+      "mileage": 18
+    },
+    {
+      "id": 1025,
+      "name": "Sportster XR 1200X",
+      "mileage": 19
+    },
+    {
+      "id": 1026,
+      "name": "Street 750",
+      "mileage": 17
+    },
+    {
+      "id": 1027,
+      "name": "Street Bob",
+      "mileage": 15
+    },
+    {
+      "id": 1028,
+      "name": "Street Glide",
+      "mileage": 18
+    },
+    {
+      "id": 1029,
+      "name": "Street Glide Special",
+      "mileage": 18
+    },
+    {
+      "id": 1030,
+      "name": "Street Rod",
+      "mileage": 15
+    },
+    {
+      "id": 1031,
+      "name": "Super Glide Custom",
+      "mileage": 18
+    },
+    {
+      "id": 1032,
+      "name": "SuperLow",
+      "mileage": 20
+    },
+    {
+      "id": 1033,
+      "name": "Ultra Classic Electra Glide",
+      "mileage": 18
+    },
+    {
+      "id": 1034,
+      "name": "V Rod",
+      "mileage": 18
+    },
+    {
+      "id": 1035,
+      "name": "XR1200X",
+      "mileage": 19
+    },
+    {
+      "id": 190,
+      "name": "harley davidson x440",
+      "mileage": null
+    },
+    {
+      "id": 193,
+      "name": "X440",
+      "mileage": null
+    }
+  ]
+}

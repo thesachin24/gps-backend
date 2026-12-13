@@ -1,0 +1,18 @@
+{
+  "type": 1,
+  "vehicle": "Two Wheeler",
+  "make": {
+    "id": 146,
+    "name": "Joy E Bike"
+  },
+  "status": "complete",
+  "totalModels": 1,
+  "generatedAt": "2026-12-09T13:24:01.192Z",
+  "models": [
+    {
+      "id": 156,
+      "name": "Glob",
+      "mileage": null
+    }
+  ]
+}

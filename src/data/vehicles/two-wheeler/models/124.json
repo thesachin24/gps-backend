@@ -1,0 +1,183 @@
+{
+  "type": 1,
+  "vehicle": "Two Wheeler",
+  "make": {
+    "id": 124,
+    "name": "Triumph"
+  },
+  "status": "complete",
+  "totalModels": 34,
+  "generatedAt": "2026-12-09T13:23:50.237Z",
+  "models": [
+    {
+      "id": 2401,
+      "name": "2016 Thruxton",
+      "mileage": 21
+    },
+    {
+      "id": 2402,
+      "name": "Bonneville",
+      "mileage": 18
+    },
+    {
+      "id": 2403,
+      "name": "Bonneville Bobber",
+      "mileage": 29
+    },
+    {
+      "id": 2404,
+      "name": "Bonneville T100",
+      "mileage": 22
+    },
+    {
+      "id": 2405,
+      "name": "Bonneville T100 [2013-2016]",
+      "mileage": 18
+    },
+    {
+      "id": 2406,
+      "name": "Bonneville T120",
+      "mileage": 18.5
+    },
+    {
+      "id": 2407,
+      "name": "Daytona 675 ABS",
+      "mileage": 19
+    },
+    {
+      "id": 2408,
+      "name": "Daytona 675R",
+      "mileage": 18
+    },
+    {
+      "id": 2409,
+      "name": "Rocket III Roadster",
+      "mileage": 17
+    },
+    {
+      "id": 2410,
+      "name": "Speed Triple ABS",
+      "mileage": 17
+    },
+    {
+      "id": 2411,
+      "name": "Street Scrambler",
+      "mileage": 26
+    },
+    {
+      "id": 2412,
+      "name": "Street Triple 675 ABS",
+      "mileage": 20
+    },
+    {
+      "id": 2413,
+      "name": "Street Triple 765",
+      "mileage": 21
+    },
+    {
+      "id": 2414,
+      "name": "Street Twin",
+      "mileage": 27
+    },
+    {
+      "id": 2415,
+      "name": "Thruxton",
+      "mileage": 18
+    },
+    {
+      "id": 2416,
+      "name": "Thruxton R",
+      "mileage": 21
+    },
+    {
+      "id": 2417,
+      "name": "Thunderbird LT",
+      "mileage": 16
+    },
+    {
+      "id": 2418,
+      "name": "Thunderbird Storm",
+      "mileage": 19
+    },
+    {
+      "id": 2419,
+      "name": "Tiger 800 XC",
+      "mileage": 21
+    },
+    {
+      "id": 2420,
+      "name": "Tiger 800 XCA",
+      "mileage": 19
+    },
+    {
+      "id": 2421,
+      "name": "Tiger 800 XCx",
+      "mileage": 19
+    },
+    {
+      "id": 2422,
+      "name": "Tiger 800 XR",
+      "mileage": 19
+    },
+    {
+      "id": 2423,
+      "name": "Tiger 800 XRx",
+      "mileage": 19
+    },
+    {
+      "id": 2424,
+      "name": "Tiger Explorer",
+      "mileage": 19
+    },
+    {
+      "id": 2425,
+      "name": "Tiger Explorer XCx",
+      "mileage": 19
+    },
+    {
+      "id": 59,
+      "name": "Tiger GT 900",
+      "mileage": null
+    },
+    {
+      "id": 60,
+      "name": "Speed Twin 1200",
+      "mileage": null
+    },
+    {
+      "id": 61,
+      "name": "Trident 660",
+      "mileage": null
+    },
+    {
+      "id": 166,
+      "name": "Tiger Sport 660",
+      "mileage": null
+    },
+    {
+      "id": 167,
+      "name": "Tiger 1200 GT Explorer",
+      "mileage": null
+    },
+    {
+      "id": 183,
+      "name": "Speed 400",
+      "mileage": null
+    },
+    {
+      "id": 199,
+      "name": "Scrambler 400x",
+      "mileage": null
+    },
+    {
+      "id": 2821,
+      "name": "speed twin 900",
+      "mileage": null
+    },
+    {
+      "id": 2894,
+      "name": "Triumph Scrambler 400X",
+      "mileage": null
+    }
+  ]
+}

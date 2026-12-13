@@ -1,0 +1,53 @@
+{
+  "type": 2,
+  "vehicle": "Four Wheeler",
+  "make": {
+    "id": 13,
+    "name": "Ferrari"
+  },
+  "status": "complete",
+  "totalModels": 8,
+  "generatedAt": "2026-12-09T13:22:56.167Z",
+  "models": [
+    {
+      "id": 1300,
+      "name": "458",
+      "mileage": 7.51
+    },
+    {
+      "id": 1301,
+      "name": "488",
+      "mileage": 8.77
+    },
+    {
+      "id": 1302,
+      "name": "599 GTB Fiorano",
+      "mileage": 9
+    },
+    {
+      "id": 1303,
+      "name": "812",
+      "mileage": 14.9
+    },
+    {
+      "id": 1304,
+      "name": "California",
+      "mileage": 9.52
+    },
+    {
+      "id": 1305,
+      "name": "F12berlinetta",
+      "mileage": 9
+    },
+    {
+      "id": 1306,
+      "name": "FF",
+      "mileage": 4
+    },
+    {
+      "id": 1307,
+      "name": "GTC4 Lusso",
+      "mileage": 8.77
+    }
+  ]
+}

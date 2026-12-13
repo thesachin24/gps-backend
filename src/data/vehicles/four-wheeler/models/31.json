@@ -1,0 +1,43 @@
+{
+  "type": 2,
+  "vehicle": "Four Wheeler",
+  "make": {
+    "id": 31,
+    "name": "Maserati"
+  },
+  "status": "complete",
+  "totalModels": 6,
+  "generatedAt": "2026-12-09T13:23:06.043Z",
+  "models": [
+    {
+      "id": 3100,
+      "name": "Ghibli",
+      "mileage": 16.9
+    },
+    {
+      "id": 3101,
+      "name": "Ghibli [2015-2018]",
+      "mileage": 16.9
+    },
+    {
+      "id": 3102,
+      "name": "GranCabrio",
+      "mileage": 6.89
+    },
+    {
+      "id": 3103,
+      "name": "GranTurismo",
+      "mileage": 10
+    },
+    {
+      "id": 3104,
+      "name": "Levante",
+      "mileage": 14
+    },
+    {
+      "id": 3105,
+      "name": "Quattroporte",
+      "mileage": 9
+    }
+  ]
+}

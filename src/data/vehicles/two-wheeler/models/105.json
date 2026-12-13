@@ -1,0 +1,233 @@
+{
+  "type": 1,
+  "vehicle": "Two Wheeler",
+  "make": {
+    "id": 105,
+    "name": "Royal Enfield"
+  },
+  "status": "complete",
+  "totalModels": 44,
+  "generatedAt": "2026-12-09T13:23:39.044Z",
+  "models": [
+    {
+      "id": 501,
+      "name": "Bullet 350",
+      "mileage": 37
+    },
+    {
+      "id": 503,
+      "name": "Bullet 500",
+      "mileage": 30
+    },
+    {
+      "id": 504,
+      "name": "Classic 350",
+      "mileage": 37
+    },
+    {
+      "id": 505,
+      "name": "Classic 500",
+      "mileage": 32
+    },
+    {
+      "id": 506,
+      "name": "Classic Chrome",
+      "mileage": 32
+    },
+    {
+      "id": 507,
+      "name": "Classic Desert Storm",
+      "mileage": 32
+    },
+    {
+      "id": 508,
+      "name": "Classic Squadron Blue",
+      "mileage": 32
+    },
+    {
+      "id": 509,
+      "name": "Continental GT",
+      "mileage": 26
+    },
+    {
+      "id": 510,
+      "name": "Crusader",
+      "mileage": 37
+    },
+    {
+      "id": 511,
+      "name": "Electra 4 S",
+      "mileage": 37
+    },
+    {
+      "id": 512,
+      "name": "Electra 5 S",
+      "mileage": 37
+    },
+    {
+      "id": 513,
+      "name": "Electra Twinspark",
+      "mileage": 37
+    },
+    {
+      "id": 514,
+      "name": "Electra [1995-1997]",
+      "mileage": 37
+    },
+    {
+      "id": 515,
+      "name": "Himalayan",
+      "mileage": 32
+    },
+    {
+      "id": 516,
+      "name": "Lightning",
+      "mileage": 35
+    },
+    {
+      "id": 517,
+      "name": "Machismo",
+      "mileage": 38
+    },
+    {
+      "id": 518,
+      "name": "Mini Bullet",
+      "mileage": 50
+    },
+    {
+      "id": 519,
+      "name": "Superstar",
+      "mileage": 37
+    },
+    {
+      "id": 520,
+      "name": "Thunderbird 350",
+      "mileage": 40
+    },
+    {
+      "id": 521,
+      "name": "Thunderbird 500",
+      "mileage": 30
+    },
+    {
+      "id": 522,
+      "name": "Thunderbird Twinspark",
+      "mileage": 41
+    },
+    {
+      "id": 523,
+      "name": "Thunderbird 350X",
+      "mileage": 40
+    },
+    {
+      "id": 524,
+      "name": "Thunderbird 500X",
+      "mileage": 30
+    },
+    {
+      "id": 525,
+      "name": "Classic Stealth Black",
+      "mileage": 32
+    },
+    {
+      "id": 526,
+      "name": "Classic  350 Signals",
+      "mileage": 37
+    },
+    {
+      "id": 527,
+      "name": "Classic 500 Pegasus",
+      "mileage": 30
+    },
+    {
+      "id": 1,
+      "name": "Interceptor 650",
+      "mileage": 25.5
+    },
+    {
+      "id": 2,
+      "name": "Continental GT 650",
+      "mileage": 25.5
+    },
+    {
+      "id": 29,
+      "name": "Trials 350",
+      "mileage": null
+    },
+    {
+      "id": 35,
+      "name": "Meteor 350",
+      "mileage": 35
+    },
+    {
+      "id": 58,
+      "name": "Scram 411",
+      "mileage": null
+    },
+    {
+      "id": 65,
+      "name": "Bullet 350 ES",
+      "mileage": null
+    },
+    {
+      "id": 79,
+      "name": "Classic 350 Reborn",
+      "mileage": null
+    },
+    {
+      "id": 85,
+      "name": "Hunter-350",
+      "mileage": null
+    },
+    {
+      "id": 100,
+      "name": "Bullet Standard ",
+      "mileage": null
+    },
+    {
+      "id": 174,
+      "name": "Super Meteor 650",
+      "mileage": null
+    },
+    {
+      "id": 200,
+      "name": "Himalayan 450 ",
+      "mileage": null
+    },
+    {
+      "id": 2830,
+      "name": "Guerrilla 450",
+      "mileage": null
+    },
+    {
+      "id": 2844,
+      "name": "Bear 650",
+      "mileage": null
+    },
+    {
+      "id": 2847,
+      "name": "classic goan ",
+      "mileage": null
+    },
+    {
+      "id": 2868,
+      "name": "Shotgun650",
+      "mileage": null
+    },
+    {
+      "id": 2891,
+      "name": "SCRAM 440",
+      "mileage": null
+    },
+    {
+      "id": 2892,
+      "name": "Royal Enfield Scram 440",
+      "mileage": null
+    },
+    {
+      "id": 2898,
+      "name": "Himalayan 440",
+      "mileage": null
+    }
+  ]
+}

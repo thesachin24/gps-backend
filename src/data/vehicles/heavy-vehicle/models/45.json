@@ -1,0 +1,18 @@
+{
+  "type": 4,
+  "vehicle": "Heavy Vehicle",
+  "make": {
+    "id": 45,
+    "name": "Ajax"
+  },
+  "status": "complete",
+  "totalModels": 1,
+  "generatedAt": "2026-12-13T13:27:07.456Z",
+  "models": [
+    {
+      "id": 114,
+      "name": "AGRO 2300 NS E4 ",
+      "mileage": null
+    }
+  ]
+}

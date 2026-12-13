@@ -1,0 +1,163 @@
+{
+  "type": 4,
+  "vehicle": "Heavy Vehicle",
+  "make": {
+    "id": 13,
+    "name": "Mahindra"
+  },
+  "status": "complete",
+  "totalModels": 30,
+  "generatedAt": "2026-12-13T13:26:52.734Z",
+  "models": [
+    {
+      "id": 1301,
+      "name": "Alfa Load",
+      "mileage": null
+    },
+    {
+      "id": 1302,
+      "name": "Big Bolero Pik-Up",
+      "mileage": null
+    },
+    {
+      "id": 1303,
+      "name": "Blazo 25",
+      "mileage": null
+    },
+    {
+      "id": 1304,
+      "name": "Blazo 25 BS-IV Tipper & Transit Mixer",
+      "mileage": null
+    },
+    {
+      "id": 1305,
+      "name": "BLAZO 25 RIG COWL",
+      "mileage": null
+    },
+    {
+      "id": 1306,
+      "name": "Blazo 25 Tipper",
+      "mileage": null
+    },
+    {
+      "id": 1307,
+      "name": "Blazo 31",
+      "mileage": null
+    },
+    {
+      "id": 1308,
+      "name": "Blazo 31 8x2 Tipper",
+      "mileage": null
+    },
+    {
+      "id": 1309,
+      "name": "Blazo 31 8x4 Tipper",
+      "mileage": null
+    },
+    {
+      "id": 1310,
+      "name": "Blazo 35 SWB",
+      "mileage": null
+    },
+    {
+      "id": 2,
+      "name": "Supro",
+      "mileage": null
+    },
+    {
+      "id": 12,
+      "name": "Maximo",
+      "mileage": null
+    },
+    {
+      "id": 23,
+      "name": "Truxo 31",
+      "mileage": null
+    },
+    {
+      "id": 26,
+      "name": "Mahindra 275",
+      "mileage": null
+    },
+    {
+      "id": 28,
+      "name": "Bhoomiputra",
+      "mileage": null
+    },
+    {
+      "id": 44,
+      "name": "Bolero Maxitruck Plus",
+      "mileage": null
+    },
+    {
+      "id": 48,
+      "name": "Mahindra Arjun - 605 DI",
+      "mileage": null
+    },
+    {
+      "id": 59,
+      "name": "DI-3200 ",
+      "mileage": null
+    },
+    {
+      "id": 69,
+      "name": "415 Di HP",
+      "mileage": null
+    },
+    {
+      "id": 70,
+      "name": "275 DI ",
+      "mileage": null
+    },
+    {
+      "id": 76,
+      "name": "585 DI Sarpanch",
+      "mileage": null
+    },
+    {
+      "id": 81,
+      "name": "Bolero Maxx Pik-Up",
+      "mileage": null
+    },
+    {
+      "id": 82,
+      "name": "Arjun 555 DI",
+      "mileage": null
+    },
+    {
+      "id": 115,
+      "name": "Mahindra Jeeto Plus",
+      "mileage": null
+    },
+    {
+      "id": 118,
+      "name": "Veero",
+      "mileage": null
+    },
+    {
+      "id": 121,
+      "name": "Mini bus",
+      "mileage": null
+    },
+    {
+      "id": 140,
+      "name": "veero",
+      "mileage": null
+    },
+    {
+      "id": 142,
+      "name": "595 DI ",
+      "mileage": null
+    },
+    {
+      "id": 143,
+      "name": "Mahindra 595 DI",
+      "mileage": null
+    },
+    {
+      "id": 157,
+      "name": "Navistar Tourister",
+      "mileage": null
+    }
+  ]
+}

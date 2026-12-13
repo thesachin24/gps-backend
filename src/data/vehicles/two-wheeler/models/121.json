@@ -1,0 +1,73 @@
+{
+  "type": 1,
+  "vehicle": "Two Wheeler",
+  "make": {
+    "id": 121,
+    "name": "Moto Guzzi"
+  },
+  "status": "complete",
+  "totalModels": 12,
+  "generatedAt": "2026-12-09T13:23:48.266Z",
+  "models": [
+    {
+      "id": 2101,
+      "name": "Audace",
+      "mileage": 15
+    },
+    {
+      "id": 2102,
+      "name": "Bellagio",
+      "mileage": 18
+    },
+    {
+      "id": 2103,
+      "name": "Bellagio Black Eagle",
+      "mileage": 18
+    },
+    {
+      "id": 2104,
+      "name": "California 1400",
+      "mileage": 10
+    },
+    {
+      "id": 2105,
+      "name": "California 1400 ABS Tour Full",
+      "mileage": 10
+    },
+    {
+      "id": 2106,
+      "name": "Eldorado",
+      "mileage": 17
+    },
+    {
+      "id": 2107,
+      "name": "Griso 1200 8V SE",
+      "mileage": 16
+    },
+    {
+      "id": 2108,
+      "name": "MGX-21",
+      "mileage": 15
+    },
+    {
+      "id": 2109,
+      "name": "Sports 8V",
+      "mileage": 14
+    },
+    {
+      "id": 2110,
+      "name": "Sports 8V Corsa",
+      "mileage": 14
+    },
+    {
+      "id": 2111,
+      "name": "V9 Bobber",
+      "mileage": 18
+    },
+    {
+      "id": 2112,
+      "name": "V9 Roamer",
+      "mileage": 18
+    }
+  ]
+}

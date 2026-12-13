@@ -1,0 +1,28 @@
+{
+  "type": 4,
+  "vehicle": "Heavy Vehicle",
+  "make": {
+    "id": 38,
+    "name": "Ace"
+  },
+  "status": "complete",
+  "totalModels": 3,
+  "generatedAt": "2026-12-13T13:27:03.678Z",
+  "models": [
+    {
+      "id": 65,
+      "name": "ACE F-150",
+      "mileage": null
+    },
+    {
+      "id": 66,
+      "name": "DI 854 SC",
+      "mileage": null
+    },
+    {
+      "id": 86,
+      "name": "HY 130",
+      "mileage": null
+    }
+  ]
+}

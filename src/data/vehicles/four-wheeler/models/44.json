@@ -1,0 +1,18 @@
+{
+  "type": 2,
+  "vehicle": "Four Wheeler",
+  "make": {
+    "id": 44,
+    "name": "Ssangyong"
+  },
+  "status": "complete",
+  "totalModels": 1,
+  "generatedAt": "2026-12-09T13:23:13.219Z",
+  "models": [
+    {
+      "id": 4400,
+      "name": "Rexton",
+      "mileage": 11
+    }
+  ]
+}

@@ -1,0 +1,268 @@
+{
+  "type": 1,
+  "vehicle": "Two Wheeler",
+  "make": {
+    "id": 104,
+    "name": "TVS"
+  },
+  "status": "complete",
+  "totalModels": 51,
+  "generatedAt": "2026-12-09T13:23:38.507Z",
+  "models": [
+    {
+      "id": 401,
+      "name": "Apache",
+      "mileage": 60
+    },
+    {
+      "id": 402,
+      "name": "Apache RTR 160",
+      "mileage": 50
+    },
+    {
+      "id": 403,
+      "name": "Apache RTR 180",
+      "mileage": 46
+    },
+    {
+      "id": 404,
+      "name": "Apache RTR 180 ABS",
+      "mileage": 45
+    },
+    {
+      "id": 405,
+      "name": "Apache RTR 200 4V",
+      "mileage": 41
+    },
+    {
+      "id": 406,
+      "name": "Centra",
+      "mileage": 68
+    },
+    {
+      "id": 407,
+      "name": "Champ",
+      "mileage": 67
+    },
+    {
+      "id": 408,
+      "name": "Excel",
+      "mileage": 66
+    },
+    {
+      "id": 409,
+      "name": "Fiero",
+      "mileage": 53
+    },
+    {
+      "id": 410,
+      "name": "Fiero FX",
+      "mileage": 53
+    },
+    {
+      "id": 411,
+      "name": "Flame",
+      "mileage": 65
+    },
+    {
+      "id": 412,
+      "name": "Heavy Duty Super XL",
+      "mileage": 66
+    },
+    {
+      "id": 413,
+      "name": "Jive",
+      "mileage": 62
+    },
+    {
+      "id": 414,
+      "name": "Jupiter",
+      "mileage": 56
+    },
+    {
+      "id": 415,
+      "name": "Max DLX",
+      "mileage": 65
+    },
+    {
+      "id": 416,
+      "name": "MAX4R",
+      "mileage": 70
+    },
+    {
+      "id": 417,
+      "name": "Phoenix",
+      "mileage": 77
+    },
+    {
+      "id": 423,
+      "name": "Scooty Zest 110",
+      "mileage": 62
+    },
+    {
+      "id": 425,
+      "name": "Sport",
+      "mileage": 95
+    },
+    {
+      "id": 427,
+      "name": "Star City Plus",
+      "mileage": 86
+    },
+    {
+      "id": 429,
+      "name": "Streak",
+      "mileage": 62
+    },
+    {
+      "id": 431,
+      "name": "Victor - 2012",
+      "mileage": 76
+    },
+    {
+      "id": 433,
+      "name": "Victor GLX",
+      "mileage": 76
+    },
+    {
+      "id": 435,
+      "name": "Wego",
+      "mileage": 70
+    },
+    {
+      "id": 418,
+      "name": "Samurai",
+      "mileage": 65
+    },
+    {
+      "id": 419,
+      "name": "Scooty ES",
+      "mileage": 65
+    },
+    {
+      "id": 420,
+      "name": "Scooty Pep DLX",
+      "mileage": 65
+    },
+    {
+      "id": 421,
+      "name": "Scooty Pep Plus",
+      "mileage": 68
+    },
+    {
+      "id": 422,
+      "name": "Scooty Streak",
+      "mileage": 68
+    },
+    {
+      "id": 424,
+      "name": "Spectra",
+      "mileage": 40
+    },
+    {
+      "id": 426,
+      "name": "Star City",
+      "mileage": 67
+    },
+    {
+      "id": 428,
+      "name": "Star Deluxe",
+      "mileage": 86
+    },
+    {
+      "id": 430,
+      "name": "Victor",
+      "mileage": 72
+    },
+    {
+      "id": 432,
+      "name": "Victor Edge",
+      "mileage": 76
+    },
+    {
+      "id": 434,
+      "name": "Victor GX",
+      "mileage": 76
+    },
+    {
+      "id": 436,
+      "name": "XL 100",
+      "mileage": 67
+    },
+    {
+      "id": 437,
+      "name": "XL 100 Comfort",
+      "mileage": 67
+    },
+    {
+      "id": 438,
+      "name": "XL Super",
+      "mileage": 66
+    },
+    {
+      "id": 439,
+      "name": "Ntorq 125",
+      "mileage": 48
+    },
+    {
+      "id": 440,
+      "name": "Apache RR310",
+      "mileage": 31
+    },
+    {
+      "id": 441,
+      "name": "Jupiter Classic",
+      "mileage": 62
+    },
+    {
+      "id": 13,
+      "name": "Apache RTR 160 4V",
+      "mileage": null
+    },
+    {
+      "id": 26,
+      "name": "Radeon",
+      "mileage": null
+    },
+    {
+      "id": 46,
+      "name": "Raider 125",
+      "mileage": null
+    },
+    {
+      "id": 96,
+      "name": "RONIN",
+      "mileage": null
+    },
+    {
+      "id": 97,
+      "name": "Jupiter 125",
+      "mileage": null
+    },
+    {
+      "id": 2809,
+      "name": "Apache RTR 310",
+      "mileage": null
+    },
+    {
+      "id": 2867,
+      "name": "iqube",
+      "mileage": null
+    },
+    {
+      "id": 2881,
+      "name": "Ntorq 150",
+      "mileage": null
+    },
+    {
+      "id": 2882,
+      "name": "RTX 300",
+      "mileage": null
+    },
+    {
+      "id": 2885,
+      "name": "Apache RTX 300",
+      "mileage": null
+    }
+  ]
+}

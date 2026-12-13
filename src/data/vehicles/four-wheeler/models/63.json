@@ -1,0 +1,23 @@
+{
+  "type": 2,
+  "vehicle": "Four Wheeler",
+  "make": {
+    "id": 63,
+    "name": "Quantum"
+  },
+  "status": "complete",
+  "totalModels": 2,
+  "generatedAt": "2026-12-09T13:23:23.688Z",
+  "models": [
+    {
+      "id": 95,
+      "name": "Buziness Lite Log9",
+      "mileage": null
+    },
+    {
+      "id": 96,
+      "name": "Buziness Lite Log9",
+      "mileage": null
+    }
+  ]
+}

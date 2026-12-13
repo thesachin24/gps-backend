@@ -1,0 +1,38 @@
+{
+  "type": 3,
+  "vehicle": "Auto Rickshaw",
+  "make": {
+    "id": 2,
+    "name": "Bajaj"
+  },
+  "status": "complete",
+  "totalModels": 5,
+  "generatedAt": "2026-12-09T13:27:34.179Z",
+  "models": [
+    {
+      "id": 200,
+      "name": "RE Compact",
+      "mileage": null
+    },
+    {
+      "id": 201,
+      "name": "RE Compact 4S",
+      "mileage": null
+    },
+    {
+      "id": 202,
+      "name": "RE Maxima",
+      "mileage": null
+    },
+    {
+      "id": 203,
+      "name": "RE Optima",
+      "mileage": null
+    },
+    {
+      "id": 7,
+      "name": "Bajaj Auto R model 2012",
+      "mileage": null
+    }
+  ]
+}

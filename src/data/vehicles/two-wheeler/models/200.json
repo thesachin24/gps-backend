@@ -1,0 +1,12 @@
+{
+  "type": 1,
+  "vehicle": "Two Wheeler",
+  "make": {
+    "id": 200,
+    "name": "Scram 440"
+  },
+  "status": "complete",
+  "totalModels": 0,
+  "generatedAt": "2026-12-09T13:24:27.732Z",
+  "models": []
+}

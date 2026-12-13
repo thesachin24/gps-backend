@@ -1,0 +1,38 @@
+{
+  "type": 2,
+  "vehicle": "Four Wheeler",
+  "make": {
+    "id": 38,
+    "name": "Porsche"
+  },
+  "status": "complete",
+  "totalModels": 5,
+  "generatedAt": "2026-12-09T13:23:09.891Z",
+  "models": [
+    {
+      "id": 3800,
+      "name": "718",
+      "mileage": 17.54
+    },
+    {
+      "id": 3801,
+      "name": "911",
+      "mileage": 8
+    },
+    {
+      "id": 3802,
+      "name": "Cayenne",
+      "mileage": 9
+    },
+    {
+      "id": 3803,
+      "name": "Macan",
+      "mileage": 13
+    },
+    {
+      "id": 3804,
+      "name": "Panamera",
+      "mileage": 8
+    }
+  ]
+}

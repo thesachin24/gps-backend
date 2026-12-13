@@ -1,0 +1,18 @@
+{
+  "type": 1,
+  "vehicle": "Two Wheeler",
+  "make": {
+    "id": 242,
+    "name": "Ola Electric"
+  },
+  "status": "complete",
+  "totalModels": 1,
+  "generatedAt": "2026-12-09T13:24:39.927Z",
+  "models": [
+    {
+      "id": 2890,
+      "name": "Ola S1 X 4kWh",
+      "mileage": null
+    }
+  ]
+}

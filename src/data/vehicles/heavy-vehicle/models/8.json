@@ -1,0 +1,48 @@
+{
+  "type": 4,
+  "vehicle": "Heavy Vehicle",
+  "make": {
+    "id": 8,
+    "name": "Force"
+  },
+  "status": "complete",
+  "totalModels": 7,
+  "generatedAt": "2026-12-13T13:26:49.943Z",
+  "models": [
+    {
+      "id": 801,
+      "name": "TD 2650 FTI - Shaktiman",
+      "mileage": null
+    },
+    {
+      "id": 802,
+      "name": "TD 2650 FTI ED - Delivery Van",
+      "mileage": null
+    },
+    {
+      "id": 803,
+      "name": "TRAVELLER Delivery Van Wider",
+      "mileage": null
+    },
+    {
+      "id": 804,
+      "name": "Trax kargo King",
+      "mileage": null
+    },
+    {
+      "id": 805,
+      "name": "Trump 40",
+      "mileage": null
+    },
+    {
+      "id": 151,
+      "name": "Traveller T1",
+      "mileage": null
+    },
+    {
+      "id": 152,
+      "name": " Citiline",
+      "mileage": null
+    }
+  ]
+}

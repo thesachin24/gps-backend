@@ -1,0 +1,63 @@
+{
+  "type": 4,
+  "vehicle": "Heavy Vehicle",
+  "make": {
+    "id": 18,
+    "name": "SML Isuzu"
+  },
+  "status": "complete",
+  "totalModels": 10,
+  "generatedAt": "2026-12-13T13:26:55.461Z",
+  "models": [
+    {
+      "id": 1801,
+      "name": "4WD Truck",
+      "mileage": null
+    },
+    {
+      "id": 1802,
+      "name": "Closed Van BS-IV",
+      "mileage": null
+    },
+    {
+      "id": 1803,
+      "name": "Cosmo BS-IV",
+      "mileage": null
+    },
+    {
+      "id": 1804,
+      "name": "Dual Cabin",
+      "mileage": null
+    },
+    {
+      "id": 1805,
+      "name": "Dual Cabin BS-IV",
+      "mileage": null
+    },
+    {
+      "id": 1806,
+      "name": "Dumper Placer BS-IV",
+      "mileage": null
+    },
+    {
+      "id": 1807,
+      "name": "Prestige BS-IV",
+      "mileage": null
+    },
+    {
+      "id": 1808,
+      "name": "Prison Van BS-IV",
+      "mileage": null
+    },
+    {
+      "id": 1809,
+      "name": "Recovery Van BS-IV",
+      "mileage": null
+    },
+    {
+      "id": 1810,
+      "name": "Reefer Van BS-IV",
+      "mileage": null
+    }
+  ]
+}

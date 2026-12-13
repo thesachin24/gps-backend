@@ -1,0 +1,23 @@
+{
+  "type": 4,
+  "vehicle": "Heavy Vehicle",
+  "make": {
+    "id": 15,
+    "name": "Maruti Suzuki"
+  },
+  "status": "complete",
+  "totalModels": 2,
+  "generatedAt": "2026-12-13T13:26:53.837Z",
+  "models": [
+    {
+      "id": 1501,
+      "name": "Super Carry",
+      "mileage": null
+    },
+    {
+      "id": 54,
+      "name": "Super Carry",
+      "mileage": null
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "type": 1,
+  "vehicle": "Two Wheeler",
+  "make": {
+    "id": 152,
+    "name": "Argon"
+  },
+  "status": "complete",
+  "totalModels": 4,
+  "generatedAt": "2026-12-09T13:24:04.691Z",
+  "models": [
+    {
+      "id": 169,
+      "name": "C",
+      "mileage": null
+    },
+    {
+      "id": 170,
+      "name": "G",
+      "mileage": null
+    },
+    {
+      "id": 171,
+      "name": "R",
+      "mileage": null
+    },
+    {
+      "id": 172,
+      "name": "RS1",
+      "mileage": null
+    }
+  ]
+}

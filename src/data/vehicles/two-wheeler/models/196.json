@@ -1,0 +1,12 @@
+{
+  "type": 1,
+  "vehicle": "Two Wheeler",
+  "make": {
+    "id": 196,
+    "name": "Buziness Lite Log9"
+  },
+  "status": "complete",
+  "totalModels": 0,
+  "generatedAt": "2026-12-09T13:24:25.390Z",
+  "models": []
+}

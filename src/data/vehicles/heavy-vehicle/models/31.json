@@ -1,0 +1,38 @@
+{
+  "type": 4,
+  "vehicle": "Heavy Vehicle",
+  "make": {
+    "id": 31,
+    "name": "Kubota"
+  },
+  "status": "complete",
+  "totalModels": 5,
+  "generatedAt": "2026-12-13T13:26:59.847Z",
+  "models": [
+    {
+      "id": 37,
+      "name": "B2420 4WD",
+      "mileage": null
+    },
+    {
+      "id": 38,
+      "name": "B2420 4WD",
+      "mileage": null
+    },
+    {
+      "id": 83,
+      "name": "MU5501",
+      "mileage": null
+    },
+    {
+      "id": 148,
+      "name": "King PRO",
+      "mileage": null
+    },
+    {
+      "id": 149,
+      "name": "Harves King PRO",
+      "mileage": null
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "type": 3,
+  "vehicle": "Auto Rickshaw",
+  "make": {
+    "id": 18,
+    "name": "Jezza"
+  },
+  "status": "complete",
+  "totalModels": 1,
+  "generatedAt": "2026-12-09T13:27:42.988Z",
+  "models": [
+    {
+      "id": 17,
+      "name": "Jezza 1000 E cargo",
+      "mileage": null
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "type": 1,
+  "vehicle": "Two Wheeler",
+  "make": {
+    "id": 222,
+    "name": "Dao"
+  },
+  "status": "complete",
+  "totalModels": 1,
+  "generatedAt": "2026-12-09T13:24:35.218Z",
+  "models": [
+    {
+      "id": 2872,
+      "name": "703",
+      "mileage": null
+    }
+  ]
+}

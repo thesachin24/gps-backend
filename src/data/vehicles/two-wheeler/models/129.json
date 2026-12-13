@@ -1,0 +1,23 @@
+{
+  "type": 1,
+  "vehicle": "Two Wheeler",
+  "make": {
+    "id": 129,
+    "name": "Husqvarna"
+  },
+  "status": "complete",
+  "totalModels": 2,
+  "generatedAt": "2026-12-09T13:23:52.991Z",
+  "models": [
+    {
+      "id": 30,
+      "name": "husqvarna svartpilen 250",
+      "mileage": null
+    },
+    {
+      "id": 31,
+      "name": "husqvarna vitpilen 250",
+      "mileage": null
+    }
+  ]
+}

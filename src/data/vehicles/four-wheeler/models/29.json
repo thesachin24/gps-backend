@@ -1,0 +1,18 @@
+{
+  "type": 2,
+  "vehicle": "Four Wheeler",
+  "make": {
+    "id": 29,
+    "name": "Maini"
+  },
+  "status": "complete",
+  "totalModels": 1,
+  "generatedAt": "2026-12-09T13:23:04.955Z",
+  "models": [
+    {
+      "id": 98,
+      "name": "Golfcart",
+      "mileage": null
+    }
+  ]
+}

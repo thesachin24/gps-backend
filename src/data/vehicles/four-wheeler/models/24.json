@@ -1,0 +1,33 @@
+{
+  "type": 2,
+  "vehicle": "Four Wheeler",
+  "make": {
+    "id": 24,
+    "name": "Lamborghini"
+  },
+  "status": "complete",
+  "totalModels": 4,
+  "generatedAt": "2026-12-09T13:23:02.218Z",
+  "models": [
+    {
+      "id": 2400,
+      "name": "Aventador",
+      "mileage": 4
+    },
+    {
+      "id": 2401,
+      "name": "Huracan",
+      "mileage": 8
+    },
+    {
+      "id": 2402,
+      "name": "Murcielago",
+      "mileage": 4.8
+    },
+    {
+      "id": 2403,
+      "name": "Urus",
+      "mileage": 8
+    }
+  ]
+}

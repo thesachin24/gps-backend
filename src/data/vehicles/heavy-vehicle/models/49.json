@@ -1,0 +1,48 @@
+{
+  "type": 4,
+  "vehicle": "Heavy Vehicle",
+  "make": {
+    "id": 49,
+    "name": "JECL"
+  },
+  "status": "complete",
+  "totalModels": 7,
+  "generatedAt": "2026-12-13T13:27:09.620Z",
+  "models": [
+    {
+      "id": 133,
+      "name": "4W Platform Truck",
+      "mileage": null
+    },
+    {
+      "id": 134,
+      "name": "3W Platform Truck",
+      "mileage": null
+    },
+    {
+      "id": 135,
+      "name": "3W Tow Truck",
+      "mileage": null
+    },
+    {
+      "id": 136,
+      "name": "BOPT",
+      "mileage": null
+    },
+    {
+      "id": 137,
+      "name": "STACKER",
+      "mileage": null
+    },
+    {
+      "id": 138,
+      "name": "FORKLIFT",
+      "mileage": null
+    },
+    {
+      "id": 139,
+      "name": "TUSKAR",
+      "mileage": null
+    }
+  ]
+}

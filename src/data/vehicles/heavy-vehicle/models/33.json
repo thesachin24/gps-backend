@@ -1,0 +1,23 @@
+{
+  "type": 4,
+  "vehicle": "Heavy Vehicle",
+  "make": {
+    "id": 33,
+    "name": "Powertrac"
+  },
+  "status": "complete",
+  "totalModels": 2,
+  "generatedAt": "2026-12-13T13:27:00.918Z",
+  "models": [
+    {
+      "id": 45,
+      "name": "439 RDX",
+      "mileage": null
+    },
+    {
+      "id": 71,
+      "name": "Euro 50",
+      "mileage": null
+    }
+  ]
+}

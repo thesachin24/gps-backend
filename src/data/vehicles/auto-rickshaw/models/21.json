@@ -1,0 +1,18 @@
+{
+  "type": 3,
+  "vehicle": "Auto Rickshaw",
+  "make": {
+    "id": 21,
+    "name": "DSR EV Mobility"
+  },
+  "status": "complete",
+  "totalModels": 1,
+  "generatedAt": "2026-12-09T13:27:44.633Z",
+  "models": [
+    {
+      "id": 19,
+      "name": "E-Smart Auto",
+      "mileage": null
+    }
+  ]
+}

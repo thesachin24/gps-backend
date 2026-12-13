@@ -1,0 +1,12 @@
+{
+  "type": 1,
+  "vehicle": "Two Wheeler",
+  "make": {
+    "id": 165,
+    "name": "F850 GSA"
+  },
+  "status": "complete",
+  "totalModels": 0,
+  "generatedAt": "2026-12-09T13:24:10.167Z",
+  "models": []
+}

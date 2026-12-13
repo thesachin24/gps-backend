@@ -1,0 +1,388 @@
+{
+  "type": 1,
+  "vehicle": "Two Wheeler",
+  "make": {
+    "id": 101,
+    "name": "Honda"
+  },
+  "status": "complete",
+  "totalModels": 75,
+  "generatedAt": "2026-12-09T13:23:36.833Z",
+  "models": [
+    {
+      "id": 102,
+      "name": "Activa 3G",
+      "mileage": 61
+    },
+    {
+      "id": 103,
+      "name": "Activa 4G",
+      "mileage": 60
+    },
+    {
+      "id": 104,
+      "name": "Activa i",
+      "mileage": 66
+    },
+    {
+      "id": 105,
+      "name": "Activa [2000-2015]",
+      "mileage": 55
+    },
+    {
+      "id": 106,
+      "name": "Africa Twin",
+      "mileage": 15
+    },
+    {
+      "id": 107,
+      "name": "Aviator",
+      "mileage": 66
+    },
+    {
+      "id": 108,
+      "name": "CB 250N",
+      "mileage": 32
+    },
+    {
+      "id": 109,
+      "name": "CB 400",
+      "mileage": 19.5
+    },
+    {
+      "id": 110,
+      "name": "CB Hornet 160R",
+      "mileage": 52
+    },
+    {
+      "id": 111,
+      "name": "CB Shine",
+      "mileage": 65
+    },
+    {
+      "id": 112,
+      "name": "CB ShineSP",
+      "mileage": 65
+    },
+    {
+      "id": 113,
+      "name": "CB Trigger",
+      "mileage": 60
+    },
+    {
+      "id": 114,
+      "name": "CB Twister",
+      "mileage": 84
+    },
+    {
+      "id": 115,
+      "name": "CB Unicorn",
+      "mileage": 60
+    },
+    {
+      "id": 116,
+      "name": "CB Unicorn 150",
+      "mileage": 60
+    },
+    {
+      "id": 117,
+      "name": "CB Unicorn 160",
+      "mileage": 62
+    },
+    {
+      "id": 118,
+      "name": "CB Unicorn Dazzler",
+      "mileage": 45
+    },
+    {
+      "id": 119,
+      "name": "CB1000R",
+      "mileage": 16
+    },
+    {
+      "id": 120,
+      "name": "CBF Stunner",
+      "mileage": 61
+    },
+    {
+      "id": 101,
+      "name": "Activa 125",
+      "mileage": 54
+    },
+    {
+      "id": 121,
+      "name": "CBR 400RR",
+      "mileage": 20
+    },
+    {
+      "id": 122,
+      "name": "CBR 600F2",
+      "mileage": 18
+    },
+    {
+      "id": 123,
+      "name": "CBR 600RR",
+      "mileage": 15
+    },
+    {
+      "id": 124,
+      "name": "CBR 900RR",
+      "mileage": 16.5
+    },
+    {
+      "id": 125,
+      "name": "CBR 954RR",
+      "mileage": 14.5
+    },
+    {
+      "id": 126,
+      "name": "CBR Fireblade",
+      "mileage": 18
+    },
+    {
+      "id": 127,
+      "name": "CBR1000RR Fireblade",
+      "mileage": 18
+    },
+    {
+      "id": 128,
+      "name": "CBR1000RR Fireblade [2014]",
+      "mileage": 16
+    },
+    {
+      "id": 129,
+      "name": "CBR150 R",
+      "mileage": 38
+    },
+    {
+      "id": 130,
+      "name": "CBR250R",
+      "mileage": 29
+    },
+    {
+      "id": 131,
+      "name": "CBR650F",
+      "mileage": 20
+    },
+    {
+      "id": 132,
+      "name": "CBX",
+      "mileage": 16.5
+    },
+    {
+      "id": 133,
+      "name": "CD 110 Dream",
+      "mileage": 65
+    },
+    {
+      "id": 134,
+      "name": "Cliq",
+      "mileage": 60
+    },
+    {
+      "id": 135,
+      "name": "CR",
+      "mileage": 35
+    },
+    {
+      "id": 136,
+      "name": "CRM",
+      "mileage": 17.5
+    },
+    {
+      "id": 137,
+      "name": "Dio",
+      "mileage": 66
+    },
+    {
+      "id": 138,
+      "name": "Dream Neo",
+      "mileage": 74
+    },
+    {
+      "id": 139,
+      "name": "Dream Yuga",
+      "mileage": 84
+    },
+    {
+      "id": 140,
+      "name": "Eterno",
+      "mileage": 45
+    },
+    {
+      "id": 141,
+      "name": "Gold Wing GL1800",
+      "mileage": 14
+    },
+    {
+      "id": 142,
+      "name": "Livo",
+      "mileage": 63
+    },
+    {
+      "id": 143,
+      "name": "Navi",
+      "mileage": 38
+    },
+    {
+      "id": 144,
+      "name": "NSR",
+      "mileage": 23
+    },
+    {
+      "id": 145,
+      "name": "S65",
+      "mileage": 80
+    },
+    {
+      "id": 146,
+      "name": "Super Magna",
+      "mileage": 19
+    },
+    {
+      "id": 147,
+      "name": "Valkyrie",
+      "mileage": 13
+    },
+    {
+      "id": 148,
+      "name": "VFR",
+      "mileage": 16
+    },
+    {
+      "id": 149,
+      "name": "VFR1200F",
+      "mileage": 18
+    },
+    {
+      "id": 150,
+      "name": "VT 1300CX",
+      "mileage": 20
+    },
+    {
+      "id": 151,
+      "name": "VTR100",
+      "mileage": 15
+    },
+    {
+      "id": 152,
+      "name": "XL",
+      "mileage": 24.5
+    },
+    {
+      "id": 153,
+      "name": "Grazia",
+      "mileage": 60
+    },
+    {
+      "id": 154,
+      "name": "Activa 5G",
+      "mileage": 60
+    },
+    {
+      "id": 155,
+      "name": "X-Blade",
+      "mileage": 47
+    },
+    {
+      "id": 10,
+      "name": "CB300R",
+      "mileage": null
+    },
+    {
+      "id": 24,
+      "name": "Activa 6G Dlx",
+      "mileage": null
+    },
+    {
+      "id": 25,
+      "name": "Activa 6G",
+      "mileage": null
+    },
+    {
+      "id": 37,
+      "name": "Hness CB350",
+      "mileage": null
+    },
+    {
+      "id": 38,
+      "name": "Hornet 2.0",
+      "mileage": null
+    },
+    {
+      "id": 44,
+      "name": "CB 350 RS",
+      "mileage": null
+    },
+    {
+      "id": 47,
+      "name": "SP 125",
+      "mileage": null
+    },
+    {
+      "id": 63,
+      "name": "Shine",
+      "mileage": null
+    },
+    {
+      "id": 86,
+      "name": "Activa 125 Premium Edition",
+      "mileage": null
+    },
+    {
+      "id": 90,
+      "name": "CB 200 X",
+      "mileage": null
+    },
+    {
+      "id": 198,
+      "name": "CB 350",
+      "mileage": null
+    },
+    {
+      "id": 2825,
+      "name": "CB300F",
+      "mileage": null
+    },
+    {
+      "id": 2831,
+      "name": "unicorn",
+      "mileage": null
+    },
+    {
+      "id": 2842,
+      "name": "SP 160",
+      "mileage": null
+    },
+    {
+      "id": 2843,
+      "name": "Activa Smart ",
+      "mileage": null
+    },
+    {
+      "id": 2869,
+      "name": " NX200",
+      "mileage": null
+    },
+    {
+      "id": 2874,
+      "name": "TV shine125",
+      "mileage": null
+    },
+    {
+      "id": 2875,
+      "name": "Shine 125",
+      "mileage": null
+    },
+    {
+      "id": 2880,
+      "name": "CB hornet 125",
+      "mileage": null
+    },
+    {
+      "id": 2900,
+      "name": "Honda NX 500",
+      "mileage": null
+    }
+  ]
+}

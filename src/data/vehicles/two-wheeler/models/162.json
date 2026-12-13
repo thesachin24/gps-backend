@@ -1,0 +1,43 @@
+{
+  "type": 1,
+  "vehicle": "Two Wheeler",
+  "make": {
+    "id": 162,
+    "name": "JNEVT"
+  },
+  "status": "complete",
+  "totalModels": 6,
+  "generatedAt": "2026-12-09T13:24:09.056Z",
+  "models": [
+    {
+      "id": 2812,
+      "name": "JMT1000HS",
+      "mileage": null
+    },
+    {
+      "id": 2813,
+      "name": "JMT10003K",
+      "mileage": null
+    },
+    {
+      "id": 2814,
+      "name": "PRIMO",
+      "mileage": null
+    },
+    {
+      "id": 2815,
+      "name": "PRIMO -S",
+      "mileage": null
+    },
+    {
+      "id": 2816,
+      "name": "PRIMO -PLUS",
+      "mileage": null
+    },
+    {
+      "id": 2817,
+      "name": "JMT 1000 HS 26",
+      "mileage": null
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "type": 1,
+  "vehicle": "Two Wheeler",
+  "make": {
+    "id": 139,
+    "name": "Tunwal"
+  },
+  "status": "complete",
+  "totalModels": 7,
+  "generatedAt": "2026-12-09T13:23:58.444Z",
+  "models": [
+    {
+      "id": 71,
+      "name": "Mini Lithino",
+      "mileage": null
+    },
+    {
+      "id": 72,
+      "name": "Lithino Li",
+      "mileage": null
+    },
+    {
+      "id": 73,
+      "name": "Lithino 2.0",
+      "mileage": null
+    },
+    {
+      "id": 74,
+      "name": "Sport63 48V",
+      "mileage": null
+    },
+    {
+      "id": 75,
+      "name": "Sport63 Alpha 48V",
+      "mileage": null
+    },
+    {
+      "id": 76,
+      "name": "Sport63 60V",
+      "mileage": null
+    },
+    {
+      "id": 77,
+      "name": "Roma",
+      "mileage": null
+    }
+  ]
+}

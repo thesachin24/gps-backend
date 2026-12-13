@@ -1,0 +1,203 @@
+{
+  "type": 2,
+  "vehicle": "Four Wheeler",
+  "make": {
+    "id": 45,
+    "name": "Tata"
+  },
+  "status": "complete",
+  "totalModels": 38,
+  "generatedAt": "2026-12-09T13:23:13.801Z",
+  "models": [
+    {
+      "id": 4500,
+      "name": "Aria [2014-2017]",
+      "mileage": 15.05
+    },
+    {
+      "id": 4501,
+      "name": "Bolt",
+      "mileage": 17.57
+    },
+    {
+      "id": 4502,
+      "name": "Hexa",
+      "mileage": 14.4
+    },
+    {
+      "id": 4503,
+      "name": "Indica eV2",
+      "mileage": 25
+    },
+    {
+      "id": 4504,
+      "name": "Indica V2",
+      "mileage": 25
+    },
+    {
+      "id": 4505,
+      "name": "Indigo eCS",
+      "mileage": 25
+    },
+    {
+      "id": 4506,
+      "name": "Movus",
+      "mileage": 15.16
+    },
+    {
+      "id": 4507,
+      "name": "Nano",
+      "mileage": 36
+    },
+    {
+      "id": 4508,
+      "name": "Nano GenX",
+      "mileage": 23.6
+    },
+    {
+      "id": 4509,
+      "name": "Nexon",
+      "mileage": 17.88
+    },
+    {
+      "id": 4510,
+      "name": "Safari Storme",
+      "mileage": 14
+    },
+    {
+      "id": 4511,
+      "name": "Safari [2015-2017]",
+      "mileage": 13.93
+    },
+    {
+      "id": 4512,
+      "name": "Sumo Gold",
+      "mileage": 14.7
+    },
+    {
+      "id": 4513,
+      "name": "Tiago",
+      "mileage": 23.84
+    },
+    {
+      "id": 4514,
+      "name": "Tigor",
+      "mileage": 21
+    },
+    {
+      "id": 4515,
+      "name": "Venture",
+      "mileage": 15.42
+    },
+    {
+      "id": 4516,
+      "name": "Vista Tech",
+      "mileage": 22.3
+    },
+    {
+      "id": 4517,
+      "name": "Xenon XT",
+      "mileage": 13.49
+    },
+    {
+      "id": 4518,
+      "name": "Zest",
+      "mileage": 17.57
+    },
+    {
+      "id": 3,
+      "name": "Tiago Revotron XZA",
+      "mileage": 23.84
+    },
+    {
+      "id": 6,
+      "name": "Harrier",
+      "mileage": null
+    },
+    {
+      "id": 19,
+      "name": "Hyva",
+      "mileage": null
+    },
+    {
+      "id": 25,
+      "name": "Magic Iris",
+      "mileage": null
+    },
+    {
+      "id": 26,
+      "name": "Altroz",
+      "mileage": null
+    },
+    {
+      "id": 32,
+      "name": "Winger",
+      "mileage": null
+    },
+    {
+      "id": 34,
+      "name": "Punch ",
+      "mileage": null
+    },
+    {
+      "id": 41,
+      "name": "Punch  petrol",
+      "mileage": null
+    },
+    {
+      "id": 43,
+      "name": "Magic",
+      "mileage": null
+    },
+    {
+      "id": 61,
+      "name": "Tata Safari 2023",
+      "mileage": null
+    },
+    {
+      "id": 64,
+      "name": "Tata Ace Megha",
+      "mileage": null
+    },
+    {
+      "id": 67,
+      "name": "Tata Indigo Manza",
+      "mileage": null
+    },
+    {
+      "id": 80,
+      "name": "Express EV",
+      "mileage": null
+    },
+    {
+      "id": 85,
+      "name": "Signa 4830",
+      "mileage": null
+    },
+    {
+      "id": 87,
+      "name": "Curvv",
+      "mileage": null
+    },
+    {
+      "id": 113,
+      "name": "Tata yodha cc 4×2 vx BSVI",
+      "mileage": null
+    },
+    {
+      "id": 115,
+      "name": "Sierra ",
+      "mileage": null
+    },
+    {
+      "id": 120,
+      "name": "safari 2021",
+      "mileage": null
+    },
+    {
+      "id": 125,
+      "name": "Safari",
+      "mileage": null
+    }
+  ]
+}

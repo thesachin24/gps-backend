@@ -1,0 +1,23 @@
+{
+  "type": 1,
+  "vehicle": "Two Wheeler",
+  "make": {
+    "id": 147,
+    "name": "Power EV"
+  },
+  "status": "complete",
+  "totalModels": 2,
+  "generatedAt": "2026-12-09T13:24:01.736Z",
+  "models": [
+    {
+      "id": 159,
+      "name": "P-Sport",
+      "mileage": null
+    },
+    {
+      "id": 160,
+      "name": "P-Sport+",
+      "mileage": null
+    }
+  ]
+}

@@ -1,0 +1,368 @@
+{
+  "type": 1,
+  "vehicle": "Two Wheeler",
+  "make": {
+    "id": 102,
+    "name": "Bajaj"
+  },
+  "status": "complete",
+  "totalModels": 71,
+  "generatedAt": "2026-12-09T13:23:37.412Z",
+  "models": [
+    {
+      "id": 233,
+      "name": "Pulsar 150",
+      "mileage": 65
+    },
+    {
+      "id": 235,
+      "name": "Pulsar 180",
+      "mileage": 45
+    },
+    {
+      "id": 237,
+      "name": "Pulsar 220 DTS-i",
+      "mileage": 38
+    },
+    {
+      "id": 240,
+      "name": "Pulsar 220S",
+      "mileage": 38
+    },
+    {
+      "id": 242,
+      "name": "Pulsar AS200",
+      "mileage": 42
+    },
+    {
+      "id": 243,
+      "name": "Pulsar NS160",
+      "mileage": 45
+    },
+    {
+      "id": 244,
+      "name": "Pulsar NS200",
+      "mileage": 40
+    },
+    {
+      "id": 245,
+      "name": "Pulsar RS200",
+      "mileage": 35
+    },
+    {
+      "id": 246,
+      "name": "Rave",
+      "mileage": 40
+    },
+    {
+      "id": 247,
+      "name": "Saffire",
+      "mileage": 50
+    },
+    {
+      "id": 248,
+      "name": "Spirit",
+      "mileage": 35
+    },
+    {
+      "id": 249,
+      "name": "Sunny Spice",
+      "mileage": 50
+    },
+    {
+      "id": 250,
+      "name": "Super",
+      "mileage": 99
+    },
+    {
+      "id": 251,
+      "name": "V12",
+      "mileage": 65
+    },
+    {
+      "id": 252,
+      "name": "V15",
+      "mileage": 57
+    },
+    {
+      "id": 253,
+      "name": "Wave",
+      "mileage": 50
+    },
+    {
+      "id": 254,
+      "name": "Wind",
+      "mileage": 55
+    },
+    {
+      "id": 255,
+      "name": "Xcd",
+      "mileage": 60
+    },
+    {
+      "id": 201,
+      "name": "Avenger 150 Street",
+      "mileage": 45
+    },
+    {
+      "id": 202,
+      "name": "Avenger 220 Cruise",
+      "mileage": 40
+    },
+    {
+      "id": 203,
+      "name": "Avenger 220 Street",
+      "mileage": 40
+    },
+    {
+      "id": 204,
+      "name": "Avenger [2015]",
+      "mileage": 34
+    },
+    {
+      "id": 205,
+      "name": "Boxer",
+      "mileage": 55
+    },
+    {
+      "id": 206,
+      "name": "Bravo",
+      "mileage": 40
+    },
+    {
+      "id": 207,
+      "name": "Byk",
+      "mileage": 89.5
+    },
+    {
+      "id": 208,
+      "name": "Caliber",
+      "mileage": 65
+    },
+    {
+      "id": 209,
+      "name": "Chetak [1972-2006]",
+      "mileage": 60
+    },
+    {
+      "id": 210,
+      "name": "Classic 1994",
+      "mileage": 60
+    },
+    {
+      "id": 211,
+      "name": "Ct",
+      "mileage": 89.5
+    },
+    {
+      "id": 212,
+      "name": "CT100",
+      "mileage": 89
+    },
+    {
+      "id": 213,
+      "name": "Cub",
+      "mileage": 40
+    },
+    {
+      "id": 214,
+      "name": "Discover 100",
+      "mileage": 84
+    },
+    {
+      "id": 215,
+      "name": "Discover 100 M",
+      "mileage": 84
+    },
+    {
+      "id": 216,
+      "name": "Discover 100 T",
+      "mileage": 56
+    },
+    {
+      "id": 217,
+      "name": "Discover 125",
+      "mileage": 82
+    },
+    {
+      "id": 218,
+      "name": "Discover 125 M",
+      "mileage": 65
+    },
+    {
+      "id": 219,
+      "name": "Discover 125 ST",
+      "mileage": 58
+    },
+    {
+      "id": 220,
+      "name": "Discover 125T",
+      "mileage": 68
+    },
+    {
+      "id": 221,
+      "name": "Discover 135",
+      "mileage": 65
+    },
+    {
+      "id": 222,
+      "name": "Discover 150",
+      "mileage": 63
+    },
+    {
+      "id": 223,
+      "name": "Discover 150F",
+      "mileage": 60
+    },
+    {
+      "id": 224,
+      "name": "Discover 150S",
+      "mileage": 60
+    },
+    {
+      "id": 225,
+      "name": "Discover125",
+      "mileage": 68
+    },
+    {
+      "id": 226,
+      "name": "Dominar 400",
+      "mileage": 26
+    },
+    {
+      "id": 227,
+      "name": "Kristal",
+      "mileage": 50
+    },
+    {
+      "id": 228,
+      "name": "Legend",
+      "mileage": 40
+    },
+    {
+      "id": 229,
+      "name": "M80",
+      "mileage": 55
+    },
+    {
+      "id": 230,
+      "name": "Platina",
+      "mileage": 90
+    },
+    {
+      "id": 231,
+      "name": "Priya",
+      "mileage": 45
+    },
+    {
+      "id": 232,
+      "name": "Pulsar 135 LS",
+      "mileage": 64
+    },
+    {
+      "id": 234,
+      "name": "Pulsar 150 [2001-2011]",
+      "mileage": 65
+    },
+    {
+      "id": 236,
+      "name": "Pulsar 200",
+      "mileage": 36
+    },
+    {
+      "id": 238,
+      "name": "Pulsar 220 Fi",
+      "mileage": 38
+    },
+    {
+      "id": 239,
+      "name": "Pulsar 220F",
+      "mileage": 38
+    },
+    {
+      "id": 241,
+      "name": "Pulsar AS150",
+      "mileage": 53
+    },
+    {
+      "id": 256,
+      "name": "Avenger Street 180",
+      "mileage": 48
+    },
+    {
+      "id": 257,
+      "name": "Discover 110",
+      "mileage": 82
+    },
+    {
+      "id": 9,
+      "name": "Avenger Street 160",
+      "mileage": null
+    },
+    {
+      "id": 18,
+      "name": "Pulsar 125",
+      "mileage": null
+    },
+    {
+      "id": 28,
+      "name": "Dominar 250",
+      "mileage": null
+    },
+    {
+      "id": 64,
+      "name": "CT 100X",
+      "mileage": null
+    },
+    {
+      "id": 69,
+      "name": "Pulsar N250",
+      "mileage": null
+    },
+    {
+      "id": 70,
+      "name": "Pulsar F250",
+      "mileage": null
+    },
+    {
+      "id": 157,
+      "name": "Pulsar NS 160",
+      "mileage": null
+    },
+    {
+      "id": 158,
+      "name": "Pulsar N160",
+      "mileage": null
+    },
+    {
+      "id": 164,
+      "name": "Pulsar NS 125",
+      "mileage": null
+    },
+    {
+      "id": 176,
+      "name": "CT 110X",
+      "mileage": null
+    },
+    {
+      "id": 177,
+      "name": "Pulsar P150",
+      "mileage": null
+    },
+    {
+      "id": 194,
+      "name": "Pulsar N150",
+      "mileage": null
+    },
+    {
+      "id": 2805,
+      "name": "Pulsar NS400Z",
+      "mileage": null
+    },
+    {
+      "id": 2826,
+      "name": "Freedom",
+      "mileage": null
+    }
+  ]
+}

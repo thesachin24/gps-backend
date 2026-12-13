@@ -1,0 +1,53 @@
+{
+  "type": 2,
+  "vehicle": "Four Wheeler",
+  "make": {
+    "id": 41,
+    "name": "Rolls-Royce"
+  },
+  "status": "complete",
+  "totalModels": 8,
+  "generatedAt": "2026-12-09T13:23:11.565Z",
+  "models": [
+    {
+      "id": 4100,
+      "name": "Dawn",
+      "mileage": 9.8
+    },
+    {
+      "id": 4101,
+      "name": "Drophead Coupe",
+      "mileage": 6.75
+    },
+    {
+      "id": 4102,
+      "name": "Ghost",
+      "mileage": 10.2
+    },
+    {
+      "id": 4103,
+      "name": "Ghost Series II",
+      "mileage": 9.52
+    },
+    {
+      "id": 4104,
+      "name": "Phantom Coupe",
+      "mileage": 6.75
+    },
+    {
+      "id": 4105,
+      "name": "Phantom VIII",
+      "mileage": 6.71
+    },
+    {
+      "id": 4106,
+      "name": "Phantom [2016-2018]",
+      "mileage": 7
+    },
+    {
+      "id": 4107,
+      "name": "Wraith",
+      "mileage": 10
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "type": 4,
+  "vehicle": "Heavy Vehicle",
+  "make": {
+    "id": 16,
+    "name": "Piaggio"
+  },
+  "status": "complete",
+  "totalModels": 5,
+  "generatedAt": "2026-12-13T13:26:54.383Z",
+  "models": [
+    {
+      "id": 1601,
+      "name": "Ape",
+      "mileage": null
+    },
+    {
+      "id": 1602,
+      "name": "Ape Delivery Van",
+      "mileage": null
+    },
+    {
+      "id": 1603,
+      "name": "Porter 1000",
+      "mileage": null
+    },
+    {
+      "id": 1604,
+      "name": "Porter 600",
+      "mileage": null
+    },
+    {
+      "id": 1605,
+      "name": "Porter 700",
+      "mileage": null
+    }
+  ]
+}

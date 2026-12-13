@@ -1,0 +1,28 @@
+{
+  "type": 1,
+  "vehicle": "Two Wheeler",
+  "make": {
+    "id": 135,
+    "name": "Yezdi"
+  },
+  "status": "complete",
+  "totalModels": 3,
+  "generatedAt": "2026-12-09T13:23:56.253Z",
+  "models": [
+    {
+      "id": 52,
+      "name": "Scrambler",
+      "mileage": null
+    },
+    {
+      "id": 53,
+      "name": "Adventure",
+      "mileage": null
+    },
+    {
+      "id": 2849,
+      "name": "Roadster",
+      "mileage": null
+    }
+  ]
+}

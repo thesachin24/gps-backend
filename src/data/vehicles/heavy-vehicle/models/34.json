@@ -1,0 +1,12 @@
+{
+  "type": 4,
+  "vehicle": "Heavy Vehicle",
+  "make": {
+    "id": 34,
+    "name": "Mahindra Arjun - 605 DI"
+  },
+  "status": "complete",
+  "totalModels": 0,
+  "generatedAt": "2026-12-13T13:27:01.466Z",
+  "models": []
+}

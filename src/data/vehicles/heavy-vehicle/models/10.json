@@ -1,0 +1,33 @@
+{
+  "type": 4,
+  "vehicle": "Heavy Vehicle",
+  "make": {
+    "id": 10,
+    "name": "Isuzu"
+  },
+  "status": "complete",
+  "totalModels": 4,
+  "generatedAt": "2026-12-13T13:26:51.076Z",
+  "models": [
+    {
+      "id": 1001,
+      "name": "D-MAX",
+      "mileage": null
+    },
+    {
+      "id": 1002,
+      "name": "D-Max S-Cab",
+      "mileage": null
+    },
+    {
+      "id": 1003,
+      "name": "D-MAX V-Cross",
+      "mileage": null
+    },
+    {
+      "id": 155,
+      "name": "SML S7",
+      "mileage": null
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "type": 1,
+  "vehicle": "Two Wheeler",
+  "make": {
+    "id": 149,
+    "name": "Evolet"
+  },
+  "status": "complete",
+  "totalModels": 1,
+  "generatedAt": "2026-12-09T13:24:02.850Z",
+  "models": [
+    {
+      "id": 163,
+      "name": "Dhanno",
+      "mileage": null
+    }
+  ]
+}

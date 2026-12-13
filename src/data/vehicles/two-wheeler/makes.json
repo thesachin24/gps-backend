@@ -1,0 +1,472 @@
+{
+  "type": 1,
+  "vehicle": "Two Wheeler",
+  "totalMakes": 116,
+  "generatedAt": "2026-12-09T13:23:36.799Z",
+  "makes": [
+    {
+      "id": 101,
+      "name": "Honda"
+    },
+    {
+      "id": 102,
+      "name": "Bajaj"
+    },
+    {
+      "id": 103,
+      "name": "Hero"
+    },
+    {
+      "id": 104,
+      "name": "TVS"
+    },
+    {
+      "id": 105,
+      "name": "Royal Enfield"
+    },
+    {
+      "id": 106,
+      "name": "Yamaha"
+    },
+    {
+      "id": 107,
+      "name": "Suzuki"
+    },
+    {
+      "id": 108,
+      "name": "KTM"
+    },
+    {
+      "id": 109,
+      "name": "Mahindra"
+    },
+    {
+      "id": 110,
+      "name": "Harley Davidson"
+    },
+    {
+      "id": 111,
+      "name": "Aprilia"
+    },
+    {
+      "id": 112,
+      "name": "Benelli"
+    },
+    {
+      "id": 113,
+      "name": "BMW"
+    },
+    {
+      "id": 114,
+      "name": "Ducati"
+    },
+    {
+      "id": 115,
+      "name": "Hero Electric"
+    },
+    {
+      "id": 116,
+      "name": "Hero Honda"
+    },
+    {
+      "id": 117,
+      "name": "Hyosung"
+    },
+    {
+      "id": 118,
+      "name": "Indian"
+    },
+    {
+      "id": 119,
+      "name": "Kawasaki"
+    },
+    {
+      "id": 120,
+      "name": "LML"
+    },
+    {
+      "id": 121,
+      "name": "Moto Guzzi"
+    },
+    {
+      "id": 122,
+      "name": "MV Agusta"
+    },
+    {
+      "id": 123,
+      "name": "Tork"
+    },
+    {
+      "id": 124,
+      "name": "Triumph"
+    },
+    {
+      "id": 125,
+      "name": "UM"
+    },
+    {
+      "id": 126,
+      "name": "Vespa"
+    },
+    {
+      "id": 127,
+      "name": "Yo"
+    },
+    {
+      "id": 128,
+      "name": "Jawa"
+    },
+    {
+      "id": 129,
+      "name": "Husqvarna"
+    },
+    {
+      "id": 130,
+      "name": "GT Force"
+    },
+    {
+      "id": 131,
+      "name": "Kinetic"
+    },
+    {
+      "id": 132,
+      "name": "CFMOTO"
+    },
+    {
+      "id": 133,
+      "name": "Ozotech"
+    },
+    {
+      "id": 134,
+      "name": "Devot Motors"
+    },
+    {
+      "id": 135,
+      "name": "Yezdi"
+    },
+    {
+      "id": 136,
+      "name": "Okinawa"
+    },
+    {
+      "id": 137,
+      "name": "Revolt"
+    },
+    {
+      "id": 138,
+      "name": "USHA EV"
+    },
+    {
+      "id": 139,
+      "name": "Tunwal"
+    },
+    {
+      "id": 140,
+      "name": "Ampere"
+    },
+    {
+      "id": 141,
+      "name": "Yug Bike"
+    },
+    {
+      "id": 142,
+      "name": "battre "
+    },
+    {
+      "id": 144,
+      "name": "Okaya"
+    },
+    {
+      "id": 146,
+      "name": "Joy E Bike"
+    },
+    {
+      "id": 147,
+      "name": "Power EV"
+    },
+    {
+      "id": 148,
+      "name": "OLA"
+    },
+    {
+      "id": 149,
+      "name": "Evolet"
+    },
+    {
+      "id": 150,
+      "name": "Tiranga"
+    },
+    {
+      "id": 151,
+      "name": "Lambretta"
+    },
+    {
+      "id": 152,
+      "name": "Argon"
+    },
+    {
+      "id": 153,
+      "name": "Enigma"
+    },
+    {
+      "id": 154,
+      "name": "Bgauss"
+    },
+    {
+      "id": 155,
+      "name": "PURE"
+    },
+    {
+      "id": 156,
+      "name": "Speed 400"
+    },
+    {
+      "id": 157,
+      "name": "Hayasa "
+    },
+    {
+      "id": 159,
+      "name": "Rhyno EV's"
+    },
+    {
+      "id": 160,
+      "name": "Bounce Infinity"
+    },
+    {
+      "id": 162,
+      "name": "JNEVT"
+    },
+    {
+      "id": 163,
+      "name": "IVoomi"
+    },
+    {
+      "id": 165,
+      "name": "F850 GSA"
+    },
+    {
+      "id": 167,
+      "name": "Lectrix EV"
+    },
+    {
+      "id": 168,
+      "name": "Yatri"
+    },
+    {
+      "id": 169,
+      "name": "Udaan"
+    },
+    {
+      "id": 170,
+      "name": "SAARTHI"
+    },
+    {
+      "id": 171,
+      "name": "PANTHER"
+    },
+    {
+      "id": 172,
+      "name": "SINGHAM"
+    },
+    {
+      "id": 173,
+      "name": "OBA"
+    },
+    {
+      "id": 174,
+      "name": "VICTORY"
+    },
+    {
+      "id": 175,
+      "name": "SHIGAN EVOLTZ"
+    },
+    {
+      "id": 176,
+      "name": "PIAGGIO"
+    },
+    {
+      "id": 177,
+      "name": "PRAKRAM"
+    },
+    {
+      "id": 178,
+      "name": "LOHIA"
+    },
+    {
+      "id": 179,
+      "name": "EBLU"
+    },
+    {
+      "id": 180,
+      "name": "ZAPPIT"
+    },
+    {
+      "id": 181,
+      "name": "DIVYA ENTERPRISES"
+    },
+    {
+      "id": 182,
+      "name": "Rilox"
+    },
+    {
+      "id": 187,
+      "name": "BSA"
+    },
+    {
+      "id": 188,
+      "name": "Numeros Motors"
+    },
+    {
+      "id": 189,
+      "name": "Guerrilla 450"
+    },
+    {
+      "id": 190,
+      "name": "Freedom"
+    },
+    {
+      "id": 191,
+      "name": "Ather"
+    },
+    {
+      "id": 192,
+      "name": "BMR EV"
+    },
+    {
+      "id": 193,
+      "name": "SP 160"
+    },
+    {
+      "id": 194,
+      "name": "Quantum "
+    },
+    {
+      "id": 195,
+      "name": "Omega "
+    },
+    {
+      "id": 196,
+      "name": "Buziness Lite Log9"
+    },
+    {
+      "id": 197,
+      "name": "Quantum"
+    },
+    {
+      "id": 198,
+      "name": "Shema E- Vehicle Eagle"
+    },
+    {
+      "id": 199,
+      "name": "Matter"
+    },
+    {
+      "id": 200,
+      "name": "Scram 440"
+    },
+    {
+      "id": 201,
+      "name": "Super Splender BS4"
+    },
+    {
+      "id": 202,
+      "name": "BEAM"
+    },
+    {
+      "id": 203,
+      "name": "ZELIO"
+    },
+    {
+      "id": 204,
+      "name": "2025"
+    },
+    {
+      "id": 209,
+      "name": "HIGHFLOW"
+    },
+    {
+      "id": 216,
+      "name": "S 1 PRO"
+    },
+    {
+      "id": 217,
+      "name": "Glamour Xtec 125"
+    },
+    {
+      "id": 218,
+      "name": "Komaki"
+    },
+    {
+      "id": 219,
+      "name": "HERO"
+    },
+    {
+      "id": 220,
+      "name": "glamour x 125"
+    },
+    {
+      "id": 221,
+      "name": "NX200"
+    },
+    {
+      "id": 222,
+      "name": "Dao"
+    },
+    {
+      "id": 223,
+      "name": "Keeway"
+    },
+    {
+      "id": 226,
+      "name": "Hero Magrit440"
+    },
+    {
+      "id": 227,
+      "name": "TVS Apache RTX"
+    },
+    {
+      "id": 228,
+      "name": "fzs v4.0"
+    },
+    {
+      "id": 239,
+      "name": "Fzs v4.0"
+    },
+    {
+      "id": 240,
+      "name": "Xafar"
+    },
+    {
+      "id": 241,
+      "name": "EV"
+    },
+    {
+      "id": 242,
+      "name": "Ola Electric"
+    },
+    {
+      "id": 245,
+      "name": "Ola"
+    },
+    {
+      "id": 246,
+      "name": "SHEMA"
+    },
+    {
+      "id": 247,
+      "name": "I.M.IMPEX"
+    },
+    {
+      "id": 248,
+      "name": "NPWT"
+    },
+    {
+      "id": 249,
+      "name": "HERO MOTOCORP LTD"
+    },
+    {
+      "id": 251,
+      "name": "Himalayan 440 "
+    }
+  ]
+}

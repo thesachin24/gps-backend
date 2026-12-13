@@ -1,0 +1,18 @@
+{
+  "type": 1,
+  "vehicle": "Two Wheeler",
+  "make": {
+    "id": 187,
+    "name": "BSA"
+  },
+  "status": "complete",
+  "totalModels": 1,
+  "generatedAt": "2026-12-09T13:24:20.185Z",
+  "models": [
+    {
+      "id": 2827,
+      "name": "Goldstar 650",
+      "mileage": null
+    }
+  ]
+}

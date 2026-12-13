@@ -1,0 +1,23 @@
+{
+  "type": 2,
+  "vehicle": "Four Wheeler",
+  "make": {
+    "id": 58,
+    "name": "Innova"
+  },
+  "status": "complete",
+  "totalModels": 2,
+  "generatedAt": "2026-12-09T13:23:20.951Z",
+  "models": [
+    {
+      "id": 76,
+      "name": "hycross",
+      "mileage": null
+    },
+    {
+      "id": 93,
+      "name": "crysta",
+      "mileage": null
+    }
+  ]
+}

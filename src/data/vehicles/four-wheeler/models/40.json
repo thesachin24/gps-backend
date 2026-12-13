@@ -1,0 +1,58 @@
+{
+  "type": 2,
+  "vehicle": "Four Wheeler",
+  "make": {
+    "id": 40,
+    "name": "Renault"
+  },
+  "status": "complete",
+  "totalModels": 9,
+  "generatedAt": "2026-12-09T13:23:11.018Z",
+  "models": [
+    {
+      "id": 4000,
+      "name": "Captur",
+      "mileage": 13.87
+    },
+    {
+      "id": 4001,
+      "name": "Duster",
+      "mileage": 13.6
+    },
+    {
+      "id": 4002,
+      "name": "Fluence [2014-2017]",
+      "mileage": 20
+    },
+    {
+      "id": 4003,
+      "name": "Koleos [2014-2017]",
+      "mileage": 17.15
+    },
+    {
+      "id": 4004,
+      "name": "Kwid",
+      "mileage": 25.17
+    },
+    {
+      "id": 4005,
+      "name": "Lodgy",
+      "mileage": 21.04
+    },
+    {
+      "id": 4006,
+      "name": "Scala [2012-2017]",
+      "mileage": 14
+    },
+    {
+      "id": 18,
+      "name": "Triber",
+      "mileage": null
+    },
+    {
+      "id": 44,
+      "name": "Kiger",
+      "mileage": null
+    }
+  ]
+}

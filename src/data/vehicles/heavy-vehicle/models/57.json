@@ -1,0 +1,18 @@
+{
+  "type": 4,
+  "vehicle": "Heavy Vehicle",
+  "make": {
+    "id": 57,
+    "name": "John Deere "
+  },
+  "status": "complete",
+  "totalModels": 1,
+  "generatedAt": "2026-12-13T13:27:13.939Z",
+  "models": [
+    {
+      "id": 150,
+      "name": "5050D",
+      "mileage": null
+    }
+  ]
+}

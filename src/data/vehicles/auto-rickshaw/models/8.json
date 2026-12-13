@@ -1,0 +1,18 @@
+{
+  "type": 3,
+  "vehicle": "Auto Rickshaw",
+  "make": {
+    "id": 8,
+    "name": "Plaudit"
+  },
+  "status": "complete",
+  "totalModels": 1,
+  "generatedAt": "2026-12-09T13:27:37.484Z",
+  "models": [
+    {
+      "id": 5,
+      "name": " E Rickshaw ",
+      "mileage": null
+    }
+  ]
+}

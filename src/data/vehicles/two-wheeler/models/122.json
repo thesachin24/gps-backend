@@ -1,0 +1,48 @@
+{
+  "type": 1,
+  "vehicle": "Two Wheeler",
+  "make": {
+    "id": 122,
+    "name": "MV Agusta"
+  },
+  "status": "complete",
+  "totalModels": 7,
+  "generatedAt": "2026-12-09T13:23:49.113Z",
+  "models": [
+    {
+      "id": 2201,
+      "name": "Brutale 1090",
+      "mileage": 11
+    },
+    {
+      "id": 2202,
+      "name": "Brutale 1090 RR",
+      "mileage": 11
+    },
+    {
+      "id": 2203,
+      "name": "Brutale 800",
+      "mileage": 19
+    },
+    {
+      "id": 2204,
+      "name": "F3 800",
+      "mileage": 19
+    },
+    {
+      "id": 2205,
+      "name": "F4",
+      "mileage": 15.7
+    },
+    {
+      "id": 2206,
+      "name": "F4 RC",
+      "mileage": 12
+    },
+    {
+      "id": 2207,
+      "name": "F4 RR",
+      "mileage": 12
+    }
+  ]
+}

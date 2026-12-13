@@ -1,0 +1,33 @@
+{
+  "type": 2,
+  "vehicle": "Four Wheeler",
+  "make": {
+    "id": 15,
+    "name": "Force Motors"
+  },
+  "status": "complete",
+  "totalModels": 4,
+  "generatedAt": "2026-12-09T13:22:57.263Z",
+  "models": [
+    {
+      "id": 1500,
+      "name": "Force One",
+      "mileage": 17
+    },
+    {
+      "id": 1501,
+      "name": "Gurkha",
+      "mileage": 17
+    },
+    {
+      "id": 21,
+      "name": "Toofan",
+      "mileage": null
+    },
+    {
+      "id": 86,
+      "name": "Tempo",
+      "mileage": null
+    }
+  ]
+}

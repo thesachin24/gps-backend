@@ -1,0 +1,18 @@
+{
+  "type": 1,
+  "vehicle": "Two Wheeler",
+  "make": {
+    "id": 240,
+    "name": "Xafar"
+  },
+  "status": "complete",
+  "totalModels": 1,
+  "generatedAt": "2026-12-09T13:24:38.657Z",
+  "models": [
+    {
+      "id": 2888,
+      "name": "Single Light Kenzo",
+      "mileage": null
+    }
+  ]
+}

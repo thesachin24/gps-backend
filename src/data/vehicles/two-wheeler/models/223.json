@@ -1,0 +1,28 @@
+{
+  "type": 1,
+  "vehicle": "Two Wheeler",
+  "make": {
+    "id": 223,
+    "name": "Keeway"
+  },
+  "status": "complete",
+  "totalModels": 3,
+  "generatedAt": "2026-12-09T13:24:35.763Z",
+  "models": [
+    {
+      "id": 2873,
+      "name": "Model vieste 300 be",
+      "mileage": null
+    },
+    {
+      "id": 2876,
+      "name": "Benda C302V",
+      "mileage": null
+    },
+    {
+      "id": 2877,
+      "name": "V302C",
+      "mileage": null
+    }
+  ]
+}

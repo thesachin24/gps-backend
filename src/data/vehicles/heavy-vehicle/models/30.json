@@ -1,0 +1,38 @@
+{
+  "type": 4,
+  "vehicle": "Heavy Vehicle",
+  "make": {
+    "id": 30,
+    "name": "Sonalika"
+  },
+  "status": "complete",
+  "totalModels": 5,
+  "generatedAt": "2026-12-13T13:26:59.307Z",
+  "models": [
+    {
+      "id": 34,
+      "name": "DI 47 Rx Sikander",
+      "mileage": null
+    },
+    {
+      "id": 63,
+      "name": "Swaraj 744 FE",
+      "mileage": null
+    },
+    {
+      "id": 88,
+      "name": "DI-740 III",
+      "mileage": null
+    },
+    {
+      "id": 117,
+      "name": "DI-35 ",
+      "mileage": null
+    },
+    {
+      "id": 145,
+      "name": "Sonalika DI 50 Sikandar",
+      "mileage": null
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "type": 1,
+  "vehicle": "Two Wheeler",
+  "make": {
+    "id": 127,
+    "name": "Yo"
+  },
+  "status": "complete",
+  "totalModels": 6,
+  "generatedAt": "2026-12-09T13:23:51.882Z",
+  "models": [
+    {
+      "id": 2706,
+      "name": "Xplor",
+      "mileage": 0
+    },
+    {
+      "id": 2701,
+      "name": "Electron",
+      "mileage": 0
+    },
+    {
+      "id": 2702,
+      "name": "Electron ER",
+      "mileage": 0
+    },
+    {
+      "id": 2703,
+      "name": "EXL",
+      "mileage": 0
+    },
+    {
+      "id": 2704,
+      "name": "Spark",
+      "mileage": 0
+    },
+    {
+      "id": 2705,
+      "name": "Style",
+      "mileage": 0
+    }
+  ]
+}

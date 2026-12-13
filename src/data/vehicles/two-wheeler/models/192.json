@@ -1,0 +1,53 @@
+{
+  "type": 1,
+  "vehicle": "Two Wheeler",
+  "make": {
+    "id": 192,
+    "name": "BMR EV"
+  },
+  "status": "complete",
+  "totalModels": 8,
+  "generatedAt": "2026-12-09T13:24:23.049Z",
+  "models": [
+    {
+      "id": 2834,
+      "name": "SIGNATURE",
+      "mileage": null
+    },
+    {
+      "id": 2835,
+      "name": "SONIC",
+      "mileage": null
+    },
+    {
+      "id": 2836,
+      "name": "BRIGADIER",
+      "mileage": null
+    },
+    {
+      "id": 2837,
+      "name": "BRIGADIER RS",
+      "mileage": null
+    },
+    {
+      "id": 2838,
+      "name": "HL-200",
+      "mileage": null
+    },
+    {
+      "id": 2839,
+      "name": "HL-200 Lite",
+      "mileage": null
+    },
+    {
+      "id": 2840,
+      "name": "HL-500",
+      "mileage": null
+    },
+    {
+      "id": 2841,
+      "name": "BLISS",
+      "mileage": null
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "type": 3,
+  "vehicle": "Auto Rickshaw",
+  "make": {
+    "id": 17,
+    "name": "Ape Xtra LDX 300"
+  },
+  "status": "complete",
+  "totalModels": 0,
+  "generatedAt": "2026-12-09T13:27:42.447Z",
+  "models": []
+}

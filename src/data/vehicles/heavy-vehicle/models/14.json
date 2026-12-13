@@ -1,0 +1,58 @@
+{
+  "type": 4,
+  "vehicle": "Heavy Vehicle",
+  "make": {
+    "id": 14,
+    "name": "Man"
+  },
+  "status": "complete",
+  "totalModels": 9,
+  "generatedAt": "2026-12-13T13:26:53.276Z",
+  "models": [
+    {
+      "id": 1401,
+      "name": "CLA 16.250 EVO 4X2",
+      "mileage": null
+    },
+    {
+      "id": 1402,
+      "name": "CLA 25.250 EVO 6X4",
+      "mileage": null
+    },
+    {
+      "id": 1403,
+      "name": "CLA 25.300 EVO 6X4",
+      "mileage": null
+    },
+    {
+      "id": 1404,
+      "name": "CLA 31.300 EVO 8X2",
+      "mileage": null
+    },
+    {
+      "id": 1405,
+      "name": "CLA 31.300 EVO 8X4",
+      "mileage": null
+    },
+    {
+      "id": 1406,
+      "name": "CLA 40.250 EVO 4X2",
+      "mileage": null
+    },
+    {
+      "id": 1407,
+      "name": "CLA 40.300 EVO 4X2",
+      "mileage": null
+    },
+    {
+      "id": 1408,
+      "name": "CLA 49.250 EVO 6X4",
+      "mileage": null
+    },
+    {
+      "id": 1409,
+      "name": "CLA 49.300 EVO 6X4",
+      "mileage": null
+    }
+  ]
+}

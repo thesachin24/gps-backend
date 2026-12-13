@@ -1,0 +1,23 @@
+{
+  "type": 1,
+  "vehicle": "Two Wheeler",
+  "make": {
+    "id": 157,
+    "name": "Hayasa "
+  },
+  "status": "complete",
+  "totalModels": 2,
+  "generatedAt": "2026-12-09T13:24:07.413Z",
+  "models": [
+    {
+      "id": 184,
+      "name": " Vijay 2000nxt",
+      "mileage": null
+    },
+    {
+      "id": 185,
+      "name": "Nirbhar",
+      "mileage": null
+    }
+  ]
+}

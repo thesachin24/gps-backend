@@ -1,0 +1,33 @@
+{
+  "type": 3,
+  "vehicle": "Auto Rickshaw",
+  "make": {
+    "id": 1,
+    "name": "Atul"
+  },
+  "status": "complete",
+  "totalModels": 4,
+  "generatedAt": "2026-12-09T13:27:33.629Z",
+  "models": [
+    {
+      "id": 100,
+      "name": "GEM",
+      "mileage": null
+    },
+    {
+      "id": 101,
+      "name": "Gemini",
+      "mileage": null
+    },
+    {
+      "id": 102,
+      "name": "Shakti",
+      "mileage": null
+    },
+    {
+      "id": 103,
+      "name": "Smart",
+      "mileage": null
+    }
+  ]
+}

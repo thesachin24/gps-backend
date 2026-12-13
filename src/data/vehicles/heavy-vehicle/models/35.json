@@ -1,0 +1,18 @@
+{
+  "type": 4,
+  "vehicle": "Heavy Vehicle",
+  "make": {
+    "id": 35,
+    "name": "Zoomlion India Pvt Ltd"
+  },
+  "status": "complete",
+  "totalModels": 1,
+  "generatedAt": "2026-12-13T13:27:02.028Z",
+  "models": [
+    {
+      "id": 49,
+      "name": "QY-125",
+      "mileage": null
+    }
+  ]
+}

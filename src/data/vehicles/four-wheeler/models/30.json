@@ -1,0 +1,223 @@
+{
+  "type": 2,
+  "vehicle": "Four Wheeler",
+  "make": {
+    "id": 30,
+    "name": "Maruti Suzuki"
+  },
+  "status": "complete",
+  "totalModels": 42,
+  "generatedAt": "2026-12-09T13:23:05.497Z",
+  "models": [
+    {
+      "id": 3000,
+      "name": "Alto 800",
+      "mileage": 24.7
+    },
+    {
+      "id": 3001,
+      "name": "Alto K10",
+      "mileage": 24.07
+    },
+    {
+      "id": 3002,
+      "name": "Baleno",
+      "mileage": 21.4
+    },
+    {
+      "id": 3003,
+      "name": "Celerio",
+      "mileage": 23.1
+    },
+    {
+      "id": 3004,
+      "name": "Celerio X",
+      "mileage": 23.1
+    },
+    {
+      "id": 3005,
+      "name": "Celerio [2014-2017]",
+      "mileage": 23.1
+    },
+    {
+      "id": 3006,
+      "name": "Ciaz",
+      "mileage": 21.56
+    },
+    {
+      "id": 3007,
+      "name": "Dzire",
+      "mileage": 22
+    },
+    {
+      "id": 3008,
+      "name": "Eeco",
+      "mileage": 16.2
+    },
+    {
+      "id": 3009,
+      "name": "Ertiga",
+      "mileage": 19.34
+    },
+    {
+      "id": 3010,
+      "name": "Gypsy",
+      "mileage": 11.96
+    },
+    {
+      "id": 3011,
+      "name": "Ignis",
+      "mileage": 20.89
+    },
+    {
+      "id": 3012,
+      "name": "Omni",
+      "mileage": 16.8
+    },
+    {
+      "id": 3013,
+      "name": "S-Cross",
+      "mileage": 24
+    },
+    {
+      "id": 3014,
+      "name": "S-Cross [2014-2017]",
+      "mileage": 23.65
+    },
+    {
+      "id": 3015,
+      "name": "Swift",
+      "mileage": 22
+    },
+    {
+      "id": 3016,
+      "name": "Swift [2014-2018]",
+      "mileage": 25.2
+    },
+    {
+      "id": 3017,
+      "name": "Versa",
+      "mileage": 11.3
+    },
+    {
+      "id": 3018,
+      "name": "Vitara Brezza",
+      "mileage": 24.29
+    },
+    {
+      "id": 3019,
+      "name": "Wagon R 1.0",
+      "mileage": 20.5
+    },
+    {
+      "id": 1,
+      "name": "Ritz",
+      "mileage": 20
+    },
+    {
+      "id": 5,
+      "name": "SX4",
+      "mileage": 16.51
+    },
+    {
+      "id": 13,
+      "name": "S-Presso",
+      "mileage": null
+    },
+    {
+      "id": 23,
+      "name": "Super Carry",
+      "mileage": null
+    },
+    {
+      "id": 27,
+      "name": "A Star",
+      "mileage": null
+    },
+    {
+      "id": 28,
+      "name": "800",
+      "mileage": null
+    },
+    {
+      "id": 30,
+      "name": "Wagon R",
+      "mileage": null
+    },
+    {
+      "id": 35,
+      "name": "Zen ESTILO ",
+      "mileage": null
+    },
+    {
+      "id": 37,
+      "name": "S-Presso VXI Plus",
+      "mileage": null
+    },
+    {
+      "id": 53,
+      "name": "FRONX",
+      "mileage": null
+    },
+    {
+      "id": 54,
+      "name": "XL6",
+      "mileage": null
+    },
+    {
+      "id": 56,
+      "name": "Super Carry - CNG",
+      "mileage": null
+    },
+    {
+      "id": 59,
+      "name": "Grand Vitara Hybrid",
+      "mileage": null
+    },
+    {
+      "id": 70,
+      "name": "Brezza",
+      "mileage": null
+    },
+    {
+      "id": 73,
+      "name": "Jimny",
+      "mileage": null
+    },
+    {
+      "id": 81,
+      "name": "Swift",
+      "mileage": null
+    },
+    {
+      "id": 84,
+      "name": "ertiga",
+      "mileage": null
+    },
+    {
+      "id": 97,
+      "name": "Tour S",
+      "mileage": null
+    },
+    {
+      "id": 116,
+      "name": "Victoris zxi",
+      "mileage": null
+    },
+    {
+      "id": 118,
+      "name": "Tour M",
+      "mileage": null
+    },
+    {
+      "id": 121,
+      "name": "Eeco ",
+      "mileage": null
+    },
+    {
+      "id": 122,
+      "name": "EECO",
+      "mileage": null
+    }
+  ]
+}

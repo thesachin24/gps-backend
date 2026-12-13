@@ -1,0 +1,113 @@
+{
+  "type": 1,
+  "vehicle": "Two Wheeler",
+  "make": {
+    "id": 111,
+    "name": "Aprilia"
+  },
+  "status": "complete",
+  "totalModels": 20,
+  "generatedAt": "2026-12-09T13:23:42.786Z",
+  "models": [
+    {
+      "id": 1101,
+      "name": "Caponord 1200 ABS",
+      "mileage": 18
+    },
+    {
+      "id": 1102,
+      "name": "Caponord 1200 ABS Travel",
+      "mileage": 18
+    },
+    {
+      "id": 1103,
+      "name": "Caponord 1200 Rally",
+      "mileage": 18
+    },
+    {
+      "id": 1104,
+      "name": "Dorsoduro 1200 ABS",
+      "mileage": 20
+    },
+    {
+      "id": 1105,
+      "name": "Dorsoduro 900",
+      "mileage": 21
+    },
+    {
+      "id": 1106,
+      "name": "Mana 850",
+      "mileage": 19
+    },
+    {
+      "id": 1107,
+      "name": "Mana 850 ABS",
+      "mileage": 21
+    },
+    {
+      "id": 1108,
+      "name": "Mana 850 GT ABS",
+      "mileage": 21
+    },
+    {
+      "id": 1109,
+      "name": "RSV4 RF",
+      "mileage": 12
+    },
+    {
+      "id": 1110,
+      "name": "RSV4 RR",
+      "mileage": 12
+    },
+    {
+      "id": 1111,
+      "name": "Shiver 900",
+      "mileage": 18
+    },
+    {
+      "id": 1112,
+      "name": "SR150",
+      "mileage": 38
+    },
+    {
+      "id": 1113,
+      "name": "SRV 850 ABS ATC",
+      "mileage": 21
+    },
+    {
+      "id": 1114,
+      "name": "Tuono  V4 APRC",
+      "mileage": 15
+    },
+    {
+      "id": 1115,
+      "name": "Tuono V4 1100",
+      "mileage": 14
+    },
+    {
+      "id": 1116,
+      "name": "SR125",
+      "mileage": 38
+    },
+    {
+      "id": 81,
+      "name": "SXR 160",
+      "mileage": null
+    },
+    {
+      "id": 87,
+      "name": "SR 160",
+      "mileage": null
+    },
+    {
+      "id": 186,
+      "name": "SXR 125",
+      "mileage": null
+    },
+    {
+      "id": 2804,
+      "name": "RS457",
+      "mileage": null
+    }
+  ]
+}

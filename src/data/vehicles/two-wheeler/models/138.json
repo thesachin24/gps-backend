@@ -1,0 +1,18 @@
+{
+  "type": 1,
+  "vehicle": "Two Wheeler",
+  "make": {
+    "id": 138,
+    "name": "USHA EV"
+  },
+  "status": "complete",
+  "totalModels": 1,
+  "generatedAt": "2026-12-09T13:23:57.886Z",
+  "models": [
+    {
+      "id": 66,
+      "name": "UB6 Plus",
+      "mileage": null
+    }
+  ]
+}

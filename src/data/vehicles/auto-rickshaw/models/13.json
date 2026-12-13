@@ -1,0 +1,18 @@
+{
+  "type": 3,
+  "vehicle": "Auto Rickshaw",
+  "make": {
+    "id": 13,
+    "name": "Syndicate motors"
+  },
+  "status": "complete",
+  "totalModels": 1,
+  "generatedAt": "2026-12-09T13:27:40.229Z",
+  "models": [
+    {
+      "id": 13,
+      "name": "Syndicate Motors",
+      "mileage": null
+    }
+  ]
+}

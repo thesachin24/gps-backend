@@ -1,0 +1,438 @@
+{
+  "type": 1,
+  "vehicle": "Two Wheeler",
+  "make": {
+    "id": 106,
+    "name": "Yamaha"
+  },
+  "status": "complete",
+  "totalModels": 85,
+  "generatedAt": "2026-12-09T13:23:39.590Z",
+  "models": [
+    {
+      "id": 601,
+      "name": "Alba",
+      "mileage": 75
+    },
+    {
+      "id": 602,
+      "name": "Alpha",
+      "mileage": 62
+    },
+    {
+      "id": 603,
+      "name": "Crux",
+      "mileage": 76
+    },
+    {
+      "id": 604,
+      "name": "Crux R",
+      "mileage": 76
+    },
+    {
+      "id": 605,
+      "name": "Crux S",
+      "mileage": 63
+    },
+    {
+      "id": 606,
+      "name": "Cygnus Ray ZR",
+      "mileage": 40
+    },
+    {
+      "id": 607,
+      "name": "Enticer",
+      "mileage": 40
+    },
+    {
+      "id": 608,
+      "name": "Enticer DLX",
+      "mileage": 40
+    },
+    {
+      "id": 609,
+      "name": "Fascino",
+      "mileage": 66
+    },
+    {
+      "id": 610,
+      "name": "Fazer 25",
+      "mileage": 41
+    },
+    {
+      "id": 611,
+      "name": "Fazer Dlx",
+      "mileage": 44
+    },
+    {
+      "id": 612,
+      "name": "Fazer FI V 2.0",
+      "mileage": 45
+    },
+    {
+      "id": 613,
+      "name": "Fazer [2009-2016]",
+      "mileage": 44
+    },
+    {
+      "id": 614,
+      "name": "FZ S",
+      "mileage": 45
+    },
+    {
+      "id": 615,
+      "name": "FZ S V 2.0",
+      "mileage": 45
+    },
+    {
+      "id": 616,
+      "name": "FZ V 2.0",
+      "mileage": 58
+    },
+    {
+      "id": 617,
+      "name": "FZ1",
+      "mileage": 20
+    },
+    {
+      "id": 618,
+      "name": "FZ16",
+      "mileage": 50
+    },
+    {
+      "id": 619,
+      "name": "FZ25",
+      "mileage": 39
+    },
+    {
+      "id": 620,
+      "name": "FZ6",
+      "mileage": 18
+    },
+    {
+      "id": 621,
+      "name": "FZR400",
+      "mileage": 19
+    },
+    {
+      "id": 622,
+      "name": "FZR600",
+      "mileage": 23
+    },
+    {
+      "id": 623,
+      "name": "Gladiator",
+      "mileage": 67
+    },
+    {
+      "id": 624,
+      "name": "GTS 1000",
+      "mileage": 17
+    },
+    {
+      "id": 625,
+      "name": "Libero",
+      "mileage": 74
+    },
+    {
+      "id": 626,
+      "name": "Libero LX",
+      "mileage": 74
+    },
+    {
+      "id": 627,
+      "name": "Libero LX G-5",
+      "mileage": 74
+    },
+    {
+      "id": 628,
+      "name": "MT-09",
+      "mileage": 25
+    },
+    {
+      "id": 629,
+      "name": "MT01",
+      "mileage": 20
+    },
+    {
+      "id": 630,
+      "name": "Pearl",
+      "mileage": 40
+    },
+    {
+      "id": 631,
+      "name": "PW50",
+      "mileage": 39
+    },
+    {
+      "id": 632,
+      "name": "PW80",
+      "mileage": 39
+    },
+    {
+      "id": 633,
+      "name": "R1 [1998-1999]",
+      "mileage": 16
+    },
+    {
+      "id": 634,
+      "name": "R6",
+      "mileage": 18
+    },
+    {
+      "id": 635,
+      "name": "Raptor 350",
+      "mileage": 15
+    },
+    {
+      "id": 636,
+      "name": "Ray",
+      "mileage": 62
+    },
+    {
+      "id": 637,
+      "name": "Ray-Z",
+      "mileage": 62
+    },
+    {
+      "id": 638,
+      "name": "RD",
+      "mileage": 25
+    },
+    {
+      "id": 639,
+      "name": "Rx",
+      "mileage": 45
+    },
+    {
+      "id": 640,
+      "name": "RX100",
+      "mileage": 45
+    },
+    {
+      "id": 641,
+      "name": "RX135",
+      "mileage": 25
+    },
+    {
+      "id": 642,
+      "name": "RXG",
+      "mileage": 30
+    },
+    {
+      "id": 643,
+      "name": "RXZ",
+      "mileage": 30
+    },
+    {
+      "id": 644,
+      "name": "RZ250",
+      "mileage": 20
+    },
+    {
+      "id": 645,
+      "name": "RZ350",
+      "mileage": 20
+    },
+    {
+      "id": 646,
+      "name": "Saluto",
+      "mileage": 78
+    },
+    {
+      "id": 647,
+      "name": "Saluto RX",
+      "mileage": 82
+    },
+    {
+      "id": 648,
+      "name": "SS 125",
+      "mileage": 68
+    },
+    {
+      "id": 649,
+      "name": "Star Warrior",
+      "mileage": 18
+    },
+    {
+      "id": 650,
+      "name": "SZ R",
+      "mileage": 50
+    },
+    {
+      "id": 651,
+      "name": "SZ RR V 2.0",
+      "mileage": 50
+    },
+    {
+      "id": 652,
+      "name": "SZ X",
+      "mileage": 55
+    },
+    {
+      "id": 653,
+      "name": "SZ [2013-2014]",
+      "mileage": 50
+    },
+    {
+      "id": 654,
+      "name": "SZ-RR",
+      "mileage": 55
+    },
+    {
+      "id": 655,
+      "name": "SZ-S",
+      "mileage": 50
+    },
+    {
+      "id": 656,
+      "name": "TZR250",
+      "mileage": 20
+    },
+    {
+      "id": 657,
+      "name": "V-Star",
+      "mileage": 19
+    },
+    {
+      "id": 658,
+      "name": "Vmax",
+      "mileage": 14
+    },
+    {
+      "id": 659,
+      "name": "XJ750 Seca",
+      "mileage": 14
+    },
+    {
+      "id": 660,
+      "name": "XS2",
+      "mileage": 15
+    },
+    {
+      "id": 661,
+      "name": "YBR 110",
+      "mileage": 55
+    },
+    {
+      "id": 662,
+      "name": "YBR 125",
+      "mileage": 57
+    },
+    {
+      "id": 663,
+      "name": "YBX",
+      "mileage": 65
+    },
+    {
+      "id": 664,
+      "name": "Yd",
+      "mileage": 60
+    },
+    {
+      "id": 665,
+      "name": "YZ250",
+      "mileage": 25
+    },
+    {
+      "id": 666,
+      "name": "YZF R1",
+      "mileage": 15
+    },
+    {
+      "id": 667,
+      "name": "YZF R15",
+      "mileage": 42
+    },
+    {
+      "id": 668,
+      "name": "YZF-R1",
+      "mileage": 20
+    },
+    {
+      "id": 669,
+      "name": "YZF-R15 S",
+      "mileage": 42
+    },
+    {
+      "id": 670,
+      "name": "YZF-R1M",
+      "mileage": 15
+    },
+    {
+      "id": 671,
+      "name": "YZF-R3",
+      "mileage": 22
+    },
+    {
+      "id": 672,
+      "name": "YZF-R15 V3",
+      "mileage": 42
+    },
+    {
+      "id": 8,
+      "name": "FZ V 3.0",
+      "mileage": null
+    },
+    {
+      "id": 11,
+      "name": "MT 15",
+      "mileage": null
+    },
+    {
+      "id": 15,
+      "name": "FZ S V 3.0",
+      "mileage": null
+    },
+    {
+      "id": 32,
+      "name": "Ray ZR 125",
+      "mileage": null
+    },
+    {
+      "id": 39,
+      "name": "RD350",
+      "mileage": null
+    },
+    {
+      "id": 50,
+      "name": "R15 V4",
+      "mileage": null
+    },
+    {
+      "id": 78,
+      "name": "FZX",
+      "mileage": null
+    },
+    {
+      "id": 80,
+      "name": "Aerox",
+      "mileage": null
+    },
+    {
+      "id": 84,
+      "name": "FZ- X ",
+      "mileage": null
+    },
+    {
+      "id": 2811,
+      "name": "Yamaha FZS V4",
+      "mileage": null
+    },
+    {
+      "id": 2860,
+      "name": "XSR",
+      "mileage": null
+    },
+    {
+      "id": 2861,
+      "name": "FZ S V 5.0",
+      "mileage": null
+    },
+    {
+      "id": 2884,
+      "name": "Yamaha",
+      "mileage": null
+    }
+  ]
+}

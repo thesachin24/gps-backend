@@ -1,0 +1,48 @@
+{
+  "type": 2,
+  "vehicle": "Four Wheeler",
+  "make": {
+    "id": 34,
+    "name": "Mini"
+  },
+  "status": "complete",
+  "totalModels": 7,
+  "generatedAt": "2026-12-09T13:23:07.698Z",
+  "models": [
+    {
+      "id": 3400,
+      "name": "Clubman",
+      "mileage": 13.84
+    },
+    {
+      "id": 3401,
+      "name": "Cooper",
+      "mileage": 20.7
+    },
+    {
+      "id": 3402,
+      "name": "Cooper Convertible",
+      "mileage": 15
+    },
+    {
+      "id": 3403,
+      "name": "Cooper Convertible [2016-2018]",
+      "mileage": 16.82
+    },
+    {
+      "id": 3404,
+      "name": "Cooper [2014-2018]",
+      "mileage": 21.5
+    },
+    {
+      "id": 3405,
+      "name": "Countryman",
+      "mileage": 14.41
+    },
+    {
+      "id": 3406,
+      "name": "Countryman [2015-2018]",
+      "mileage": 19.23
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "type": 4,
+  "vehicle": "Heavy Vehicle",
+  "make": {
+    "id": 23,
+    "name": "New Holland"
+  },
+  "status": "complete",
+  "totalModels": 3,
+  "generatedAt": "2026-12-13T13:26:58.219Z",
+  "models": [
+    {
+      "id": 29,
+      "name": "3510",
+      "mileage": null
+    },
+    {
+      "id": 56,
+      "name": "3230 NX ",
+      "mileage": null
+    },
+    {
+      "id": 146,
+      "name": "new holland",
+      "mileage": null
+    }
+  ]
+}

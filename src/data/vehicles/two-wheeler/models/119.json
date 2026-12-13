@@ -1,0 +1,218 @@
+{
+  "type": 1,
+  "vehicle": "Two Wheeler",
+  "make": {
+    "id": 119,
+    "name": "Kawasaki"
+  },
+  "status": "complete",
+  "totalModels": 41,
+  "generatedAt": "2026-12-09T13:23:47.181Z",
+  "models": [
+    {
+      "id": 1901,
+      "name": "Eliminator",
+      "mileage": 25.5
+    },
+    {
+      "id": 1902,
+      "name": "ER-6n",
+      "mileage": 17
+    },
+    {
+      "id": 1903,
+      "name": "GPZ 900R",
+      "mileage": 14.3
+    },
+    {
+      "id": 1904,
+      "name": "KLX 110",
+      "mileage": 41.6
+    },
+    {
+      "id": 1905,
+      "name": "KLX 140G",
+      "mileage": 13
+    },
+    {
+      "id": 1906,
+      "name": "KX100F",
+      "mileage": 21
+    },
+    {
+      "id": 1907,
+      "name": "KX250F",
+      "mileage": 25
+    },
+    {
+      "id": 1908,
+      "name": "KX250F [2016]",
+      "mileage": 25
+    },
+    {
+      "id": 1910,
+      "name": "Ninja 1000 [2016]",
+      "mileage": 15
+    },
+    {
+      "id": 1909,
+      "name": "Ninja 1000",
+      "mileage": 15
+    },
+    {
+      "id": 1911,
+      "name": "Ninja 250R",
+      "mileage": 20
+    },
+    {
+      "id": 1912,
+      "name": "Ninja 300",
+      "mileage": 25
+    },
+    {
+      "id": 1913,
+      "name": "Ninja 650",
+      "mileage": 21
+    },
+    {
+      "id": 1914,
+      "name": "Ninja 650 [2016]",
+      "mileage": 21
+    },
+    {
+      "id": 1915,
+      "name": "Ninja GPX400",
+      "mileage": 25
+    },
+    {
+      "id": 1916,
+      "name": "Ninja H2",
+      "mileage": 15
+    },
+    {
+      "id": 1917,
+      "name": "Ninja H2R",
+      "mileage": 15
+    },
+    {
+      "id": 1918,
+      "name": "Ninja ZX-10R",
+      "mileage": 14
+    },
+    {
+      "id": 1919,
+      "name": "Ninja ZX-10R [2015]",
+      "mileage": 14
+    },
+    {
+      "id": 1920,
+      "name": "Ninja ZX-10RR",
+      "mileage": 14
+    },
+    {
+      "id": 1921,
+      "name": "Ninja ZX-12R",
+      "mileage": 14
+    },
+    {
+      "id": 1922,
+      "name": "Ninja ZX-14R",
+      "mileage": 15
+    },
+    {
+      "id": 1923,
+      "name": "Ninja ZX-14R [2015]",
+      "mileage": 15
+    },
+    {
+      "id": 1924,
+      "name": "Ninja ZX-6",
+      "mileage": 16.5
+    },
+    {
+      "id": 1925,
+      "name": "Ninja ZX-9R",
+      "mileage": 17
+    },
+    {
+      "id": 1926,
+      "name": "Versys 1000",
+      "mileage": 17
+    },
+    {
+      "id": 1927,
+      "name": "Versys 650",
+      "mileage": 21
+    },
+    {
+      "id": 1928,
+      "name": "Z1000",
+      "mileage": 15
+    },
+    {
+      "id": 1929,
+      "name": "Z250",
+      "mileage": 28
+    },
+    {
+      "id": 1930,
+      "name": "Z650",
+      "mileage": 21
+    },
+    {
+      "id": 1931,
+      "name": "Z800",
+      "mileage": 16
+    },
+    {
+      "id": 1932,
+      "name": "Z900",
+      "mileage": 15
+    },
+    {
+      "id": 1933,
+      "name": "ZR-7",
+      "mileage": 17
+    },
+    {
+      "id": 1934,
+      "name": "ZX14R",
+      "mileage": 15.5
+    },
+    {
+      "id": 1935,
+      "name": "ZZR1200",
+      "mileage": 16
+    },
+    {
+      "id": 1936,
+      "name": "ZZR1400",
+      "mileage": 13.5
+    },
+    {
+      "id": 6,
+      "name": "Vulcan S",
+      "mileage": null
+    },
+    {
+      "id": 67,
+      "name": "1000SX",
+      "mileage": null
+    },
+    {
+      "id": 196,
+      "name": "Ninja-400",
+      "mileage": null
+    },
+    {
+      "id": 2855,
+      "name": "Zx6r",
+      "mileage": null
+    },
+    {
+      "id": 2901,
+      "name": "KLX 230",
+      "mileage": null
+    }
+  ]
+}

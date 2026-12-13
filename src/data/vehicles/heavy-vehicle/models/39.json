@@ -1,0 +1,18 @@
+{
+  "type": 4,
+  "vehicle": "Heavy Vehicle",
+  "make": {
+    "id": 39,
+    "name": "JCB"
+  },
+  "status": "complete",
+  "totalModels": 1,
+  "generatedAt": "2026-12-13T13:27:04.217Z",
+  "models": [
+    {
+      "id": 72,
+      "name": "3DX Ecoxpert",
+      "mileage": null
+    }
+  ]
+}

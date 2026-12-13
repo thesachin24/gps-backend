@@ -1,0 +1,43 @@
+{
+  "type": 1,
+  "vehicle": "Two Wheeler",
+  "make": {
+    "id": 128,
+    "name": "Jawa"
+  },
+  "status": "complete",
+  "totalModels": 6,
+  "generatedAt": "2026-12-09T13:23:52.426Z",
+  "models": [
+    {
+      "id": 2801,
+      "name": "Jawa Standard",
+      "mileage": 37
+    },
+    {
+      "id": 2802,
+      "name": "Forty Two",
+      "mileage": 40
+    },
+    {
+      "id": 19,
+      "name": "Jawa Perak",
+      "mileage": null
+    },
+    {
+      "id": 93,
+      "name": "Yezdi Roadster",
+      "mileage": null
+    },
+    {
+      "id": 180,
+      "name": " Bobber 42",
+      "mileage": null
+    },
+    {
+      "id": 2857,
+      "name": "Jawa 42fj",
+      "mileage": null
+    }
+  ]
+}

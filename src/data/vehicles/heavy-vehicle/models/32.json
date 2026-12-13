@@ -1,0 +1,28 @@
+{
+  "type": 4,
+  "vehicle": "Heavy Vehicle",
+  "make": {
+    "id": 32,
+    "name": "Massey Ferguson"
+  },
+  "status": "complete",
+  "totalModels": 3,
+  "generatedAt": "2026-12-13T13:27:00.388Z",
+  "models": [
+    {
+      "id": 39,
+      "name": "MF 245 DI - 46 HP",
+      "mileage": null
+    },
+    {
+      "id": 40,
+      "name": "MF 1035 DI",
+      "mileage": null
+    },
+    {
+      "id": 68,
+      "name": "MF241DI ",
+      "mileage": null
+    }
+  ]
+}

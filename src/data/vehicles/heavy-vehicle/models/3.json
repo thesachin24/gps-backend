@@ -1,0 +1,18 @@
+{
+  "type": 4,
+  "vehicle": "Heavy Vehicle",
+  "make": {
+    "id": 3,
+    "name": "Atul"
+  },
+  "status": "complete",
+  "totalModels": 1,
+  "generatedAt": "2026-12-13T13:26:47.216Z",
+  "models": [
+    {
+      "id": 301,
+      "name": "GEM",
+      "mileage": null
+    }
+  ]
+}

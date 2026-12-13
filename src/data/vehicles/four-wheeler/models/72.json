@@ -1,0 +1,12 @@
+{
+  "type": 2,
+  "vehicle": "Four Wheeler",
+  "make": {
+    "id": 72,
+    "name": "Bolero pickup"
+  },
+  "status": "complete",
+  "totalModels": 0,
+  "generatedAt": "2026-12-09T13:23:28.625Z",
+  "models": []
+}

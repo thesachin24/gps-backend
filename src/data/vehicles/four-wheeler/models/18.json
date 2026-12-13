@@ -1,0 +1,73 @@
+{
+  "type": 2,
+  "vehicle": "Four Wheeler",
+  "make": {
+    "id": 18,
+    "name": "Honda"
+  },
+  "status": "complete",
+  "totalModels": 12,
+  "generatedAt": "2026-12-09T13:22:58.919Z",
+  "models": [
+    {
+      "id": 1800,
+      "name": "Accord",
+      "mileage": 23.1
+    },
+    {
+      "id": 1801,
+      "name": "Amaze",
+      "mileage": 19.5
+    },
+    {
+      "id": 1802,
+      "name": "Amaze [2016-2018]",
+      "mileage": 17.8
+    },
+    {
+      "id": 1803,
+      "name": "BR-V",
+      "mileage": 15.39
+    },
+    {
+      "id": 1804,
+      "name": "Brio",
+      "mileage": 18.5
+    },
+    {
+      "id": 1805,
+      "name": "City",
+      "mileage": 17.4
+    },
+    {
+      "id": 1806,
+      "name": "CR-V",
+      "mileage": 14.4
+    },
+    {
+      "id": 1807,
+      "name": "Jazz",
+      "mileage": 18.2
+    },
+    {
+      "id": 1808,
+      "name": "Jazz [2015-2018]",
+      "mileage": 27.3
+    },
+    {
+      "id": 1809,
+      "name": "Mobilio",
+      "mileage": 17.3
+    },
+    {
+      "id": 1810,
+      "name": "WR-V",
+      "mileage": 17.5
+    },
+    {
+      "id": 9,
+      "name": "Civic",
+      "mileage": null
+    }
+  ]
+}

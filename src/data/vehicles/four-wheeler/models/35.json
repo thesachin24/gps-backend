@@ -1,0 +1,38 @@
+{
+  "type": 2,
+  "vehicle": "Four Wheeler",
+  "make": {
+    "id": 35,
+    "name": "Mitsubishi"
+  },
+  "status": "complete",
+  "totalModels": 5,
+  "generatedAt": "2026-12-09T13:23:08.242Z",
+  "models": [
+    {
+      "id": 3500,
+      "name": "Challenger",
+      "mileage": 18
+    },
+    {
+      "id": 3501,
+      "name": "Montero",
+      "mileage": 11.5
+    },
+    {
+      "id": 3502,
+      "name": "Outlander",
+      "mileage": 8
+    },
+    {
+      "id": 3503,
+      "name": "Pajero Sport",
+      "mileage": 13
+    },
+    {
+      "id": 123,
+      "name": "Lancer ",
+      "mileage": null
+    }
+  ]
+}

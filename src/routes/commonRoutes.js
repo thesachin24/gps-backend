@@ -6,7 +6,7 @@ import {
   foregroundBackground,
   getContent,
   getCoupons,
-  getDashboard, getFAQs, getListing, getService, getServices, getSubscriptionPlans, imageGeneration
+  getDashboard, getFAQs, getListing, getService, getServices, getSubscriptionPlans, getVehiclesMakes, getVehiclesModels, imageGeneration
 } from '../controller';
 import { common } from '../validations';
 import validate from 'express-joi-validator';
@@ -273,4 +273,60 @@ commonRoutes.get(
   getContent
   );
 
+  /**
+ * @swagger
+ * /common/vehicles/makes:
+ *   get:
+ *     description: Vehicles
+ *     summary: Vehicles
+ *     security:
+ *     - Bearer: []
+ *     tags:
+ *     - Common
+ *     responses:
+ *       200:
+ *         description: Vehicles
+ */
+
+commonRoutes.get(
+  '/vehicles/makes/:type',
+  authenticate,
+  validate(common.getVehiclesMakes),
+  catchValidationErrors,
+  getVehiclesMakes
+);
+
+/**
+ * @swagger
+ * /common/vehicles/models/:type/:makeId:
+ *   get:
+ *     description: Vehicles
+ *     summary: Vehicles
+ *     security:
+ *     - Bearer: []
+ *     tags:
+ *     - Common
+ *     parameters:
+ *       - name: type
+ *         description: type of vehicle
+ *         in: path
+ *         required: true
+ *         type: string
+ *       - name: makeId
+ *         description: make id of the vehicle
+ *         in: path
+ *         required: true
+ *         type: string
+ *     responses:
+ *       200:
+ *         description: Vehicles
+ */
+
+commonRoutes.get(
+  '/vehicles/models/:type/:makeId',
+  authenticate,
+  validate(common.getVehiclesModels),
+  catchValidationErrors,
+  getVehiclesModels
+);
 export default commonRoutes;

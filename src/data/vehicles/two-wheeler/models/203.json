@@ -1,0 +1,18 @@
+{
+  "type": 1,
+  "vehicle": "Two Wheeler",
+  "make": {
+    "id": 203,
+    "name": "ZELIO"
+  },
+  "status": "complete",
+  "totalModels": 1,
+  "generatedAt": "2026-12-09T13:24:29.500Z",
+  "models": [
+    {
+      "id": 2854,
+      "name": "EEVA ECO LX",
+      "mileage": null
+    }
+  ]
+}

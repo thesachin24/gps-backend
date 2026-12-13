@@ -1,0 +1,18 @@
+{
+  "type": 1,
+  "vehicle": "Two Wheeler",
+  "make": {
+    "id": 132,
+    "name": "CFMOTO"
+  },
+  "status": "complete",
+  "totalModels": 1,
+  "generatedAt": "2026-12-09T13:23:54.619Z",
+  "models": [
+    {
+      "id": 45,
+      "name": "650 MT",
+      "mileage": null
+    }
+  ]
+}

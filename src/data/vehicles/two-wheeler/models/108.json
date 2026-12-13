@@ -1,0 +1,78 @@
+{
+  "type": 1,
+  "vehicle": "Two Wheeler",
+  "make": {
+    "id": 108,
+    "name": "KTM"
+  },
+  "status": "complete",
+  "totalModels": 13,
+  "generatedAt": "2026-12-09T13:23:40.707Z",
+  "models": [
+    {
+      "id": 801,
+      "name": "200 Duke",
+      "mileage": 35
+    },
+    {
+      "id": 802,
+      "name": "250 Duke",
+      "mileage": 30
+    },
+    {
+      "id": 803,
+      "name": "390 Duke",
+      "mileage": 23
+    },
+    {
+      "id": 804,
+      "name": "390 Duke ABS [2013-2016]",
+      "mileage": 25
+    },
+    {
+      "id": 805,
+      "name": "RC200",
+      "mileage": 35
+    },
+    {
+      "id": 806,
+      "name": "RC390",
+      "mileage": 25
+    },
+    {
+      "id": 807,
+      "name": "RC390 [2014-2016]",
+      "mileage": 25
+    },
+    {
+      "id": 3,
+      "name": "125 Duke",
+      "mileage": null
+    },
+    {
+      "id": 16,
+      "name": "RC125",
+      "mileage": null
+    },
+    {
+      "id": 23,
+      "name": "390 Adventure",
+      "mileage": null
+    },
+    {
+      "id": 181,
+      "name": "Adventure 390",
+      "mileage": null
+    },
+    {
+      "id": 182,
+      "name": "Adventure 250",
+      "mileage": null
+    },
+    {
+      "id": 2871,
+      "name": "KTM 160 Duke",
+      "mileage": null
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "type": 3,
+  "vehicle": "Auto Rickshaw",
+  "make": {
+    "id": 7,
+    "name": "Yatri"
+  },
+  "status": "complete",
+  "totalModels": 4,
+  "generatedAt": "2026-12-09T13:27:36.937Z",
+  "models": [
+    {
+      "id": 1,
+      "name": "E Loader",
+      "mileage": null
+    },
+    {
+      "id": 2,
+      "name": "DLX passanger",
+      "mileage": null
+    },
+    {
+      "id": 3,
+      "name": "Super",
+      "mileage": null
+    },
+    {
+      "id": 4,
+      "name": "Passenger",
+      "mileage": null
+    }
+  ]
+}

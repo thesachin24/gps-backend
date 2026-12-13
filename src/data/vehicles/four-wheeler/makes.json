@@ -1,0 +1,308 @@
+{
+  "type": 2,
+  "vehicle": "Four Wheeler",
+  "totalMakes": 75,
+  "generatedAt": "2026-12-09T13:22:49.472Z",
+  "makes": [
+    {
+      "id": 1,
+      "name": "Aston Martin"
+    },
+    {
+      "id": 2,
+      "name": "Audi"
+    },
+    {
+      "id": 3,
+      "name": "Bentley"
+    },
+    {
+      "id": 4,
+      "name": "BMW"
+    },
+    {
+      "id": 5,
+      "name": "Bugatti"
+    },
+    {
+      "id": 6,
+      "name": "Caterham"
+    },
+    {
+      "id": 7,
+      "name": "Chevrolet"
+    },
+    {
+      "id": 8,
+      "name": "Chrysler"
+    },
+    {
+      "id": 9,
+      "name": "Daewoo"
+    },
+    {
+      "id": 10,
+      "name": "Datsun"
+    },
+    {
+      "id": 11,
+      "name": "DC"
+    },
+    {
+      "id": 12,
+      "name": "Eicher Polaris"
+    },
+    {
+      "id": 13,
+      "name": "Ferrari"
+    },
+    {
+      "id": 14,
+      "name": "Fiat"
+    },
+    {
+      "id": 15,
+      "name": "Force Motors"
+    },
+    {
+      "id": 16,
+      "name": "Ford"
+    },
+    {
+      "id": 17,
+      "name": "Hindustan Motors"
+    },
+    {
+      "id": 18,
+      "name": "Honda"
+    },
+    {
+      "id": 19,
+      "name": "Hyundai"
+    },
+    {
+      "id": 20,
+      "name": "ICML"
+    },
+    {
+      "id": 21,
+      "name": "Isuzu"
+    },
+    {
+      "id": 22,
+      "name": "Jaguar"
+    },
+    {
+      "id": 23,
+      "name": "Jeep"
+    },
+    {
+      "id": 24,
+      "name": "Lamborghini"
+    },
+    {
+      "id": 25,
+      "name": "Land Rover"
+    },
+    {
+      "id": 26,
+      "name": "Lexus"
+    },
+    {
+      "id": 27,
+      "name": "Mahindra"
+    },
+    {
+      "id": 28,
+      "name": "Mahindra-Renault"
+    },
+    {
+      "id": 29,
+      "name": "Maini"
+    },
+    {
+      "id": 30,
+      "name": "Maruti Suzuki"
+    },
+    {
+      "id": 31,
+      "name": "Maserati"
+    },
+    {
+      "id": 32,
+      "name": "Maybach"
+    },
+    {
+      "id": 33,
+      "name": "Mercedes-Benz"
+    },
+    {
+      "id": 34,
+      "name": "Mini"
+    },
+    {
+      "id": 35,
+      "name": "Mitsubishi"
+    },
+    {
+      "id": 36,
+      "name": "Nissan"
+    },
+    {
+      "id": 37,
+      "name": "Opel"
+    },
+    {
+      "id": 38,
+      "name": "Porsche"
+    },
+    {
+      "id": 39,
+      "name": "Premier"
+    },
+    {
+      "id": 40,
+      "name": "Renault"
+    },
+    {
+      "id": 41,
+      "name": "Rolls-Royce"
+    },
+    {
+      "id": 42,
+      "name": "San"
+    },
+    {
+      "id": 43,
+      "name": "Skoda"
+    },
+    {
+      "id": 44,
+      "name": "Ssangyong"
+    },
+    {
+      "id": 45,
+      "name": "Tata"
+    },
+    {
+      "id": 46,
+      "name": "Toyota"
+    },
+    {
+      "id": 47,
+      "name": "Volkswagen"
+    },
+    {
+      "id": 48,
+      "name": "Volvo"
+    },
+    {
+      "id": 49,
+      "name": "Willys"
+    },
+    {
+      "id": 50,
+      "name": "Kia"
+    },
+    {
+      "id": 51,
+      "name": "MG"
+    },
+    {
+      "id": 52,
+      "name": "Citroen"
+    },
+    {
+      "id": 53,
+      "name": "MG"
+    },
+    {
+      "id": 54,
+      "name": "Exter"
+    },
+    {
+      "id": 55,
+      "name": "Exter"
+    },
+    {
+      "id": 56,
+      "name": "Intra V"
+    },
+    {
+      "id": 57,
+      "name": "Xcent"
+    },
+    {
+      "id": 58,
+      "name": "Innova"
+    },
+    {
+      "id": 59,
+      "name": "Maruti Ertiga"
+    },
+    {
+      "id": 60,
+      "name": "swift"
+    },
+    {
+      "id": 61,
+      "name": "Genera"
+    },
+    {
+      "id": 62,
+      "name": "Tata"
+    },
+    {
+      "id": 63,
+      "name": "Quantum"
+    },
+    {
+      "id": 64,
+      "name": "Maini"
+    },
+    {
+      "id": 65,
+      "name": "BYD"
+    },
+    {
+      "id": 66,
+      "name": "Mahindra "
+    },
+    {
+      "id": 67,
+      "name": "Swift Dzire"
+    },
+    {
+      "id": 68,
+      "name": "Komaki"
+    },
+    {
+      "id": 69,
+      "name": "Tata Sierra"
+    },
+    {
+      "id": 70,
+      "name": "Sierra"
+    },
+    {
+      "id": 71,
+      "name": "Bolero pickup"
+    },
+    {
+      "id": 72,
+      "name": "Bolero pickup"
+    },
+    {
+      "id": 73,
+      "name": "tata "
+    },
+    {
+      "id": 74,
+      "name": "Eeco "
+    },
+    {
+      "id": 75,
+      "name": "eeco"
+    }
+  ]
+}

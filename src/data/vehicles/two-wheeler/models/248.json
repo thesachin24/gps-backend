@@ -1,0 +1,18 @@
+{
+  "type": 1,
+  "vehicle": "Two Wheeler",
+  "make": {
+    "id": 248,
+    "name": "NPWT"
+  },
+  "status": "complete",
+  "totalModels": 1,
+  "generatedAt": "2026-12-09T13:24:42.237Z",
+  "models": [
+    {
+      "id": 2896,
+      "name": "Aeroheal",
+      "mileage": null
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "type": 2,
+  "vehicle": "Four Wheeler",
+  "make": {
+    "id": 65,
+    "name": "BYD"
+  },
+  "status": "complete",
+  "totalModels": 1,
+  "generatedAt": "2026-12-09T13:23:24.776Z",
+  "models": [
+    {
+      "id": 111,
+      "name": "eMAX7",
+      "mileage": null
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "type": 4,
+  "vehicle": "Heavy Vehicle",
+  "make": {
+    "id": 25,
+    "name": "Swaraj"
+  },
+  "status": "complete",
+  "totalModels": 9,
+  "generatedAt": "2026-12-13T13:26:58.763Z",
+  "models": [
+    {
+      "id": 30,
+      "name": "735 FE",
+      "mileage": null
+    },
+    {
+      "id": 62,
+      "name": "Swaraj 744 FE",
+      "mileage": null
+    },
+    {
+      "id": 73,
+      "name": "963 FE",
+      "mileage": null
+    },
+    {
+      "id": 79,
+      "name": "Swaraj 855 FE",
+      "mileage": null
+    },
+    {
+      "id": 159,
+      "name": "swaraj 969 fe",
+      "mileage": null
+    },
+    {
+      "id": 160,
+      "name": "swaraj 969 fe",
+      "mileage": null
+    },
+    {
+      "id": 161,
+      "name": "swaraj 969 fe",
+      "mileage": null
+    },
+    {
+      "id": 162,
+      "name": "swaraj 969 fe",
+      "mileage": null
+    },
+    {
+      "id": 163,
+      "name": "swaraj 969 fe",
+      "mileage": null
+    }
+  ]
+}

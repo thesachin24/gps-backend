@@ -1,0 +1,18 @@
+{
+  "type": 2,
+  "vehicle": "Four Wheeler",
+  "make": {
+    "id": 49,
+    "name": "Willys"
+  },
+  "status": "complete",
+  "totalModels": 1,
+  "generatedAt": "2026-12-09T13:23:16.003Z",
+  "models": [
+    {
+      "id": 4900,
+      "name": "MB",
+      "mileage": 17.9
+    }
+  ]
+}

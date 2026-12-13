@@ -1,0 +1,63 @@
+{
+  "type": 2,
+  "vehicle": "Four Wheeler",
+  "make": {
+    "id": 43,
+    "name": "Skoda"
+  },
+  "status": "complete",
+  "totalModels": 10,
+  "generatedAt": "2026-12-09T13:23:12.667Z",
+  "models": [
+    {
+      "id": 4300,
+      "name": "Kodiaq",
+      "mileage": 16.25
+    },
+    {
+      "id": 4301,
+      "name": "Octavia",
+      "mileage": 16.7
+    },
+    {
+      "id": 4302,
+      "name": "Rapid",
+      "mileage": 15.41
+    },
+    {
+      "id": 4303,
+      "name": "Rapid new",
+      "mileage": 15
+    },
+    {
+      "id": 4304,
+      "name": "Superb",
+      "mileage": 14.12
+    },
+    {
+      "id": 4305,
+      "name": "Yeti [2015-2017]",
+      "mileage": 17.72
+    },
+    {
+      "id": 46,
+      "name": "Slavia",
+      "mileage": null
+    },
+    {
+      "id": 51,
+      "name": "Kushaq",
+      "mileage": null
+    },
+    {
+      "id": 90,
+      "name": "Kylaq",
+      "mileage": null
+    },
+    {
+      "id": 94,
+      "name": "Fabia",
+      "mileage": null
+    }
+  ]
+}

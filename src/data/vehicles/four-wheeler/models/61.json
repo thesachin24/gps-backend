@@ -1,0 +1,18 @@
+{
+  "type": 2,
+  "vehicle": "Four Wheeler",
+  "make": {
+    "id": 61,
+    "name": "Genera"
+  },
+  "status": "complete",
+  "totalModels": 1,
+  "generatedAt": "2026-12-09T13:23:22.588Z",
+  "models": [
+    {
+      "id": 83,
+      "name": "beat 1.0-ps",
+      "mileage": null
+    }
+  ]
+}

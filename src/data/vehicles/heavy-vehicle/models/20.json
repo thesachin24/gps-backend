@@ -1,0 +1,53 @@
+{
+  "type": 4,
+  "vehicle": "Heavy Vehicle",
+  "make": {
+    "id": 20,
+    "name": "Volvo"
+  },
+  "status": "complete",
+  "totalModels": 8,
+  "generatedAt": "2026-12-13T13:26:56.572Z",
+  "models": [
+    {
+      "id": 2001,
+      "name": "FH 520 Puller",
+      "mileage": null
+    },
+    {
+      "id": 2002,
+      "name": "FM 370",
+      "mileage": null
+    },
+    {
+      "id": 2003,
+      "name": "FM 400",
+      "mileage": null
+    },
+    {
+      "id": 2004,
+      "name": "FM 400 HD",
+      "mileage": null
+    },
+    {
+      "id": 2005,
+      "name": "FM 420 Euro-4 6x4",
+      "mileage": null
+    },
+    {
+      "id": 2006,
+      "name": "FM 440 6x4",
+      "mileage": null
+    },
+    {
+      "id": 2007,
+      "name": "FM 480",
+      "mileage": null
+    },
+    {
+      "id": 2008,
+      "name": "FMX 440",
+      "mileage": null
+    }
+  ]
+}

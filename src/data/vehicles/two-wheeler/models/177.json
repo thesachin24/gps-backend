@@ -1,0 +1,12 @@
+{
+  "type": 1,
+  "vehicle": "Two Wheeler",
+  "make": {
+    "id": 177,
+    "name": "PRAKRAM"
+  },
+  "status": "complete",
+  "totalModels": 0,
+  "generatedAt": "2026-12-09T13:24:16.356Z",
+  "models": []
+}

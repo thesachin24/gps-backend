@@ -1,0 +1,18 @@
+{
+  "type": 1,
+  "vehicle": "Two Wheeler",
+  "make": {
+    "id": 160,
+    "name": "Bounce Infinity"
+  },
+  "status": "complete",
+  "totalModels": 1,
+  "generatedAt": "2026-12-09T13:24:08.513Z",
+  "models": [
+    {
+      "id": 2806,
+      "name": "E.1",
+      "mileage": null
+    }
+  ]
+}

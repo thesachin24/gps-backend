@@ -1,0 +1,43 @@
+{
+  "type": 2,
+  "vehicle": "Four Wheeler",
+  "make": {
+    "id": 26,
+    "name": "Lexus"
+  },
+  "status": "complete",
+  "totalModels": 6,
+  "generatedAt": "2026-12-09T13:23:03.314Z",
+  "models": [
+    {
+      "id": 2600,
+      "name": "ES",
+      "mileage": 22
+    },
+    {
+      "id": 2601,
+      "name": "ES [2017-2018]",
+      "mileage": 22
+    },
+    {
+      "id": 2602,
+      "name": "LS",
+      "mileage": 15.4
+    },
+    {
+      "id": 2603,
+      "name": "LX",
+      "mileage": 6.9
+    },
+    {
+      "id": 2604,
+      "name": "NX",
+      "mileage": 18.3
+    },
+    {
+      "id": 2605,
+      "name": "RX",
+      "mileage": 18.8
+    }
+  ]
+}

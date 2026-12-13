@@ -1,0 +1,27 @@
+{
+  "schemaVersion": "1.0.0",
+  "source": "Ajjas CRM API",
+  "generatedAt": "2026-12-13T13:27:15.526Z",
+  "summary": {
+    "totalVehicleTypes": 1,
+    "completed": 1,
+    "partial": 0,
+    "failed": 0,
+    "totalMakes": 54,
+    "totalModels": 277
+  },
+  "vehicleTypes": [
+    {
+      "type": 4,
+      "vehicle": "Heavy Vehicle",
+      "totalMakes": 54,
+      "downloaded": 54,
+      "skipped": 0,
+      "failed": 0,
+      "totalModels": 277,
+      "status": "complete",
+      "errors": [],
+      "generatedAt": "2026-12-13T13:27:15.522Z"
+    }
+  ]
+}

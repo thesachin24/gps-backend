@@ -1,0 +1,18 @@
+{
+  "type": 1,
+  "vehicle": "Two Wheeler",
+  "make": {
+    "id": 137,
+    "name": "Revolt"
+  },
+  "status": "complete",
+  "totalModels": 1,
+  "generatedAt": "2026-12-09T13:23:57.346Z",
+  "models": [
+    {
+      "id": 57,
+      "name": "RV400",
+      "mileage": null
+    }
+  ]
+}

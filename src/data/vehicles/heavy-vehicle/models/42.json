@@ -1,0 +1,12 @@
+{
+  "type": 4,
+  "vehicle": "Heavy Vehicle",
+  "make": {
+    "id": 42,
+    "name": "Tata"
+  },
+  "status": "complete",
+  "totalModels": 0,
+  "generatedAt": "2026-12-13T13:27:05.838Z",
+  "models": []
+}

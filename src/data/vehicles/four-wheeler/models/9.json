@@ -1,0 +1,23 @@
+{
+  "type": 2,
+  "vehicle": "Four Wheeler",
+  "make": {
+    "id": 9,
+    "name": "Daewoo"
+  },
+  "status": "complete",
+  "totalModels": 2,
+  "generatedAt": "2026-12-09T13:22:53.965Z",
+  "models": [
+    {
+      "id": 900,
+      "name": "Matiz",
+      "mileage": 18.5
+    },
+    {
+      "id": 901,
+      "name": "Nexia",
+      "mileage": 18.5
+    }
+  ]
+}

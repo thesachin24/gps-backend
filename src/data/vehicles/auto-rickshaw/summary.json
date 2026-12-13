@@ -1,0 +1,12 @@
+{
+  "type": 3,
+  "vehicle": "Auto Rickshaw",
+  "totalMakes": 21,
+  "downloaded": 21,
+  "skipped": 0,
+  "failed": 0,
+  "totalModels": 33,
+  "status": "complete",
+  "errors": [],
+  "generatedAt": "2026-12-09T13:27:45.136Z"
+}

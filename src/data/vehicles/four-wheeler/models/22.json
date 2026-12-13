@@ -1,0 +1,43 @@
+{
+  "type": 2,
+  "vehicle": "Four Wheeler",
+  "make": {
+    "id": 22,
+    "name": "Jaguar"
+  },
+  "status": "complete",
+  "totalModels": 6,
+  "generatedAt": "2026-12-09T13:23:01.124Z",
+  "models": [
+    {
+      "id": 2200,
+      "name": "F-Pace",
+      "mileage": 16
+    },
+    {
+      "id": 2201,
+      "name": "F-Type",
+      "mileage": 15.3
+    },
+    {
+      "id": 2202,
+      "name": "XE",
+      "mileage": 13.06
+    },
+    {
+      "id": 2203,
+      "name": "XF",
+      "mileage": 11
+    },
+    {
+      "id": 2204,
+      "name": "XJ L",
+      "mileage": 12.9
+    },
+    {
+      "id": 2205,
+      "name": "XK",
+      "mileage": 8.13
+    }
+  ]
+}

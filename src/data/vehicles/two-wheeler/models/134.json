@@ -1,0 +1,18 @@
+{
+  "type": 1,
+  "vehicle": "Two Wheeler",
+  "make": {
+    "id": 134,
+    "name": "Devot Motors"
+  },
+  "status": "complete",
+  "totalModels": 1,
+  "generatedAt": "2026-12-09T13:23:55.708Z",
+  "models": [
+    {
+      "id": 49,
+      "name": "Devot e-bike",
+      "mileage": null
+    }
+  ]
+}

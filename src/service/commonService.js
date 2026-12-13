@@ -282,3 +282,19 @@ export const getContentData = async (type) => {
     };
   }
 };
+
+export const getVehiclesMakesData = async (type) => {
+  const data = await import(`../data/vehicles/${type}/makes.json`);
+  return {
+    message: MESSAGE_CONSTANTS.SUCCESS,
+    data: data.default,
+  };
+};
+
+export const getVehiclesModelsData = async (type, makeId) => {
+  const data = await import(`../data/vehicles/${type}/models/${makeId}.json`);
+  return {
+    message: MESSAGE_CONSTANTS.SUCCESS,
+    data: data.default,
+  };
+};

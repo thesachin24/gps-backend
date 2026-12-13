@@ -1,0 +1,18 @@
+{
+  "type": 4,
+  "vehicle": "Heavy Vehicle",
+  "make": {
+    "id": 37,
+    "name": "Mitsubishi "
+  },
+  "status": "complete",
+  "totalModels": 1,
+  "generatedAt": "2026-12-13T13:27:03.131Z",
+  "models": [
+    {
+      "id": 55,
+      "name": "Shakti VT 224 1D",
+      "mileage": null
+    }
+  ]
+}

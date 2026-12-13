@@ -1,0 +1,18 @@
+{
+  "type": 3,
+  "vehicle": "Auto Rickshaw",
+  "make": {
+    "id": 16,
+    "name": "AHAANA ECO SPORTS"
+  },
+  "status": "complete",
+  "totalModels": 1,
+  "generatedAt": "2026-12-09T13:27:41.898Z",
+  "models": [
+    {
+      "id": 16,
+      "name": "Eco sports",
+      "mileage": null
+    }
+  ]
+}

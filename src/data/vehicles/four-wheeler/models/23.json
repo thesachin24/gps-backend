@@ -1,0 +1,33 @@
+{
+  "type": 2,
+  "vehicle": "Four Wheeler",
+  "make": {
+    "id": 23,
+    "name": "Jeep"
+  },
+  "status": "complete",
+  "totalModels": 4,
+  "generatedAt": "2026-12-09T13:23:01.669Z",
+  "models": [
+    {
+      "id": 2300,
+      "name": "Compass",
+      "mileage": 14.3
+    },
+    {
+      "id": 2301,
+      "name": "Grand Cherokee",
+      "mileage": 9
+    },
+    {
+      "id": 2302,
+      "name": "Wrangler",
+      "mileage": 8
+    },
+    {
+      "id": 89,
+      "name": "Meridian",
+      "mileage": null
+    }
+  ]
+}

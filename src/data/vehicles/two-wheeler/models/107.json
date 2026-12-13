@@ -1,0 +1,233 @@
+{
+  "type": 1,
+  "vehicle": "Two Wheeler",
+  "make": {
+    "id": 107,
+    "name": "Suzuki"
+  },
+  "status": "complete",
+  "totalModels": 44,
+  "generatedAt": "2026-12-09T13:23:40.143Z",
+  "models": [
+    {
+      "id": 701,
+      "name": "Access 125",
+      "mileage": 60
+    },
+    {
+      "id": 702,
+      "name": "Access 125 [2007-2016]",
+      "mileage": 53
+    },
+    {
+      "id": 703,
+      "name": "AX 100",
+      "mileage": 58
+    },
+    {
+      "id": 704,
+      "name": "Bandit",
+      "mileage": 15
+    },
+    {
+      "id": 705,
+      "name": "DS80",
+      "mileage": 63
+    },
+    {
+      "id": 707,
+      "name": "Gixxer",
+      "mileage": 54
+    },
+    {
+      "id": 708,
+      "name": "Gixxer SF",
+      "mileage": 48
+    },
+    {
+      "id": 709,
+      "name": "Gixxer SF Fi",
+      "mileage": 48
+    },
+    {
+      "id": 710,
+      "name": "GS",
+      "mileage": 55
+    },
+    {
+      "id": 711,
+      "name": "GS150R",
+      "mileage": 56
+    },
+    {
+      "id": 712,
+      "name": "GSX R1000Z",
+      "mileage": 15
+    },
+    {
+      "id": 713,
+      "name": "GSX-R1000",
+      "mileage": 15
+    },
+    {
+      "id": 714,
+      "name": "GSX-R1000 [2016]",
+      "mileage": 12
+    },
+    {
+      "id": 715,
+      "name": "GSX-S1000",
+      "mileage": 14
+    },
+    {
+      "id": 716,
+      "name": "GSX-S1000F",
+      "mileage": 18
+    },
+    {
+      "id": 717,
+      "name": "Hayabusa",
+      "mileage": 11
+    },
+    {
+      "id": 718,
+      "name": "Hayabusa Limited Edition",
+      "mileage": 11
+    },
+    {
+      "id": 719,
+      "name": "Hayate EP",
+      "mileage": 60
+    },
+    {
+      "id": 720,
+      "name": "Hayate [2013-2016]",
+      "mileage": 71
+    },
+    {
+      "id": 721,
+      "name": "Heat",
+      "mileage": 65
+    },
+    {
+      "id": 722,
+      "name": "Inazuma 250",
+      "mileage": 25
+    },
+    {
+      "id": 723,
+      "name": "Intruder M1800R",
+      "mileage": 13
+    },
+    {
+      "id": 724,
+      "name": "Katana",
+      "mileage": 30
+    },
+    {
+      "id": 725,
+      "name": "Let's",
+      "mileage": 64
+    },
+    {
+      "id": 726,
+      "name": "M1800RZ",
+      "mileage": 17
+    },
+    {
+      "id": 727,
+      "name": "M800",
+      "mileage": 22
+    },
+    {
+      "id": 728,
+      "name": "MAX100",
+      "mileage": 65
+    },
+    {
+      "id": 730,
+      "name": "Shaolin",
+      "mileage": 40
+    },
+    {
+      "id": 731,
+      "name": "Shogun",
+      "mileage": 40
+    },
+    {
+      "id": 732,
+      "name": "SlingShot",
+      "mileage": 59
+    },
+    {
+      "id": 733,
+      "name": "SlingShot Plus",
+      "mileage": 59
+    },
+    {
+      "id": 734,
+      "name": "Swish 125 facelift",
+      "mileage": 58
+    },
+    {
+      "id": 735,
+      "name": "Swish [2012-2015]",
+      "mileage": 57
+    },
+    {
+      "id": 736,
+      "name": "TC90",
+      "mileage": 50
+    },
+    {
+      "id": 737,
+      "name": "V-Strom 1000",
+      "mileage": 15
+    },
+    {
+      "id": 738,
+      "name": "Zeus",
+      "mileage": 65
+    },
+    {
+      "id": 739,
+      "name": "Zeus CD",
+      "mileage": 65
+    },
+    {
+      "id": 740,
+      "name": "Zeus DU",
+      "mileage": 65
+    },
+    {
+      "id": 741,
+      "name": "Zeus EU",
+      "mileage": 65
+    },
+    {
+      "id": 742,
+      "name": "Intruder 150",
+      "mileage": 44
+    },
+    {
+      "id": 743,
+      "name": "Burgman Street 125",
+      "mileage": 53
+    },
+    {
+      "id": 14,
+      "name": "V-strom 650 XT",
+      "mileage": null
+    },
+    {
+      "id": 83,
+      "name": "Avenis",
+      "mileage": null
+    },
+    {
+      "id": 92,
+      "name": "V-STROM 250",
+      "mileage": null
+    }
+  ]
+}

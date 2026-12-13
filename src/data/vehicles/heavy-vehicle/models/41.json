@@ -1,0 +1,18 @@
+{
+  "type": 4,
+  "vehicle": "Heavy Vehicle",
+  "make": {
+    "id": 41,
+    "name": "HMT"
+  },
+  "status": "complete",
+  "totalModels": 1,
+  "generatedAt": "2026-12-13T13:27:05.298Z",
+  "models": [
+    {
+      "id": 87,
+      "name": "3522",
+      "mileage": null
+    }
+  ]
+}

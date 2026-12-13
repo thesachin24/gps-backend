@@ -1,0 +1,63 @@
+{
+  "type": 4,
+  "vehicle": "Heavy Vehicle",
+  "make": {
+    "id": 1,
+    "name": "Amw"
+  },
+  "status": "complete",
+  "totalModels": 10,
+  "generatedAt": "2026-12-13T13:26:46.129Z",
+  "models": [
+    {
+      "id": 101,
+      "name": "1618 TP",
+      "mileage": null
+    },
+    {
+      "id": 102,
+      "name": "2516 HL",
+      "mileage": null
+    },
+    {
+      "id": 103,
+      "name": "2516 TM",
+      "mileage": null
+    },
+    {
+      "id": 104,
+      "name": "2518 Drilling Rig",
+      "mileage": null
+    },
+    {
+      "id": 105,
+      "name": "2518 HL",
+      "mileage": null
+    },
+    {
+      "id": 106,
+      "name": "2518 TM",
+      "mileage": null
+    },
+    {
+      "id": 107,
+      "name": "2518 TP",
+      "mileage": null
+    },
+    {
+      "id": 108,
+      "name": "2523 TP",
+      "mileage": null
+    },
+    {
+      "id": 109,
+      "name": "2528 TP",
+      "mileage": null
+    },
+    {
+      "id": 110,
+      "name": "3116 HL",
+      "mileage": null
+    }
+  ]
+}

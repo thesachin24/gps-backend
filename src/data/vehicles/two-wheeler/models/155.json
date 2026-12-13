@@ -1,0 +1,18 @@
+{
+  "type": 1,
+  "vehicle": "Two Wheeler",
+  "make": {
+    "id": 155,
+    "name": "PURE"
+  },
+  "status": "complete",
+  "totalModels": 1,
+  "generatedAt": "2026-12-09T13:24:06.325Z",
+  "models": [
+    {
+      "id": 179,
+      "name": "ETrance NEO",
+      "mileage": null
+    }
+  ]
+}

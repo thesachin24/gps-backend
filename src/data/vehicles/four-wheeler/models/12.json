@@ -1,0 +1,18 @@
+{
+  "type": 2,
+  "vehicle": "Four Wheeler",
+  "make": {
+    "id": 12,
+    "name": "Eicher Polaris"
+  },
+  "status": "complete",
+  "totalModels": 1,
+  "generatedAt": "2026-12-09T13:22:55.608Z",
+  "models": [
+    {
+      "id": 1200,
+      "name": "Multix",
+      "mileage": 28
+    }
+  ]
+}

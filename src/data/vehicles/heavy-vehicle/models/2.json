@@ -1,0 +1,153 @@
+{
+  "type": 4,
+  "vehicle": "Heavy Vehicle",
+  "make": {
+    "id": 2,
+    "name": "Ashok Leyland"
+  },
+  "status": "complete",
+  "totalModels": 28,
+  "generatedAt": "2026-12-13T13:26:46.666Z",
+  "models": [
+    {
+      "id": 201,
+      "name": "1618",
+      "mileage": null
+    },
+    {
+      "id": 202,
+      "name": "1618 T",
+      "mileage": null
+    },
+    {
+      "id": 203,
+      "name": "1618 T/C",
+      "mileage": null
+    },
+    {
+      "id": 204,
+      "name": "2518",
+      "mileage": null
+    },
+    {
+      "id": 205,
+      "name": "2518 6S NRS",
+      "mileage": null
+    },
+    {
+      "id": 206,
+      "name": "2518 C/4",
+      "mileage": null
+    },
+    {
+      "id": 207,
+      "name": "3118 LA",
+      "mileage": null
+    },
+    {
+      "id": 208,
+      "name": "3118 xl/1",
+      "mileage": null
+    },
+    {
+      "id": 209,
+      "name": "3518",
+      "mileage": null
+    },
+    {
+      "id": 210,
+      "name": "3718",
+      "mileage": null
+    },
+    {
+      "id": 27,
+      "name": "4020",
+      "mileage": null
+    },
+    {
+      "id": 31,
+      "name": "2820 ",
+      "mileage": null
+    },
+    {
+      "id": 35,
+      "name": "Dost",
+      "mileage": null
+    },
+    {
+      "id": 43,
+      "name": "BOSS 1412",
+      "mileage": null
+    },
+    {
+      "id": 47,
+      "name": "Ashok Leyland ",
+      "mileage": null
+    },
+    {
+      "id": 53,
+      "name": "Ecomet 1615 HE ",
+      "mileage": null
+    },
+    {
+      "id": 57,
+      "name": "Dost+",
+      "mileage": null
+    },
+    {
+      "id": 64,
+      "name": "ACE F150",
+      "mileage": null
+    },
+    {
+      "id": 74,
+      "name": "Bada Dost",
+      "mileage": null
+    },
+    {
+      "id": 75,
+      "name": "Bada Dost",
+      "mileage": null
+    },
+    {
+      "id": 84,
+      "name": "STALLION 4×4",
+      "mileage": null
+    },
+    {
+      "id": 95,
+      "name": "5523",
+      "mileage": null
+    },
+    {
+      "id": 96,
+      "name": "4223",
+      "mileage": null
+    },
+    {
+      "id": 97,
+      "name": "3718",
+      "mileage": null
+    },
+    {
+      "id": 98,
+      "name": "5530",
+      "mileage": null
+    },
+    {
+      "id": 99,
+      "name": "4825",
+      "mileage": null
+    },
+    {
+      "id": 153,
+      "name": "MITR XES",
+      "mileage": null
+    },
+    {
+      "id": 154,
+      "name": "MiTR LLS",
+      "mileage": null
+    }
+  ]
+}

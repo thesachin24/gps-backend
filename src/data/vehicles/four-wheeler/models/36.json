@@ -1,0 +1,48 @@
+{
+  "type": 2,
+  "vehicle": "Four Wheeler",
+  "make": {
+    "id": 36,
+    "name": "Nissan"
+  },
+  "status": "complete",
+  "totalModels": 7,
+  "generatedAt": "2026-12-09T13:23:08.792Z",
+  "models": [
+    {
+      "id": 3600,
+      "name": "GT-R",
+      "mileage": 9
+    },
+    {
+      "id": 3601,
+      "name": "Micra",
+      "mileage": 19.15
+    },
+    {
+      "id": 3602,
+      "name": "Micra Active",
+      "mileage": 18.97
+    },
+    {
+      "id": 3603,
+      "name": "Sunny",
+      "mileage": 16.95
+    },
+    {
+      "id": 3604,
+      "name": "Terrano",
+      "mileage": 13.2
+    },
+    {
+      "id": 39,
+      "name": "Nissan Magnite",
+      "mileage": null
+    },
+    {
+      "id": 126,
+      "name": "Nissan GRAVITE",
+      "mileage": null
+    }
+  ]
+}

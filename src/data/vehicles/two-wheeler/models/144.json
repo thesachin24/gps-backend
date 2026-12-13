@@ -1,0 +1,28 @@
+{
+  "type": 1,
+  "vehicle": "Two Wheeler",
+  "make": {
+    "id": 144,
+    "name": "Okaya"
+  },
+  "status": "complete",
+  "totalModels": 3,
+  "generatedAt": "2026-12-09T13:24:00.646Z",
+  "models": [
+    {
+      "id": 94,
+      "name": "Faast",
+      "mileage": null
+    },
+    {
+      "id": 95,
+      "name": "Faast F4",
+      "mileage": null
+    },
+    {
+      "id": 161,
+      "name": "S1 Pro",
+      "mileage": null
+    }
+  ]
+}

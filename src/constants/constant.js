@@ -258,3 +258,10 @@ export const HOLDER_TYPE = Object.freeze({
   DEALER: 'DEALER',
   CUSTOMER: 'CUSTOMER'
 });
+
+export const VEHICLE_TYPES = Object.freeze({
+  TWO_WHEELER: 'two-wheeler',
+  FOUR_WHEELER: 'four-wheeler',
+  AUTO_RICKSHAW: 'auto-rickshaw',
+  HEAVY_VEHICLE: 'heavy-vehicle'
+});

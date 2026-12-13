@@ -1,0 +1,23 @@
+{
+  "type": 4,
+  "vehicle": "Heavy Vehicle",
+  "make": {
+    "id": 9,
+    "name": "Hino"
+  },
+  "status": "complete",
+  "totalModels": 2,
+  "generatedAt": "2026-12-13T13:26:50.509Z",
+  "models": [
+    {
+      "id": 901,
+      "name": "500 FL8J",
+      "mileage": null
+    },
+    {
+      "id": 902,
+      "name": "500 FM8J",
+      "mileage": null
+    }
+  ]
+}

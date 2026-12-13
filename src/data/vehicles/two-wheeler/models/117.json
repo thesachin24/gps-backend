@@ -1,0 +1,48 @@
+{
+  "type": 1,
+  "vehicle": "Two Wheeler",
+  "make": {
+    "id": 117,
+    "name": "Hyosung"
+  },
+  "status": "complete",
+  "totalModels": 7,
+  "generatedAt": "2026-12-09T13:23:46.088Z",
+  "models": [
+    {
+      "id": 1701,
+      "name": "Aquila GV250",
+      "mileage": 30
+    },
+    {
+      "id": 1702,
+      "name": "Aquila Pro650",
+      "mileage": 16
+    },
+    {
+      "id": 1703,
+      "name": "Comet",
+      "mileage": 30
+    },
+    {
+      "id": 1704,
+      "name": "GT 650N",
+      "mileage": 23
+    },
+    {
+      "id": 1705,
+      "name": "GT250R",
+      "mileage": 30
+    },
+    {
+      "id": 1706,
+      "name": "GT650R",
+      "mileage": 20
+    },
+    {
+      "id": 1707,
+      "name": "ST7",
+      "mileage": 18
+    }
+  ]
+}

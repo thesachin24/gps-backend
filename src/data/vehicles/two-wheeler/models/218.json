@@ -1,0 +1,18 @@
+{
+  "type": 1,
+  "vehicle": "Two Wheeler",
+  "make": {
+    "id": 218,
+    "name": "Komaki"
+  },
+  "status": "complete",
+  "totalModels": 1,
+  "generatedAt": "2026-12-09T13:24:32.544Z",
+  "models": [
+    {
+      "id": 2863,
+      "name": "XR7",
+      "mileage": null
+    }
+  ]
+}

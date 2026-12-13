@@ -1,0 +1,58 @@
+{
+  "type": 2,
+  "vehicle": "Four Wheeler",
+  "make": {
+    "id": 48,
+    "name": "Volvo"
+  },
+  "status": "complete",
+  "totalModels": 9,
+  "generatedAt": "2026-12-09T13:23:15.460Z",
+  "models": [
+    {
+      "id": 4800,
+      "name": "S60",
+      "mileage": 19
+    },
+    {
+      "id": 4801,
+      "name": "S90",
+      "mileage": 18
+    },
+    {
+      "id": 4802,
+      "name": "V40",
+      "mileage": 16
+    },
+    {
+      "id": 4803,
+      "name": "V40 Cross Country",
+      "mileage": 23
+    },
+    {
+      "id": 4804,
+      "name": "V90 Cross Country",
+      "mileage": 12.5
+    },
+    {
+      "id": 4805,
+      "name": "XC40",
+      "mileage": 18
+    },
+    {
+      "id": 4806,
+      "name": "XC60",
+      "mileage": 18
+    },
+    {
+      "id": 4807,
+      "name": "XC60 [2015-2017]",
+      "mileage": 14
+    },
+    {
+      "id": 4808,
+      "name": "XC90",
+      "mileage": 42
+    }
+  ]
+}

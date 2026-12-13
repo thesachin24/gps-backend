@@ -1,0 +1,18 @@
+{
+  "type": 3,
+  "vehicle": "Auto Rickshaw",
+  "make": {
+    "id": 3,
+    "name": "Lohia"
+  },
+  "status": "complete",
+  "totalModels": 1,
+  "generatedAt": "2026-12-09T13:27:34.723Z",
+  "models": [
+    {
+      "id": 300,
+      "name": "Humsafar",
+      "mileage": null
+    }
+  ]
+}

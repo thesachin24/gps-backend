@@ -1,0 +1,38 @@
+{
+  "type": 4,
+  "vehicle": "Heavy Vehicle",
+  "make": {
+    "id": 11,
+    "name": "Kamaz"
+  },
+  "status": "complete",
+  "totalModels": 5,
+  "generatedAt": "2026-12-13T13:26:51.625Z",
+  "models": [
+    {
+      "id": 1101,
+      "name": "2523 6x4",
+      "mileage": null
+    },
+    {
+      "id": 1102,
+      "name": "3123 8x4",
+      "mileage": null
+    },
+    {
+      "id": 1103,
+      "name": "6460 6x4",
+      "mileage": null
+    },
+    {
+      "id": 1104,
+      "name": "6520 6x4",
+      "mileage": null
+    },
+    {
+      "id": 1105,
+      "name": "6540 8x4",
+      "mileage": null
+    }
+  ]
+}

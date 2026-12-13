@@ -1,0 +1,18 @@
+{
+  "type": 2,
+  "vehicle": "Four Wheeler",
+  "make": {
+    "id": 8,
+    "name": "Chrysler"
+  },
+  "status": "complete",
+  "totalModels": 1,
+  "generatedAt": "2026-12-09T13:22:53.404Z",
+  "models": [
+    {
+      "id": 800,
+      "name": "Avenger",
+      "mileage": 24.6
+    }
+  ]
+}

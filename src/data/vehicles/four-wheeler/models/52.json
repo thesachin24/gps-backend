@@ -1,0 +1,18 @@
+{
+  "type": 2,
+  "vehicle": "Four Wheeler",
+  "make": {
+    "id": 52,
+    "name": "Citroen"
+  },
+  "status": "complete",
+  "totalModels": 1,
+  "generatedAt": "2026-12-09T13:23:17.675Z",
+  "models": [
+    {
+      "id": 52,
+      "name": "C3",
+      "mileage": null
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "type": 4,
+  "vehicle": "Heavy Vehicle",
+  "make": {
+    "id": 48,
+    "name": "JOST"
+  },
+  "status": "complete",
+  "totalModels": 8,
+  "generatedAt": "2026-12-13T13:27:09.078Z",
+  "models": [
+    {
+      "id": 126,
+      "name": "4W Platform Truck",
+      "mileage": null
+    },
+    {
+      "id": 127,
+      "name": "3W Platform Truck",
+      "mileage": null
+    },
+    {
+      "id": 128,
+      "name": "3W Tow Truck",
+      "mileage": null
+    },
+    {
+      "id": 129,
+      "name": "BOPT",
+      "mileage": null
+    },
+    {
+      "id": 130,
+      "name": "STACKER",
+      "mileage": null
+    },
+    {
+      "id": 131,
+      "name": "FORKLIFT",
+      "mileage": null
+    },
+    {
+      "id": 132,
+      "name": "TUSKAR",
+      "mileage": null
+    },
+    {
+      "id": 147,
+      "name": "JET 50 AC",
+      "mileage": null
+    }
+  ]
+}

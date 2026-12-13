@@ -1,0 +1,78 @@
+{
+  "type": 1,
+  "vehicle": "Two Wheeler",
+  "make": {
+    "id": 126,
+    "name": "Vespa"
+  },
+  "status": "complete",
+  "totalModels": 13,
+  "generatedAt": "2026-12-09T13:23:51.332Z",
+  "models": [
+    {
+      "id": 2601,
+      "name": "946",
+      "mileage": 50
+    },
+    {
+      "id": 2602,
+      "name": "Elegante 125",
+      "mileage": 50
+    },
+    {
+      "id": 2603,
+      "name": "Elegante 150",
+      "mileage": 45
+    },
+    {
+      "id": 2604,
+      "name": "LX",
+      "mileage": 60
+    },
+    {
+      "id": 2605,
+      "name": "LX 125",
+      "mileage": 60
+    },
+    {
+      "id": 2606,
+      "name": "S",
+      "mileage": 45
+    },
+    {
+      "id": 2607,
+      "name": "SXL 125",
+      "mileage": 55
+    },
+    {
+      "id": 2608,
+      "name": "SXL 150",
+      "mileage": 45
+    },
+    {
+      "id": 2609,
+      "name": "VX 125",
+      "mileage": 60
+    },
+    {
+      "id": 2610,
+      "name": "VXL 125",
+      "mileage": 60
+    },
+    {
+      "id": 2611,
+      "name": "VXL 150",
+      "mileage": 45
+    },
+    {
+      "id": 2612,
+      "name": "VXL 150 Anniversary Edition",
+      "mileage": 45
+    },
+    {
+      "id": 27,
+      "name": "ZX",
+      "mileage": null
+    }
+  ]
+}

@@ -1,0 +1,153 @@
+{
+  "type": 4,
+  "vehicle": "Heavy Vehicle",
+  "make": {
+    "id": 6,
+    "name": "Eicher"
+  },
+  "status": "complete",
+  "totalModels": 28,
+  "generatedAt": "2026-12-13T13:26:48.859Z",
+  "models": [
+    {
+      "id": 601,
+      "name": "10.75 E2 Plus",
+      "mileage": null
+    },
+    {
+      "id": 602,
+      "name": "10.75 E2 Plus WT",
+      "mileage": null
+    },
+    {
+      "id": 603,
+      "name": "10.90 E2 Plus",
+      "mileage": null
+    },
+    {
+      "id": 604,
+      "name": "10.90 E2 Plus WT",
+      "mileage": null
+    },
+    {
+      "id": 605,
+      "name": "11.10 E2 Plus WT",
+      "mileage": null
+    },
+    {
+      "id": 606,
+      "name": "11.10 XP MS Container E2 Plus",
+      "mileage": null
+    },
+    {
+      "id": 607,
+      "name": "Ambulance Starline 10.75 C",
+      "mileage": null
+    },
+    {
+      "id": 608,
+      "name": "Pro 1049",
+      "mileage": null
+    },
+    {
+      "id": 609,
+      "name": "Pro 1050",
+      "mileage": null
+    },
+    {
+      "id": 610,
+      "name": "Pro 1055",
+      "mileage": null
+    },
+    {
+      "id": 611,
+      "name": "Pro 1095",
+      "mileage": null
+    },
+    {
+      "id": 612,
+      "name": "LPT 909",
+      "mileage": null
+    },
+    {
+      "id": 7,
+      "name": "Pro 1059",
+      "mileage": null
+    },
+    {
+      "id": 8,
+      "name": "Pro 1080",
+      "mileage": null
+    },
+    {
+      "id": 9,
+      "name": "Pro 5035",
+      "mileage": null
+    },
+    {
+      "id": 10,
+      "name": "Pro 5040",
+      "mileage": null
+    },
+    {
+      "id": 46,
+      "name": "Eicher 551",
+      "mileage": null
+    },
+    {
+      "id": 60,
+      "name": "368",
+      "mileage": null
+    },
+    {
+      "id": 61,
+      "name": "Eicher Pro 1075",
+      "mileage": null
+    },
+    {
+      "id": 67,
+      "name": "Skyline 32 Seater",
+      "mileage": null
+    },
+    {
+      "id": 80,
+      "name": "548",
+      "mileage": null
+    },
+    {
+      "id": 92,
+      "name": "Eicher pro 2059XP CNG F HSD",
+      "mileage": null
+    },
+    {
+      "id": 94,
+      "name": "EICHER 380",
+      "mileage": null
+    },
+    {
+      "id": 123,
+      "name": "Big bus",
+      "mileage": null
+    },
+    {
+      "id": 124,
+      "name": "Mini bus",
+      "mileage": null
+    },
+    {
+      "id": 125,
+      "name": "Pro 3019",
+      "mileage": null
+    },
+    {
+      "id": 141,
+      "name": "PRO3009",
+      "mileage": null
+    },
+    {
+      "id": 156,
+      "name": "Starline 10.90 L",
+      "mileage": null
+    }
+  ]
+}

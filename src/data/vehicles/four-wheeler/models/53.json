@@ -1,0 +1,18 @@
+{
+  "type": 2,
+  "vehicle": "Four Wheeler",
+  "make": {
+    "id": 53,
+    "name": "MG"
+  },
+  "status": "complete",
+  "totalModels": 1,
+  "generatedAt": "2026-12-09T13:23:18.212Z",
+  "models": [
+    {
+      "id": 58,
+      "name": "Hector",
+      "mileage": null
+    }
+  ]
+}

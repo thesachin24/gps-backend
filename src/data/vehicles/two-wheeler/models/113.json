@@ -1,0 +1,128 @@
+{
+  "type": 1,
+  "vehicle": "Two Wheeler",
+  "make": {
+    "id": 113,
+    "name": "BMW"
+  },
+  "status": "complete",
+  "totalModels": 23,
+  "generatedAt": "2026-12-09T13:23:43.894Z",
+  "models": [
+    {
+      "id": 1306,
+      "name": "R 1200 RS",
+      "mileage": 17
+    },
+    {
+      "id": 1307,
+      "name": "R Nine T Scrambler",
+      "mileage": 19
+    },
+    {
+      "id": 1308,
+      "name": "R nineT",
+      "mileage": 18.7
+    },
+    {
+      "id": 1309,
+      "name": "R1200 GS",
+      "mileage": 19
+    },
+    {
+      "id": 1310,
+      "name": "R1200 GS Adventure",
+      "mileage": 16
+    },
+    {
+      "id": 1311,
+      "name": "R1200 R",
+      "mileage": 19
+    },
+    {
+      "id": 1312,
+      "name": "R1200 RT",
+      "mileage": 18
+    },
+    {
+      "id": 1313,
+      "name": "R1300",
+      "mileage": 15
+    },
+    {
+      "id": 1314,
+      "name": "S 1000 R",
+      "mileage": 14.5
+    },
+    {
+      "id": 1315,
+      "name": "S 1000 XR",
+      "mileage": 20
+    },
+    {
+      "id": 1316,
+      "name": "S1000 RR",
+      "mileage": 17
+    },
+    {
+      "id": 1301,
+      "name": "F650",
+      "mileage": 22
+    },
+    {
+      "id": 1302,
+      "name": "K1300 R",
+      "mileage": 17
+    },
+    {
+      "id": 1303,
+      "name": "K1300 S",
+      "mileage": 17
+    },
+    {
+      "id": 1304,
+      "name": "K1600 GT",
+      "mileage": 22
+    },
+    {
+      "id": 1305,
+      "name": "K1600 GTL",
+      "mileage": 22
+    },
+    {
+      "id": 4,
+      "name": "Gs300",
+      "mileage": null
+    },
+    {
+      "id": 5,
+      "name": "G 310 R",
+      "mileage": null
+    },
+    {
+      "id": 7,
+      "name": "G 310 GS",
+      "mileage": null
+    },
+    {
+      "id": 68,
+      "name": "R1250 GS",
+      "mileage": null
+    },
+    {
+      "id": 99,
+      "name": "G 310 RR",
+      "mileage": null
+    },
+    {
+      "id": 2822,
+      "name": "F850 GS",
+      "mileage": null
+    },
+    {
+      "id": 2823,
+      "name": "F850 GSA",
+      "mileage": null
+    }
+  ]
+}

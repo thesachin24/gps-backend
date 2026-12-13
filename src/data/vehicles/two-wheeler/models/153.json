@@ -1,0 +1,43 @@
+{
+  "type": 1,
+  "vehicle": "Two Wheeler",
+  "make": {
+    "id": 153,
+    "name": "Enigma"
+  },
+  "status": "complete",
+  "totalModels": 6,
+  "generatedAt": "2026-12-09T13:24:05.238Z",
+  "models": [
+    {
+      "id": 187,
+      "name": "Crink V1",
+      "mileage": null
+    },
+    {
+      "id": 188,
+      "name": "GT 450 PRO",
+      "mileage": null
+    },
+    {
+      "id": 191,
+      "name": "Ambier LS",
+      "mileage": null
+    },
+    {
+      "id": 192,
+      "name": "N8",
+      "mileage": null
+    },
+    {
+      "id": 195,
+      "name": "Crink Pro",
+      "mileage": null
+    },
+    {
+      "id": 2846,
+      "name": "GT 450",
+      "mileage": null
+    }
+  ]
+}

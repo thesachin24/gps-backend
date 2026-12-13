@@ -1,0 +1,6 @@
+npm start
+npm run four-wheeler
+npm run two-wheeler
+npm run auto-rickshaw
+npm run heavy-vehicle
+npm run refresh

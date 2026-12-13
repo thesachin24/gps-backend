@@ -1,0 +1,48 @@
+{
+  "type": 2,
+  "vehicle": "Four Wheeler",
+  "make": {
+    "id": 3,
+    "name": "Bentley"
+  },
+  "status": "complete",
+  "totalModels": 7,
+  "generatedAt": "2026-12-09T13:22:50.667Z",
+  "models": [
+    {
+      "id": 300,
+      "name": "Arnage",
+      "mileage": 3
+    },
+    {
+      "id": 301,
+      "name": "Azure",
+      "mileage": 8.6
+    },
+    {
+      "id": 302,
+      "name": "Bentayga",
+      "mileage": 24.8
+    },
+    {
+      "id": 303,
+      "name": "Continental Flying Spur",
+      "mileage": 6.38
+    },
+    {
+      "id": 304,
+      "name": "Continental GT",
+      "mileage": 8.5
+    },
+    {
+      "id": 305,
+      "name": "Continental GTC",
+      "mileage": 8.5
+    },
+    {
+      "id": 306,
+      "name": "Mulsanne",
+      "mileage": 5.91
+    }
+  ]
+}

@@ -1,0 +1,153 @@
+{
+  "type": 2,
+  "vehicle": "Four Wheeler",
+  "make": {
+    "id": 46,
+    "name": "Toyota"
+  },
+  "status": "complete",
+  "totalModels": 28,
+  "generatedAt": "2026-12-09T13:23:14.357Z",
+  "models": [
+    {
+      "id": 4600,
+      "name": "Camry",
+      "mileage": 19.16
+    },
+    {
+      "id": 4601,
+      "name": "Corolla Altis",
+      "mileage": 16.7
+    },
+    {
+      "id": 4602,
+      "name": "Etios Cross",
+      "mileage": 17.71
+    },
+    {
+      "id": 4603,
+      "name": "Etios Liva",
+      "mileage": 18.16
+    },
+    {
+      "id": 4604,
+      "name": "Fortuner",
+      "mileage": 10.01
+    },
+    {
+      "id": 4605,
+      "name": "Innova Crysta",
+      "mileage": 11.25
+    },
+    {
+      "id": 4606,
+      "name": "Land Cruiser",
+      "mileage": 11
+    },
+    {
+      "id": 4607,
+      "name": "Land Cruiser Prado",
+      "mileage": 11.13
+    },
+    {
+      "id": 4608,
+      "name": "Platinum Etios",
+      "mileage": 16.78
+    },
+    {
+      "id": 4609,
+      "name": "Prius",
+      "mileage": 23.91
+    },
+    {
+      "id": 4610,
+      "name": "Yaris",
+      "mileage": 17.1
+    },
+    {
+      "id": 16,
+      "name": "Innova",
+      "mileage": null
+    },
+    {
+      "id": 17,
+      "name": "Glanza",
+      "mileage": null
+    },
+    {
+      "id": 36,
+      "name": "Etios GD",
+      "mileage": null
+    },
+    {
+      "id": 47,
+      "name": "Hilux",
+      "mileage": null
+    },
+    {
+      "id": 48,
+      "name": "Hyryder",
+      "mileage": null
+    },
+    {
+      "id": 49,
+      "name": "Urban Cruiser Hyryder",
+      "mileage": null
+    },
+    {
+      "id": 50,
+      "name": "Urban Cruiser",
+      "mileage": null
+    },
+    {
+      "id": 69,
+      "name": "Etios-GT",
+      "mileage": null
+    },
+    {
+      "id": 74,
+      "name": "Hycross Hybrid",
+      "mileage": null
+    },
+    {
+      "id": 75,
+      "name": "Hycross Hybrid",
+      "mileage": null
+    },
+    {
+      "id": 78,
+      "name": "hycross hybrid",
+      "mileage": null
+    },
+    {
+      "id": 79,
+      "name": "Maruti Brezza",
+      "mileage": null
+    },
+    {
+      "id": 91,
+      "name": "Innova Crysta",
+      "mileage": null
+    },
+    {
+      "id": 92,
+      "name": "Innova Crysta",
+      "mileage": null
+    },
+    {
+      "id": 107,
+      "name": "Rumion",
+      "mileage": null
+    },
+    {
+      "id": 108,
+      "name": "Rumion",
+      "mileage": null
+    },
+    {
+      "id": 109,
+      "name": "Glanza",
+      "mileage": null
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "type": 4,
+  "vehicle": "Heavy Vehicle",
+  "make": {
+    "id": 22,
+    "name": "L & T"
+  },
+  "status": "complete",
+  "totalModels": 3,
+  "generatedAt": "2026-12-13T13:26:57.651Z",
+  "models": [
+    {
+      "id": 4,
+      "name": "Komatsu PC210",
+      "mileage": null
+    },
+    {
+      "id": 5,
+      "name": "CASE 770-SS",
+      "mileage": null
+    },
+    {
+      "id": 6,
+      "name": "Komatsu PC130",
+      "mileage": null
+    }
+  ]
+}

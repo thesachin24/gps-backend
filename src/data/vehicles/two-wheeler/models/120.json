@@ -1,0 +1,93 @@
+{
+  "type": 1,
+  "vehicle": "Two Wheeler",
+  "make": {
+    "id": 120,
+    "name": "LML"
+  },
+  "status": "complete",
+  "totalModels": 16,
+  "generatedAt": "2026-12-09T13:23:47.721Z",
+  "models": [
+    {
+      "id": 2001,
+      "name": "Adreno Fx",
+      "mileage": 70
+    },
+    {
+      "id": 2002,
+      "name": "Beamer",
+      "mileage": 50
+    },
+    {
+      "id": 2003,
+      "name": "Energy Fx",
+      "mileage": 60
+    },
+    {
+      "id": 2005,
+      "name": "Freedom DLX",
+      "mileage": 65
+    },
+    {
+      "id": 2006,
+      "name": "Freedom DX",
+      "mileage": 65
+    },
+    {
+      "id": 2007,
+      "name": "Freedom LS",
+      "mileage": 65
+    },
+    {
+      "id": 2008,
+      "name": "Freedom SP",
+      "mileage": 65
+    },
+    {
+      "id": 2009,
+      "name": "Freedom Topper",
+      "mileage": 65
+    },
+    {
+      "id": 2010,
+      "name": "Graptor",
+      "mileage": 50
+    },
+    {
+      "id": 2011,
+      "name": "Prima 110",
+      "mileage": 65
+    },
+    {
+      "id": 2012,
+      "name": "Prima 125",
+      "mileage": 65
+    },
+    {
+      "id": 2013,
+      "name": "Prithvi",
+      "mileage": 55
+    },
+    {
+      "id": 2014,
+      "name": "Pulse",
+      "mileage": 55
+    },
+    {
+      "id": 2015,
+      "name": "Select II",
+      "mileage": 50
+    },
+    {
+      "id": 2016,
+      "name": "Supremo",
+      "mileage": 50
+    },
+    {
+      "id": 2017,
+      "name": "Trendy",
+      "mileage": 50
+    }
+  ]
+}

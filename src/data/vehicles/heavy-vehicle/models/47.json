@@ -1,0 +1,23 @@
+{
+  "type": 4,
+  "vehicle": "Heavy Vehicle",
+  "make": {
+    "id": 47,
+    "name": "escorts"
+  },
+  "status": "complete",
+  "totalModels": 2,
+  "generatedAt": "2026-12-13T13:27:08.540Z",
+  "models": [
+    {
+      "id": 119,
+      "name": "hydra F-15",
+      "mileage": null
+    },
+    {
+      "id": 120,
+      "name": "hydra F-17",
+      "mileage": null
+    }
+  ]
+}

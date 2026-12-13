@@ -1,0 +1,43 @@
+{
+  "type": 2,
+  "vehicle": "Four Wheeler",
+  "make": {
+    "id": 1,
+    "name": "Aston Martin"
+  },
+  "status": "complete",
+  "totalModels": 6,
+  "generatedAt": "2026-12-09T13:22:49.536Z",
+  "models": [
+    {
+      "id": 100,
+      "name": "DB11",
+      "mileage": 6
+    },
+    {
+      "id": 101,
+      "name": "DB9",
+      "mileage": 12.8
+    },
+    {
+      "id": 102,
+      "name": "Rapide",
+      "mileage": 14.84
+    },
+    {
+      "id": 103,
+      "name": "V12 Vantage",
+      "mileage": 10.2
+    },
+    {
+      "id": 104,
+      "name": "V8 Vantage",
+      "mileage": 10.4
+    },
+    {
+      "id": 105,
+      "name": "Vanquish",
+      "mileage": 8
+    }
+  ]
+}

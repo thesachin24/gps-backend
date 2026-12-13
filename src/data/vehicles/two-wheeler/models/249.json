@@ -1,0 +1,18 @@
+{
+  "type": 1,
+  "vehicle": "Two Wheeler",
+  "make": {
+    "id": 249,
+    "name": "HERO MOTOCORP LTD"
+  },
+  "status": "complete",
+  "totalModels": 1,
+  "generatedAt": "2026-12-09T13:24:42.819Z",
+  "models": [
+    {
+      "id": 2897,
+      "name": "super splendor BS6",
+      "mileage": null
+    }
+  ]
+}

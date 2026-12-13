@@ -1,0 +1,33 @@
+{
+  "type": 1,
+  "vehicle": "Two Wheeler",
+  "make": {
+    "id": 125,
+    "name": "UM"
+  },
+  "status": "complete",
+  "totalModels": 4,
+  "generatedAt": "2026-12-09T13:23:50.780Z",
+  "models": [
+    {
+      "id": 2501,
+      "name": "Renegade Classic",
+      "mileage": 35
+    },
+    {
+      "id": 2502,
+      "name": "Renegade Commando",
+      "mileage": 35
+    },
+    {
+      "id": 2503,
+      "name": "Renegade Mojave",
+      "mileage": 35
+    },
+    {
+      "id": 2504,
+      "name": "Renegade Sports S",
+      "mileage": 35
+    }
+  ]
+}

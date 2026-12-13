@@ -1,0 +1,18 @@
+{
+  "type": 3,
+  "vehicle": "Auto Rickshaw",
+  "make": {
+    "id": 11,
+    "name": "Energetic extreme"
+  },
+  "status": "complete",
+  "totalModels": 1,
+  "generatedAt": "2026-12-09T13:27:39.126Z",
+  "models": [
+    {
+      "id": 10,
+      "name": "Electronic Rickshaw",
+      "mileage": null
+    }
+  ]
+}

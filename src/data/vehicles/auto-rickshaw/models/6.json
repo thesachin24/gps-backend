@@ -1,0 +1,18 @@
+{
+  "type": 3,
+  "vehicle": "Auto Rickshaw",
+  "make": {
+    "id": 6,
+    "name": "TVS"
+  },
+  "status": "complete",
+  "totalModels": 1,
+  "generatedAt": "2026-12-09T13:27:36.394Z",
+  "models": [
+    {
+      "id": 600,
+      "name": "King",
+      "mileage": null
+    }
+  ]
+}

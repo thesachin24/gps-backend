@@ -1,0 +1,18 @@
+{
+  "type": 4,
+  "vehicle": "Heavy Vehicle",
+  "make": {
+    "id": 4,
+    "name": "Bajaj"
+  },
+  "status": "complete",
+  "totalModels": 1,
+  "generatedAt": "2026-12-13T13:26:47.755Z",
+  "models": [
+    {
+      "id": 401,
+      "name": "Maxima C",
+      "mileage": null
+    }
+  ]
+}

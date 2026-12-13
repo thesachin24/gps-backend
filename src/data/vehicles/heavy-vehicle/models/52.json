@@ -1,0 +1,12 @@
+{
+  "type": 4,
+  "vehicle": "Heavy Vehicle",
+  "make": {
+    "id": 52,
+    "name": "U 4019"
+  },
+  "status": "complete",
+  "totalModels": 0,
+  "generatedAt": "2026-12-13T13:27:11.238Z",
+  "models": []
+}

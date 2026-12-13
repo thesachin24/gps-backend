@@ -1,0 +1,18 @@
+{
+  "type": 1,
+  "vehicle": "Two Wheeler",
+  "make": {
+    "id": 151,
+    "name": "Lambretta"
+  },
+  "status": "complete",
+  "totalModels": 1,
+  "generatedAt": "2026-12-09T13:24:03.939Z",
+  "models": [
+    {
+      "id": 168,
+      "name": "Innocenti LI 150",
+      "mileage": null
+    }
+  ]
+}

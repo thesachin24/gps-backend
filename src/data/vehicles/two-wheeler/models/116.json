@@ -1,0 +1,108 @@
+{
+  "type": 1,
+  "vehicle": "Two Wheeler",
+  "make": {
+    "id": 116,
+    "name": "Hero Honda"
+  },
+  "status": "complete",
+  "totalModels": 19,
+  "generatedAt": "2026-12-09T13:23:45.542Z",
+  "models": [
+    {
+      "id": 1601,
+      "name": "Achiever",
+      "mileage": 58
+    },
+    {
+      "id": 1604,
+      "name": "CBZ extreme",
+      "mileage": 50
+    },
+    {
+      "id": 1605,
+      "name": "CBZ Gold",
+      "mileage": 50
+    },
+    {
+      "id": 1608,
+      "name": "CD100",
+      "mileage": 89
+    },
+    {
+      "id": 1609,
+      "name": "CD100SS",
+      "mileage": 89
+    },
+    {
+      "id": 1610,
+      "name": "Dawn [2002-2014]",
+      "mileage": 83
+    },
+    {
+      "id": 1611,
+      "name": "Glamour",
+      "mileage": 55
+    },
+    {
+      "id": 1614,
+      "name": "HF Deluxe",
+      "mileage": 83
+    },
+    {
+      "id": 1616,
+      "name": "Karizma",
+      "mileage": 48
+    },
+    {
+      "id": 1617,
+      "name": "Karizma ZMR",
+      "mileage": 48
+    },
+    {
+      "id": 1618,
+      "name": "Passion",
+      "mileage": 84
+    },
+    {
+      "id": 1619,
+      "name": "Passion Plus",
+      "mileage": 70
+    },
+    {
+      "id": 1620,
+      "name": "Passion PRO",
+      "mileage": 84
+    },
+    {
+      "id": 1623,
+      "name": "Sleek",
+      "mileage": 80
+    },
+    {
+      "id": 1624,
+      "name": "Splendor",
+      "mileage": 81
+    },
+    {
+      "id": 1629,
+      "name": "Super Splendor",
+      "mileage": 75
+    },
+    {
+      "id": 1631,
+      "name": "Xtreme",
+      "mileage": 60
+    },
+    {
+      "id": 33,
+      "name": "Pleasure Plus",
+      "mileage": null
+    },
+    {
+      "id": 2858,
+      "name": "hero ismart",
+      "mileage": null
+    }
+  ]
+}

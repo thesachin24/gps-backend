@@ -1,0 +1,68 @@
+{
+  "type": 2,
+  "vehicle": "Four Wheeler",
+  "make": {
+    "id": 47,
+    "name": "Volkswagen"
+  },
+  "status": "complete",
+  "totalModels": 11,
+  "generatedAt": "2026-12-09T13:23:14.904Z",
+  "models": [
+    {
+      "id": 4700,
+      "name": "Ameo",
+      "mileage": 19.44
+    },
+    {
+      "id": 4701,
+      "name": "Beetle",
+      "mileage": 17.68
+    },
+    {
+      "id": 4702,
+      "name": "Cross Polo",
+      "mileage": 20.14
+    },
+    {
+      "id": 4703,
+      "name": "GTI",
+      "mileage": 16.34
+    },
+    {
+      "id": 4704,
+      "name": "Jetta",
+      "mileage": 19
+    },
+    {
+      "id": 4705,
+      "name": "Passat",
+      "mileage": 17.42
+    },
+    {
+      "id": 4706,
+      "name": "Polo",
+      "mileage": 18.78
+    },
+    {
+      "id": 4707,
+      "name": "Tiguan",
+      "mileage": 17.06
+    },
+    {
+      "id": 4708,
+      "name": "Vento",
+      "mileage": 16.09
+    },
+    {
+      "id": 55,
+      "name": " T-Roc",
+      "mileage": null
+    },
+    {
+      "id": 117,
+      "name": " Virtus",
+      "mileage": null
+    }
+  ]
+}

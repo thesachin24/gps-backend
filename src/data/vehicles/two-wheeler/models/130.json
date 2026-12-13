@@ -1,0 +1,33 @@
+{
+  "type": 1,
+  "vehicle": "Two Wheeler",
+  "make": {
+    "id": 130,
+    "name": "GT Force"
+  },
+  "status": "complete",
+  "totalModels": 4,
+  "generatedAt": "2026-12-09T13:23:53.531Z",
+  "models": [
+    {
+      "id": 40,
+      "name": "GT One",
+      "mileage": null
+    },
+    {
+      "id": 41,
+      "name": "GT One Plus",
+      "mileage": null
+    },
+    {
+      "id": 42,
+      "name": "GT Flying",
+      "mileage": null
+    },
+    {
+      "id": 2887,
+      "name": "Double Light Nyx",
+      "mileage": null
+    }
+  ]
+}

@@ -9,7 +9,7 @@ import {
   getAllFAQs,
   getContentData,
   getCouponData,
-  getDashboardData, getListingData, getServiceData, getServiceDetails, getSubscriptionPlansData, imageGenerationOpenAI,
+  getDashboardData, getListingData, getServiceData, getServiceDetails, getSubscriptionPlansData, getVehiclesData, getVehiclesMakesData, getVehiclesModelsData, imageGenerationOpenAI,
 } from '../service';
 
 export const getDashboard = async (req, res) => {
@@ -35,6 +35,33 @@ export const getContent = async (req, res) => {
     return res.status(OK).json(content);
   }
   catch (err) {
+    logger.error(err);
+    return res.status(err.status || SERVER_ERROR).json({ ...err, message: err.message });
+  }
+};
+
+export const getVehiclesMakes = async (req, res) => {
+  const {
+    params: { type }
+  } = req;
+  try {
+    const response = await getVehiclesMakesData(type);
+    return res.status(OK).json(response);
+  }
+  catch (err) {
+    logger.error(err);
+    return res.status(err.status || SERVER_ERROR).json({ ...err, message: err.message });
+  }
+};
+
+export const getVehiclesModels = async (req, res) => {
+  const {
+    params: { type, makeId }
+  } = req;
+  try {
+    const response = await getVehiclesModelsData(type, makeId);
+    return res.status(OK).json(response);
+  } catch (err) {
     logger.error(err);
     return res.status(err.status || SERVER_ERROR).json({ ...err, message: err.message });
   }

@@ -1,0 +1,21 @@
+
+{
+  "name": "ajjas-vehicle-exporter",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Ajjas Vehicle Master Data Exporter",
+  "main": "fetch-vehicles.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node fetch-vehicles.js",
+    "export": "node fetch-vehicles.js",
+    "two-wheeler": "node fetch-vehicles.js 1",
+    "four-wheeler": "node fetch-vehicles.js 2",
+    "auto-rickshaw": "node fetch-vehicles.js 3",
+    "heavy-vehicle": "node fetch-vehicles.js 4",
+    "refresh": "node fetch-vehicles.js --force"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

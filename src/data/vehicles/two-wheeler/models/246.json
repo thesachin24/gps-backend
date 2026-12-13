@@ -1,0 +1,18 @@
+{
+  "type": 1,
+  "vehicle": "Two Wheeler",
+  "make": {
+    "id": 246,
+    "name": "SHEMA"
+  },
+  "status": "complete",
+  "totalModels": 1,
+  "generatedAt": "2026-12-09T13:24:41.138Z",
+  "models": [
+    {
+      "id": 2893,
+      "name": "Shema LS",
+      "mileage": null
+    }
+  ]
+}

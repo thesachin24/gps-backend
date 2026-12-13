@@ -1,0 +1,73 @@
+{
+  "type": 4,
+  "vehicle": "Heavy Vehicle",
+  "make": {
+    "id": 5,
+    "name": "BharatBenz"
+  },
+  "status": "complete",
+  "totalModels": 12,
+  "generatedAt": "2026-12-13T13:26:48.306Z",
+  "models": [
+    {
+      "id": 501,
+      "name": "1217C",
+      "mileage": null
+    },
+    {
+      "id": 502,
+      "name": "1617R",
+      "mileage": null
+    },
+    {
+      "id": 503,
+      "name": "1623C",
+      "mileage": null
+    },
+    {
+      "id": 504,
+      "name": "2523 6x4",
+      "mileage": null
+    },
+    {
+      "id": 505,
+      "name": "2523R",
+      "mileage": null
+    },
+    {
+      "id": 506,
+      "name": "2528",
+      "mileage": null
+    },
+    {
+      "id": 507,
+      "name": "2528CM",
+      "mileage": null
+    },
+    {
+      "id": 508,
+      "name": "3123R",
+      "mileage": null
+    },
+    {
+      "id": 509,
+      "name": "3128 CM",
+      "mileage": null
+    },
+    {
+      "id": 510,
+      "name": "3128C",
+      "mileage": null
+    },
+    {
+      "id": 21,
+      "name": "2123",
+      "mileage": null
+    },
+    {
+      "id": 116,
+      "name": "bharatbenz 1214",
+      "mileage": null
+    }
+  ]
+}

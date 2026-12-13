@@ -1,0 +1,92 @@
+{
+  "type": 3,
+  "vehicle": "Auto Rickshaw",
+  "totalMakes": 21,
+  "generatedAt": "2026-12-09T13:27:33.586Z",
+  "makes": [
+    {
+      "id": 1,
+      "name": "Atul"
+    },
+    {
+      "id": 2,
+      "name": "Bajaj"
+    },
+    {
+      "id": 3,
+      "name": "Lohia"
+    },
+    {
+      "id": 4,
+      "name": "Mahindra"
+    },
+    {
+      "id": 5,
+      "name": "Piaggio"
+    },
+    {
+      "id": 6,
+      "name": "TVS"
+    },
+    {
+      "id": 7,
+      "name": "Yatri"
+    },
+    {
+      "id": 8,
+      "name": "Plaudit"
+    },
+    {
+      "id": 9,
+      "name": "Udaan E Vehicles"
+    },
+    {
+      "id": 10,
+      "name": "Terra motors"
+    },
+    {
+      "id": 11,
+      "name": "Energetic extreme"
+    },
+    {
+      "id": 12,
+      "name": "Devrath"
+    },
+    {
+      "id": 13,
+      "name": "Syndicate motors"
+    },
+    {
+      "id": 14,
+      "name": "Euler"
+    },
+    {
+      "id": 15,
+      "name": "Quantum"
+    },
+    {
+      "id": 16,
+      "name": "AHAANA ECO SPORTS"
+    },
+    {
+      "id": 17,
+      "name": "Ape Xtra LDX 300"
+    },
+    {
+      "id": 18,
+      "name": "Jezza"
+    },
+    {
+      "id": 19,
+      "name": "Mayuri"
+    },
+    {
+      "id": 20,
+      "name": "Mayuri star"
+    },
+    {
+      "id": 21,
+      "name": "DSR EV Mobility"
+    }
+  ]
+}

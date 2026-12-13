@@ -1,0 +1,23 @@
+{
+  "type": 2,
+  "vehicle": "Four Wheeler",
+  "make": {
+    "id": 37,
+    "name": "Opel"
+  },
+  "status": "complete",
+  "totalModels": 2,
+  "generatedAt": "2026-12-09T13:23:09.339Z",
+  "models": [
+    {
+      "id": 3700,
+      "name": "Corsa",
+      "mileage": 10
+    },
+    {
+      "id": 3701,
+      "name": "Vectra",
+      "mileage": 11
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "type": 4,
+  "vehicle": "Heavy Vehicle",
+  "make": {
+    "id": 36,
+    "name": "XCMG"
+  },
+  "status": "complete",
+  "totalModels": 3,
+  "generatedAt": "2026-12-13T13:27:02.570Z",
+  "models": [
+    {
+      "id": 50,
+      "name": "XCT100 M",
+      "mileage": null
+    },
+    {
+      "id": 51,
+      "name": "XCT150 Y",
+      "mileage": null
+    },
+    {
+      "id": 52,
+      "name": "XCA220",
+      "mileage": null
+    }
+  ]
+}

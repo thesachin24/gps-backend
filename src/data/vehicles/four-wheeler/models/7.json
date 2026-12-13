@@ -1,0 +1,48 @@
+{
+  "type": 2,
+  "vehicle": "Four Wheeler",
+  "make": {
+    "id": 7,
+    "name": "Chevrolet"
+  },
+  "status": "complete",
+  "totalModels": 7,
+  "generatedAt": "2026-12-09T13:22:52.856Z",
+  "models": [
+    {
+      "id": 700,
+      "name": "Beat",
+      "mileage": 16
+    },
+    {
+      "id": 701,
+      "name": "Cruze",
+      "mileage": 12
+    },
+    {
+      "id": 702,
+      "name": "Enjoy",
+      "mileage": 13.7
+    },
+    {
+      "id": 703,
+      "name": "Sail",
+      "mileage": 16
+    },
+    {
+      "id": 704,
+      "name": "Sail Hatchback",
+      "mileage": 18.2
+    },
+    {
+      "id": 705,
+      "name": "Tavera",
+      "mileage": 12.2
+    },
+    {
+      "id": 706,
+      "name": "Trailblazer",
+      "mileage": 11.45
+    }
+  ]
+}

@@ -1,0 +1,224 @@
+{
+  "type": 4,
+  "vehicle": "Heavy Vehicle",
+  "totalMakes": 54,
+  "generatedAt": "2026-12-13T13:26:46.086Z",
+  "makes": [
+    {
+      "id": 1,
+      "name": "Amw"
+    },
+    {
+      "id": 2,
+      "name": "Ashok Leyland"
+    },
+    {
+      "id": 3,
+      "name": "Atul"
+    },
+    {
+      "id": 4,
+      "name": "Bajaj"
+    },
+    {
+      "id": 5,
+      "name": "BharatBenz"
+    },
+    {
+      "id": 6,
+      "name": "Eicher"
+    },
+    {
+      "id": 7,
+      "name": "Eicher Polaris"
+    },
+    {
+      "id": 8,
+      "name": "Force"
+    },
+    {
+      "id": 9,
+      "name": "Hino"
+    },
+    {
+      "id": 10,
+      "name": "Isuzu"
+    },
+    {
+      "id": 11,
+      "name": "Kamaz"
+    },
+    {
+      "id": 12,
+      "name": "Lohia"
+    },
+    {
+      "id": 13,
+      "name": "Mahindra"
+    },
+    {
+      "id": 14,
+      "name": "Man"
+    },
+    {
+      "id": 15,
+      "name": "Maruti Suzuki"
+    },
+    {
+      "id": 16,
+      "name": "Piaggio"
+    },
+    {
+      "id": 17,
+      "name": "Scania"
+    },
+    {
+      "id": 18,
+      "name": "SML Isuzu"
+    },
+    {
+      "id": 19,
+      "name": "Tata"
+    },
+    {
+      "id": 20,
+      "name": "Volvo"
+    },
+    {
+      "id": 21,
+      "name": "John Deere"
+    },
+    {
+      "id": 22,
+      "name": "L & T"
+    },
+    {
+      "id": 23,
+      "name": "New Holland"
+    },
+    {
+      "id": 25,
+      "name": "Swaraj"
+    },
+    {
+      "id": 30,
+      "name": "Sonalika"
+    },
+    {
+      "id": 31,
+      "name": "Kubota"
+    },
+    {
+      "id": 32,
+      "name": "Massey Ferguson"
+    },
+    {
+      "id": 33,
+      "name": "Powertrac"
+    },
+    {
+      "id": 34,
+      "name": "Mahindra Arjun - 605 DI"
+    },
+    {
+      "id": 35,
+      "name": "Zoomlion India Pvt Ltd"
+    },
+    {
+      "id": 36,
+      "name": "XCMG"
+    },
+    {
+      "id": 37,
+      "name": "Mitsubishi "
+    },
+    {
+      "id": 38,
+      "name": "Ace"
+    },
+    {
+      "id": 39,
+      "name": "JCB"
+    },
+    {
+      "id": 40,
+      "name": "Farmtrac "
+    },
+    {
+      "id": 41,
+      "name": "HMT"
+    },
+    {
+      "id": 42,
+      "name": "Tata"
+    },
+    {
+      "id": 43,
+      "name": "Swaraj"
+    },
+    {
+      "id": 44,
+      "name": "3630 TX A2"
+    },
+    {
+      "id": 45,
+      "name": "Ajax"
+    },
+    {
+      "id": 46,
+      "name": "Mahindra Jeeto Plus"
+    },
+    {
+      "id": 47,
+      "name": "escorts"
+    },
+    {
+      "id": 48,
+      "name": "JOST"
+    },
+    {
+      "id": 49,
+      "name": "JECL"
+    },
+    {
+      "id": 50,
+      "name": "Mahindra jivo 225 4WD"
+    },
+    {
+      "id": 51,
+      "name": "Pro2110"
+    },
+    {
+      "id": 52,
+      "name": "U 4019"
+    },
+    {
+      "id": 53,
+      "name": "U 4019"
+    },
+    {
+      "id": 54,
+      "name": "Super 3630 tx"
+    },
+    {
+      "id": 55,
+      "name": "Super 3630 tx"
+    },
+    {
+      "id": 56,
+      "name": "Super 3630 tx"
+    },
+    {
+      "id": 57,
+      "name": "John Deere "
+    },
+    {
+      "id": 58,
+      "name": "john deere "
+    },
+    {
+      "id": 59,
+      "name": "Captain"
+    }
+  ]
+}

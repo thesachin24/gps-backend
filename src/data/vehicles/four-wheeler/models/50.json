@@ -1,0 +1,38 @@
+{
+  "type": 2,
+  "vehicle": "Four Wheeler",
+  "make": {
+    "id": 50,
+    "name": "Kia"
+  },
+  "status": "complete",
+  "totalModels": 5,
+  "generatedAt": "2026-12-09T13:23:16.555Z",
+  "models": [
+    {
+      "id": 12,
+      "name": "Seltos",
+      "mileage": null
+    },
+    {
+      "id": 22,
+      "name": "Sonet",
+      "mileage": null
+    },
+    {
+      "id": 40,
+      "name": "Carens",
+      "mileage": null
+    },
+    {
+      "id": 110,
+      "name": "Syros",
+      "mileage": null
+    },
+    {
+      "id": 127,
+      "name": "Carens clavis",
+      "mileage": null
+    }
+  ]
+}

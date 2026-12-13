@@ -1,0 +1,18 @@
+{
+  "type": 1,
+  "vehicle": "Two Wheeler",
+  "make": {
+    "id": 227,
+    "name": "TVS Apache RTX"
+  },
+  "status": "complete",
+  "totalModels": 1,
+  "generatedAt": "2026-12-09T13:24:36.877Z",
+  "models": [
+    {
+      "id": 2883,
+      "name": "300",
+      "mileage": null
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "type": 1,
+  "vehicle": "Two Wheeler",
+  "make": {
+    "id": 247,
+    "name": "I.M.IMPEX"
+  },
+  "status": "complete",
+  "totalModels": 1,
+  "generatedAt": "2026-12-09T13:24:41.694Z",
+  "models": [
+    {
+      "id": 2895,
+      "name": "EV Prime (SL)",
+      "mileage": null
+    }
+  ]
+}

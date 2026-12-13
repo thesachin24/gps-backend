@@ -1,0 +1,18 @@
+{
+  "type": 1,
+  "vehicle": "Two Wheeler",
+  "make": {
+    "id": 140,
+    "name": "Ampere"
+  },
+  "status": "complete",
+  "totalModels": 1,
+  "generatedAt": "2026-12-09T13:23:59.016Z",
+  "models": [
+    {
+      "id": 82,
+      "name": "Magnus",
+      "mileage": null
+    }
+  ]
+}

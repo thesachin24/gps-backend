@@ -1,0 +1,18 @@
+{
+  "type": 3,
+  "vehicle": "Auto Rickshaw",
+  "make": {
+    "id": 12,
+    "name": "Devrath"
+  },
+  "status": "complete",
+  "totalModels": 1,
+  "generatedAt": "2026-12-09T13:27:39.685Z",
+  "models": [
+    {
+      "id": 12,
+      "name": "E- rickshaw",
+      "mileage": null
+    }
+  ]
+}

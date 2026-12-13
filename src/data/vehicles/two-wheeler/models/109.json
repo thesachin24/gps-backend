@@ -1,0 +1,68 @@
+{
+  "type": 1,
+  "vehicle": "Two Wheeler",
+  "make": {
+    "id": 109,
+    "name": "Mahindra"
+  },
+  "status": "complete",
+  "totalModels": 11,
+  "generatedAt": "2026-12-09T13:23:41.258Z",
+  "models": [
+    {
+      "id": 901,
+      "name": "Centuro",
+      "mileage": 60
+    },
+    {
+      "id": 902,
+      "name": "Centuro Mirzya",
+      "mileage": 60
+    },
+    {
+      "id": 903,
+      "name": "Duro",
+      "mileage": 56
+    },
+    {
+      "id": 904,
+      "name": "Flyte",
+      "mileage": 45
+    },
+    {
+      "id": 905,
+      "name": "Gusto",
+      "mileage": 61
+    },
+    {
+      "id": 906,
+      "name": "Gusto 125",
+      "mileage": 50
+    },
+    {
+      "id": 907,
+      "name": "Kine",
+      "mileage": 55
+    },
+    {
+      "id": 908,
+      "name": "Mojo",
+      "mileage": 25
+    },
+    {
+      "id": 909,
+      "name": "Pantero",
+      "mileage": 49
+    },
+    {
+      "id": 910,
+      "name": "Rodeo",
+      "mileage": 45
+    },
+    {
+      "id": 911,
+      "name": "Stalio",
+      "mileage": 60
+    }
+  ]
+}

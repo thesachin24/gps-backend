@@ -1,0 +1,33 @@
+{
+  "type": 2,
+  "vehicle": "Four Wheeler",
+  "make": {
+    "id": 21,
+    "name": "Isuzu"
+  },
+  "status": "complete",
+  "totalModels": 4,
+  "generatedAt": "2026-12-09T13:23:00.574Z",
+  "models": [
+    {
+      "id": 2100,
+      "name": "D-MAX V-Cross",
+      "mileage": 12.4
+    },
+    {
+      "id": 2101,
+      "name": "D-Max V-Cross [2016-2018]",
+      "mileage": 12.4
+    },
+    {
+      "id": 2102,
+      "name": "MU-X",
+      "mileage": 13.8
+    },
+    {
+      "id": 2103,
+      "name": "MU7 [2014-2017]",
+      "mileage": 12.8
+    }
+  ]
+}

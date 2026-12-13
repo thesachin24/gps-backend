@@ -1,0 +1,33 @@
+{
+  "type": 4,
+  "vehicle": "Heavy Vehicle",
+  "make": {
+    "id": 21,
+    "name": "John Deere"
+  },
+  "status": "complete",
+  "totalModels": 4,
+  "generatedAt": "2026-12-13T13:26:57.111Z",
+  "models": [
+    {
+      "id": 2101,
+      "name": "5310",
+      "mileage": null
+    },
+    {
+      "id": 14,
+      "name": "5038 D",
+      "mileage": null
+    },
+    {
+      "id": 85,
+      "name": "  5050 D 4WD",
+      "mileage": null
+    },
+    {
+      "id": 144,
+      "name": "5045D",
+      "mileage": null
+    }
+  ]
+}

@@ -1,0 +1,138 @@
+{
+  "type": 2,
+  "vehicle": "Four Wheeler",
+  "make": {
+    "id": 33,
+    "name": "Mercedes-Benz"
+  },
+  "status": "complete",
+  "totalModels": 25,
+  "generatedAt": "2026-12-09T13:23:07.146Z",
+  "models": [
+    {
+      "id": 3300,
+      "name": "A-Class",
+      "mileage": 15.5
+    },
+    {
+      "id": 3301,
+      "name": "AMG GT",
+      "mileage": 12.65
+    },
+    {
+      "id": 3302,
+      "name": "B-Class",
+      "mileage": 14.8
+    },
+    {
+      "id": 3303,
+      "name": "C-Class",
+      "mileage": 12.06
+    },
+    {
+      "id": 3304,
+      "name": "C-Class Cabriolet",
+      "mileage": 12.6
+    },
+    {
+      "id": 3305,
+      "name": "CLA",
+      "mileage": 17.9
+    },
+    {
+      "id": 3306,
+      "name": "CLS",
+      "mileage": 10.6
+    },
+    {
+      "id": 3307,
+      "name": "E-Class",
+      "mileage": 12.06
+    },
+    {
+      "id": 3308,
+      "name": "E-Class Cabriolet",
+      "mileage": 10
+    },
+    {
+      "id": 3309,
+      "name": "G-Class",
+      "mileage": 8.13
+    },
+    {
+      "id": 3310,
+      "name": "GLA",
+      "mileage": 17.9
+    },
+    {
+      "id": 3311,
+      "name": "GLA [2014-2017]",
+      "mileage": 13.7
+    },
+    {
+      "id": 3312,
+      "name": "GLC",
+      "mileage": 11
+    },
+    {
+      "id": 3313,
+      "name": "GLC Coupe",
+      "mileage": 9
+    },
+    {
+      "id": 3314,
+      "name": "GLE",
+      "mileage": 9
+    },
+    {
+      "id": 3315,
+      "name": "GLE Coupe",
+      "mileage": 9
+    },
+    {
+      "id": 3316,
+      "name": "GLS",
+      "mileage": 9
+    },
+    {
+      "id": 3317,
+      "name": "M-Class",
+      "mileage": 10.41
+    },
+    {
+      "id": 3318,
+      "name": "R-Class",
+      "mileage": 11.8
+    },
+    {
+      "id": 3319,
+      "name": "S-Class",
+      "mileage": 11
+    },
+    {
+      "id": 3320,
+      "name": "S-Class Cabriolet",
+      "mileage": 14.3
+    },
+    {
+      "id": 3321,
+      "name": "S-Class [2014-2018]",
+      "mileage": 13.5
+    },
+    {
+      "id": 3322,
+      "name": "S-Coupe",
+      "mileage": 7
+    },
+    {
+      "id": 3323,
+      "name": "SLC",
+      "mileage": 12.82
+    },
+    {
+      "id": 3324,
+      "name": "SLS AMG",
+      "mileage": 10.7
+    }
+  ]
+}

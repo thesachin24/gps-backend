@@ -1,0 +1,28 @@
+{
+  "type": 2,
+  "vehicle": "Four Wheeler",
+  "make": {
+    "id": 10,
+    "name": "Datsun"
+  },
+  "status": "complete",
+  "totalModels": 3,
+  "generatedAt": "2026-12-09T13:22:54.510Z",
+  "models": [
+    {
+      "id": 1000,
+      "name": "GO",
+      "mileage": 19.83
+    },
+    {
+      "id": 1001,
+      "name": "GO Plus",
+      "mileage": 19.83
+    },
+    {
+      "id": 1002,
+      "name": "Redi-GO",
+      "mileage": 22.7
+    }
+  ]
+}

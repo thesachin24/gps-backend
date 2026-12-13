@@ -1,0 +1,12 @@
+{
+  "type": 3,
+  "vehicle": "Auto Rickshaw",
+  "make": {
+    "id": 20,
+    "name": "Mayuri star"
+  },
+  "status": "complete",
+  "totalModels": 0,
+  "generatedAt": "2026-12-09T13:27:44.084Z",
+  "models": []
+}

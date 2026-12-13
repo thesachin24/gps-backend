@@ -1,0 +1,18 @@
+{
+  "type": 1,
+  "vehicle": "Two Wheeler",
+  "make": {
+    "id": 154,
+    "name": "Bgauss"
+  },
+  "status": "complete",
+  "totalModels": 1,
+  "generatedAt": "2026-12-09T13:24:05.784Z",
+  "models": [
+    {
+      "id": 178,
+      "name": "C12",
+      "mileage": null
+    }
+  ]
+}

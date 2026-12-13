@@ -1,0 +1,18 @@
+{
+  "type": 3,
+  "vehicle": "Auto Rickshaw",
+  "make": {
+    "id": 10,
+    "name": "Terra motors"
+  },
+  "status": "complete",
+  "totalModels": 1,
+  "generatedAt": "2026-12-09T13:27:38.580Z",
+  "models": [
+    {
+      "id": 9,
+      "name": "Y4A - E rickshaw",
+      "mileage": null
+    }
+  ]
+}

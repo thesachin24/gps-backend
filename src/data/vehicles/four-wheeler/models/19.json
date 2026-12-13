@@ -1,0 +1,118 @@
+{
+  "type": 2,
+  "vehicle": "Four Wheeler",
+  "make": {
+    "id": 19,
+    "name": "Hyundai"
+  },
+  "status": "complete",
+  "totalModels": 21,
+  "generatedAt": "2026-12-09T13:22:59.472Z",
+  "models": [
+    {
+      "id": 1900,
+      "name": "Creta",
+      "mileage": 15.29
+    },
+    {
+      "id": 1901,
+      "name": "Creta [2017-2018]",
+      "mileage": 15.29
+    },
+    {
+      "id": 1902,
+      "name": "Elantra",
+      "mileage": 14.59
+    },
+    {
+      "id": 1903,
+      "name": "Elite i20",
+      "mileage": 19.8
+    },
+    {
+      "id": 1904,
+      "name": "Elite i20 [2017-2018]",
+      "mileage": 19
+    },
+    {
+      "id": 1905,
+      "name": "Eon",
+      "mileage": 21.1
+    },
+    {
+      "id": 1906,
+      "name": "Grand i10",
+      "mileage": 19.77
+    },
+    {
+      "id": 1907,
+      "name": "i20 Active",
+      "mileage": 17.19
+    },
+    {
+      "id": 1908,
+      "name": "i20 Active [2015-2018]",
+      "mileage": 17
+    },
+    {
+      "id": 1909,
+      "name": "Santa Fe [2014-2017]",
+      "mileage": 14.74
+    },
+    {
+      "id": 1910,
+      "name": "Tucson",
+      "mileage": 13.3
+    },
+    {
+      "id": 1911,
+      "name": "Verna",
+      "mileage": 18
+    },
+    {
+      "id": 1912,
+      "name": "Xcent",
+      "mileage": 19.1
+    },
+    {
+      "id": 8,
+      "name": "Santro",
+      "mileage": null
+    },
+    {
+      "id": 10,
+      "name": "Venue",
+      "mileage": null
+    },
+    {
+      "id": 14,
+      "name": "Aura",
+      "mileage": null
+    },
+    {
+      "id": 20,
+      "name": "Grand i10 Nios",
+      "mileage": null
+    },
+    {
+      "id": 42,
+      "name": "i10",
+      "mileage": null
+    },
+    {
+      "id": 63,
+      "name": "Exter",
+      "mileage": null
+    },
+    {
+      "id": 65,
+      "name": "i20",
+      "mileage": null
+    },
+    {
+      "id": 106,
+      "name": "Hyundai Alcazar ",
+      "mileage": null
+    }
+  ]
+}

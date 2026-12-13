@@ -1,0 +1,18 @@
+{
+  "type": 1,
+  "vehicle": "Two Wheeler",
+  "make": {
+    "id": 182,
+    "name": "Rilox"
+  },
+  "status": "complete",
+  "totalModels": 1,
+  "generatedAt": "2026-12-09T13:24:19.599Z",
+  "models": [
+    {
+      "id": 2824,
+      "name": "bijli",
+      "mileage": null
+    }
+  ]
+}

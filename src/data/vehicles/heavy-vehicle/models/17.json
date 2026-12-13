@@ -1,0 +1,58 @@
+{
+  "type": 4,
+  "vehicle": "Heavy Vehicle",
+  "make": {
+    "id": 17,
+    "name": "Scania"
+  },
+  "status": "complete",
+  "totalModels": 9,
+  "generatedAt": "2026-12-13T13:26:54.923Z",
+  "models": [
+    {
+      "id": 1701,
+      "name": "G310 6x2",
+      "mileage": null
+    },
+    {
+      "id": 1702,
+      "name": "G410",
+      "mileage": null
+    },
+    {
+      "id": 1703,
+      "name": "G460 Puller",
+      "mileage": null
+    },
+    {
+      "id": 1704,
+      "name": "P360",
+      "mileage": null
+    },
+    {
+      "id": 1705,
+      "name": "P410 6x2",
+      "mileage": null
+    },
+    {
+      "id": 1706,
+      "name": "P410 8x4",
+      "mileage": null
+    },
+    {
+      "id": 1707,
+      "name": "R500",
+      "mileage": null
+    },
+    {
+      "id": 1708,
+      "name": "R500 V8 Puller",
+      "mileage": null
+    },
+    {
+      "id": 1709,
+      "name": "R580 V8 Puller",
+      "mileage": null
+    }
+  ]
+}

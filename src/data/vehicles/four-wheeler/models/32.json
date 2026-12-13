@@ -1,0 +1,18 @@
+{
+  "type": 2,
+  "vehicle": "Four Wheeler",
+  "make": {
+    "id": 32,
+    "name": "Maybach"
+  },
+  "status": "complete",
+  "totalModels": 1,
+  "generatedAt": "2026-12-09T13:23:06.582Z",
+  "models": [
+    {
+      "id": 3200,
+      "name": "62",
+      "mileage": 7
+    }
+  ]
+}

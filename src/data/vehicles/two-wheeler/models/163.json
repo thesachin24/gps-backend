@@ -1,0 +1,23 @@
+{
+  "type": 1,
+  "vehicle": "Two Wheeler",
+  "make": {
+    "id": 163,
+    "name": "IVoomi"
+  },
+  "status": "complete",
+  "totalModels": 2,
+  "generatedAt": "2026-12-09T13:24:09.600Z",
+  "models": [
+    {
+      "id": 2818,
+      "name": "Jeet x",
+      "mileage": null
+    },
+    {
+      "id": 2819,
+      "name": "Jeet Xze",
+      "mileage": null
+    }
+  ]
+}

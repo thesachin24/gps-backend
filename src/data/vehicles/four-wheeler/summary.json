@@ -1,0 +1,12 @@
+{
+  "type": 2,
+  "vehicle": "Four Wheeler",
+  "totalMakes": 75,
+  "downloaded": 75,
+  "skipped": 0,
+  "failed": 0,
+  "totalModels": 446,
+  "status": "complete",
+  "errors": [],
+  "generatedAt": "2026-12-09T13:23:30.850Z"
+}

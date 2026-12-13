@@ -1,0 +1,308 @@
+{
+  "type": 1,
+  "vehicle": "Two Wheeler",
+  "make": {
+    "id": 103,
+    "name": "Hero"
+  },
+  "status": "complete",
+  "totalModels": 59,
+  "generatedAt": "2026-12-09T13:23:37.957Z",
+  "models": [
+    {
+      "id": 301,
+      "name": "Achiever 150",
+      "mileage": 58
+    },
+    {
+      "id": 302,
+      "name": "Achiever 150 [2005-2016]",
+      "mileage": 58
+    },
+    {
+      "id": 303,
+      "name": "Ambition",
+      "mileage": 50
+    },
+    {
+      "id": 304,
+      "name": "CBZ",
+      "mileage": 50
+    },
+    {
+      "id": 305,
+      "name": "CD Dawn",
+      "mileage": 83
+    },
+    {
+      "id": 306,
+      "name": "CD Deluxe",
+      "mileage": 83
+    },
+    {
+      "id": 307,
+      "name": "Duet",
+      "mileage": 45
+    },
+    {
+      "id": 309,
+      "name": "Glamour FI",
+      "mileage": 72
+    },
+    {
+      "id": 310,
+      "name": "Glamour i3s",
+      "mileage": 60
+    },
+    {
+      "id": 311,
+      "name": "HF Dawn",
+      "mileage": 83
+    },
+    {
+      "id": 313,
+      "name": "HF Deluxe Eco",
+      "mileage": 65
+    },
+    {
+      "id": 314,
+      "name": "HF Deluxe i3s",
+      "mileage": 83
+    },
+    {
+      "id": 315,
+      "name": "Hunk",
+      "mileage": 53
+    },
+    {
+      "id": 316,
+      "name": "Ignitor",
+      "mileage": 55
+    },
+    {
+      "id": 317,
+      "name": "Impulse",
+      "mileage": 55
+    },
+    {
+      "id": 318,
+      "name": "Karizma 2014",
+      "mileage": 48
+    },
+    {
+      "id": 320,
+      "name": "Karizma ZMR [2009-2014]",
+      "mileage": 45
+    },
+    {
+      "id": 321,
+      "name": "Karizma [2003-2014]",
+      "mileage": 40
+    },
+    {
+      "id": 322,
+      "name": "Maestro",
+      "mileage": 50
+    },
+    {
+      "id": 323,
+      "name": "Maestro Edge",
+      "mileage": 51
+    },
+    {
+      "id": 324,
+      "name": "Optima",
+      "mileage": 72
+    },
+    {
+      "id": 325,
+      "name": "Passion PRO i3s",
+      "mileage": 84
+    },
+    {
+      "id": 326,
+      "name": "Passion PRO TR",
+      "mileage": 84
+    },
+    {
+      "id": 327,
+      "name": "Passion X Pro",
+      "mileage": 86
+    },
+    {
+      "id": 328,
+      "name": "Pleasure",
+      "mileage": 63
+    },
+    {
+      "id": 329,
+      "name": "Pleasure [2005-2015]",
+      "mileage": 63
+    },
+    {
+      "id": 330,
+      "name": "Splendor iSmart",
+      "mileage": 92
+    },
+    {
+      "id": 331,
+      "name": "Splendor iSmart 110",
+      "mileage": 75
+    },
+    {
+      "id": 332,
+      "name": "Splendor NXG",
+      "mileage": 65
+    },
+    {
+      "id": 333,
+      "name": "Splendor Plus",
+      "mileage": 70
+    },
+    {
+      "id": 334,
+      "name": "Splendor Plus i3s",
+      "mileage": 80.6
+    },
+    {
+      "id": 335,
+      "name": "Splendor PRO",
+      "mileage": 90
+    },
+    {
+      "id": 336,
+      "name": "Splendor Pro Classic",
+      "mileage": 55
+    },
+    {
+      "id": 337,
+      "name": "Street Smart",
+      "mileage": 100
+    },
+    {
+      "id": 339,
+      "name": "Winner",
+      "mileage": 40
+    },
+    {
+      "id": 340,
+      "name": "Xtreme 2014",
+      "mileage": 50
+    },
+    {
+      "id": 341,
+      "name": "Xtreme Sports",
+      "mileage": 48
+    },
+    {
+      "id": 342,
+      "name": "Xtreme [2013-2014]",
+      "mileage": 60
+    },
+    {
+      "id": 17,
+      "name": "Xpulse 200",
+      "mileage": null
+    },
+    {
+      "id": 36,
+      "name": "Xtreme 160R",
+      "mileage": null
+    },
+    {
+      "id": 55,
+      "name": "Destini 125",
+      "mileage": null
+    },
+    {
+      "id": 88,
+      "name": "Xtreme 200S",
+      "mileage": null
+    },
+    {
+      "id": 98,
+      "name": "Pleasure plus ",
+      "mileage": null
+    },
+    {
+      "id": 173,
+      "name": "Splendor Plus Xtec",
+      "mileage": null
+    },
+    {
+      "id": 189,
+      "name": "SUPER SPLENDOR XTEC",
+      "mileage": null
+    },
+    {
+      "id": 2807,
+      "name": "Xtreme 125 r",
+      "mileage": null
+    },
+    {
+      "id": 2808,
+      "name": "Zx -disc",
+      "mileage": null
+    },
+    {
+      "id": 2810,
+      "name": "Karizma xmr 210",
+      "mileage": null
+    },
+    {
+      "id": 2828,
+      "name": "Hero Xoom",
+      "mileage": null
+    },
+    {
+      "id": 2853,
+      "name": "Hero Xpulse 210",
+      "mileage": null
+    },
+    {
+      "id": 2859,
+      "name": "Hero Splendor iSmart",
+      "mileage": null
+    },
+    {
+      "id": 2862,
+      "name": "Glamour Xtec 125",
+      "mileage": null
+    },
+    {
+      "id": 2864,
+      "name": "glamour x 125",
+      "mileage": null
+    },
+    {
+      "id": 2865,
+      "name": "Xtreme 250R",
+      "mileage": null
+    },
+    {
+      "id": 2866,
+      "name": "Glamour xtec125",
+      "mileage": null
+    },
+    {
+      "id": 2870,
+      "name": " Hero Xpulse 210",
+      "mileage": null
+    },
+    {
+      "id": 2878,
+      "name": "Hero Magrit440",
+      "mileage": null
+    },
+    {
+      "id": 2879,
+      "name": "Mavrick440",
+      "mileage": null
+    },
+    {
+      "id": 2899,
+      "name": " Xoom 125 ZX ",
+      "mileage": null
+    }
+  ]
+}

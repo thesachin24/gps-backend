@@ -1,0 +1,208 @@
+{
+  "type": 4,
+  "vehicle": "Heavy Vehicle",
+  "make": {
+    "id": 19,
+    "name": "Tata"
+  },
+  "status": "complete",
+  "totalModels": 39,
+  "generatedAt": "2026-12-13T13:26:56.018Z",
+  "models": [
+    {
+      "id": 1901,
+      "name": "207 RX Common Rail",
+      "mileage": null
+    },
+    {
+      "id": 1902,
+      "name": "407 PICKUP EX BS-IV",
+      "mileage": null
+    },
+    {
+      "id": 1903,
+      "name": "ACE",
+      "mileage": null
+    },
+    {
+      "id": 1904,
+      "name": "Ace gold",
+      "mileage": null
+    },
+    {
+      "id": 1905,
+      "name": "Ace Mega",
+      "mileage": null
+    },
+    {
+      "id": 1906,
+      "name": "Ace Mega XL",
+      "mileage": null
+    },
+    {
+      "id": 1907,
+      "name": "ACE XL",
+      "mileage": null
+    },
+    {
+      "id": 1908,
+      "name": "ACE ZIP",
+      "mileage": null
+    },
+    {
+      "id": 1909,
+      "name": "ACE ZIP XL",
+      "mileage": null
+    },
+    {
+      "id": 1910,
+      "name": "LPK 1212 CRX",
+      "mileage": null
+    },
+    {
+      "id": 1,
+      "name": "LPT 2518",
+      "mileage": null
+    },
+    {
+      "id": 3,
+      "name": "LPT 407",
+      "mileage": null
+    },
+    {
+      "id": 11,
+      "name": "Hitachi Popline",
+      "mileage": null
+    },
+    {
+      "id": 13,
+      "name": "LPT 1109",
+      "mileage": null
+    },
+    {
+      "id": 15,
+      "name": "LPT 909",
+      "mileage": null
+    },
+    {
+      "id": 16,
+      "name": "LPT 709",
+      "mileage": null
+    },
+    {
+      "id": 17,
+      "name": "LPT 709",
+      "mileage": null
+    },
+    {
+      "id": 18,
+      "name": "Intra",
+      "mileage": null
+    },
+    {
+      "id": 19,
+      "name": "4018",
+      "mileage": null
+    },
+    {
+      "id": 20,
+      "name": "3518",
+      "mileage": null
+    },
+    {
+      "id": 22,
+      "name": "1516",
+      "mileage": null
+    },
+    {
+      "id": 24,
+      "name": "LPT 2515 EX",
+      "mileage": null
+    },
+    {
+      "id": 25,
+      "name": "1613",
+      "mileage": null
+    },
+    {
+      "id": 32,
+      "name": "Tata Signa 4923",
+      "mileage": null
+    },
+    {
+      "id": 33,
+      "name": "Lpt 909",
+      "mileage": null
+    },
+    {
+      "id": 36,
+      "name": "Ace",
+      "mileage": null
+    },
+    {
+      "id": 41,
+      "name": "Intra V30 BS6",
+      "mileage": null
+    },
+    {
+      "id": 42,
+      "name": "Venture",
+      "mileage": null
+    },
+    {
+      "id": 58,
+      "name": "ACE DI - 350NG",
+      "mileage": null
+    },
+    {
+      "id": 78,
+      "name": "Ultra 1012",
+      "mileage": null
+    },
+    {
+      "id": 89,
+      "name": "LPT2518",
+      "mileage": null
+    },
+    {
+      "id": 90,
+      "name": "LPT2518",
+      "mileage": null
+    },
+    {
+      "id": 91,
+      "name": "Tata marcoplo ",
+      "mileage": null
+    },
+    {
+      "id": 93,
+      "name": "3530",
+      "mileage": null
+    },
+    {
+      "id": 100,
+      "name": "5523",
+      "mileage": null
+    },
+    {
+      "id": 111,
+      "name": "tata 3718",
+      "mileage": null
+    },
+    {
+      "id": 112,
+      "name": "3718",
+      "mileage": null
+    },
+    {
+      "id": 113,
+      "name": "4825",
+      "mileage": null
+    },
+    {
+      "id": 122,
+      "name": "Mini bus",
+      "mileage": null
+    }
+  ]
+}

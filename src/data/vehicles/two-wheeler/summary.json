@@ -1,0 +1,12 @@
+{
+  "type": 1,
+  "vehicle": "Two Wheeler",
+  "totalMakes": 116,
+  "downloaded": 116,
+  "skipped": 0,
+  "failed": 0,
+  "totalModels": 870,
+  "status": "complete",
+  "errors": [],
+  "generatedAt": "2026-12-09T13:24:43.979Z"
+}

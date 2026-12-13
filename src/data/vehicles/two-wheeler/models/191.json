@@ -1,0 +1,23 @@
+{
+  "type": 1,
+  "vehicle": "Two Wheeler",
+  "make": {
+    "id": 191,
+    "name": "Ather"
+  },
+  "status": "complete",
+  "totalModels": 2,
+  "generatedAt": "2026-12-09T13:24:22.437Z",
+  "models": [
+    {
+      "id": 2832,
+      "name": "Rizta",
+      "mileage": null
+    },
+    {
+      "id": 2833,
+      "name": "Ether",
+      "mileage": null
+    }
+  ]
+}
