@@ -416,13 +416,40 @@ export const getDeviceDailyAnalytics = async (payload) => {
   // Calculate summary.
   const summary = chart.reduce(
     (result, item) => {
+      const previousTrips = result.total_trips;
+      const currentTrips = item.total_trips;
+      const totalTrips = previousTrips + currentTrips;
+  
       result.total_distance_km += item.distance_km;
       result.total_runtime_minutes += item.runtime_minutes;
       result.total_runtime_seconds += item.runtime_seconds;
-      result.total_trips += item.total_trips;
+  
+      result.max_speed_kmh = Math.max(
+        result.max_speed_kmh,
+        item.max_speed_kmh
+      );
+  
+      // Weighted average speed (ignore days with no rides)
+      if (item.total_trips > 0 && item.avg_speed_kmh > 0) {
+        const previousTrips = result.avg_speed_trips || 0;
+        const currentTrips = item.total_trips;
+        const totalValidTrips = previousTrips + currentTrips;
 
-      result.max_speed_kmh = Math.max(result.max_speed_kmh, item.max_speed_kmh);
+        result.avg_speed_kmh =
+        result.total_runtime_seconds > 0
+          ? Number(
+              (
+                result.total_distance_km /
+                (result.total_runtime_seconds / 3600)
+              ).toFixed(2)
+            )
+          : 0;
 
+        result.avg_speed_trips = totalValidTrips;
+      }
+  
+      result.total_trips = totalTrips;
+  
       return result;
     },
     {
@@ -431,7 +458,8 @@ export const getDeviceDailyAnalytics = async (payload) => {
       total_runtime_seconds: 0,
       total_trips: 0,
       max_speed_kmh: 0,
-    },
+      avg_speed_kmh: 0,
+    }
   );
 
   return {
