@@ -232,15 +232,9 @@ export const updateOptions = async (payload) => {
 };
 
 export const getSubscriptionPlansData = async (registration_id) => {
-  const object = await getLawyerSubscription({ registration_id }, USER__BASIC);
-  const { advocate } = object;
-  const profile = object.toJSON()
-  profile.is_paid = advocate.is_paid
-  delete profile.advocate
   return {
     message: MESSAGE_CONSTANTS.SUCCESS,
     data: {
-      profile,
       PLANS: SUBSCRIPTIONS
     }
   };
