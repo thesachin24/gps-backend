@@ -16,7 +16,8 @@ export const auth = {
       }),
     type: Joi.string()
       .valid(USER_TYPE.USER, ROLES.ADMIN)
-      .required()
+      .required(),
+    hash: Joi.string().optional().allow("", null),
   })
 };
 
@@ -31,7 +32,6 @@ export const verify = {
       .required()
       .error(() => {
         return { message: MESSAGE_CONSTANTS.INVALID_OTP };
-      }),
-    hash: Joi.string().optional().allow("", null),
+      })
   })
 };
