@@ -43,8 +43,8 @@ const VEHICLE_TYPES = {
     slug: "four-wheeler"
   },
   3: {
-    name: "Auto Rickshaw",
-    slug: "auto-rickshaw"
+    name: "Three Wheeler",
+    slug: "three-wheeler"
   },
   4: {
     name: "Heavy Vehicle",

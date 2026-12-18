@@ -217,10 +217,6 @@
       "name": "PURE"
     },
     {
-      "id": 156,
-      "name": "Speed 400"
-    },
-    {
       "id": 157,
       "name": "Hayasa "
     },
@@ -241,52 +237,12 @@
       "name": "IVoomi"
     },
     {
-      "id": 165,
-      "name": "F850 GSA"
-    },
-    {
       "id": 167,
       "name": "Lectrix EV"
     },
     {
       "id": 168,
       "name": "Yatri"
-    },
-    {
-      "id": 169,
-      "name": "Udaan"
-    },
-    {
-      "id": 170,
-      "name": "SAARTHI"
-    },
-    {
-      "id": 171,
-      "name": "PANTHER"
-    },
-    {
-      "id": 172,
-      "name": "SINGHAM"
-    },
-    {
-      "id": 173,
-      "name": "OBA"
-    },
-    {
-      "id": 174,
-      "name": "VICTORY"
-    },
-    {
-      "id": 175,
-      "name": "SHIGAN EVOLTZ"
-    },
-    {
-      "id": 176,
-      "name": "PIAGGIO"
-    },
-    {
-      "id": 177,
-      "name": "PRAKRAM"
     },
     {
       "id": 178,
@@ -377,20 +333,8 @@
       "name": "ZELIO"
     },
     {
-      "id": 204,
-      "name": "2025"
-    },
-    {
       "id": 209,
       "name": "HIGHFLOW"
-    },
-    {
-      "id": 216,
-      "name": "S 1 PRO"
-    },
-    {
-      "id": 217,
-      "name": "Glamour Xtec 125"
     },
     {
       "id": 218,
@@ -401,14 +345,6 @@
       "name": "HERO"
     },
     {
-      "id": 220,
-      "name": "glamour x 125"
-    },
-    {
-      "id": 221,
-      "name": "NX200"
-    },
-    {
       "id": 222,
       "name": "Dao"
     },
@@ -417,20 +353,8 @@
       "name": "Keeway"
     },
     {
-      "id": 226,
-      "name": "Hero Magrit440"
-    },
-    {
       "id": 227,
       "name": "TVS Apache RTX"
-    },
-    {
-      "id": 228,
-      "name": "fzs v4.0"
-    },
-    {
-      "id": 239,
-      "name": "Fzs v4.0"
     },
     {
       "id": 240,
@@ -463,10 +387,6 @@
     {
       "id": 249,
       "name": "HERO MOTOCORP LTD"
-    },
-    {
-      "id": 251,
-      "name": "Himalayan 440 "
     }
   ]
 }

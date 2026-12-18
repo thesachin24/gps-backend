@@ -1,6 +1,7 @@
 import Sequelize from "sequelize";
 import sequelize from "./index";
 import DeviceAssetMap from "./deviceAssetMap";
+import { VEHICLE_TYPES } from "../constants";
 
 const Asset = sequelize.define(
   "assets",
@@ -17,14 +18,7 @@ const Asset = sequelize.define(
     },
     type: {
       type: Sequelize.ENUM(
-        "CAR",
-        "BIKE",
-        "TRUCK",
-        "BOAT",
-        "CONTAINER",
-        "PET",
-        "PERSON",
-        "OTHER",
+        ...Object.values(VEHICLE_TYPES),
       ),
       allowNull: false,
     },
