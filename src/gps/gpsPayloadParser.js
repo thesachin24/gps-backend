@@ -180,11 +180,11 @@ const crc16Itu = bytes => {
 const DISCRETE_BATTERY_TABLE = { 0: 0, 1: 5, 2: 25, 3: 50, 4: 75, 5: 90, 6: 100 };
 
 const decodeBatteryLevel = level => {
-  console.log('Battery Debug:', {
-    level,
-    batteryLevel: decodeBatteryLevel(level),
-    batteryEncoding: batteryEncoding(level)
-  });
+    console.log('Battery Debug:', {
+      level,
+      batteryLevel: DISCRETE_BATTERY_TABLE[level],
+      batteryEncoding: level <= 6 ? 'discrete_level' : 'raw_adc'
+    });
   if (level === null || level === undefined) return null;
 
   if (level <= 6) {
