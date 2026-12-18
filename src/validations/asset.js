@@ -3,7 +3,7 @@
  */
 import Joi from 'joi';
 
-const ASSET_TYPES = ['CAR', 'BIKE', 'TRUCK', 'BOAT', 'CONTAINER', 'OTHER'];
+const ASSET_TYPES = ['two-wheeler', 'four-wheeler', 'auto-rickshaw', 'heavy-vehicle'];
 
 export const asset = {
   getAssetList: {
