@@ -180,32 +180,20 @@ const crc16Itu = bytes => {
 const DISCRETE_BATTERY_TABLE = { 0: 0, 1: 5, 2: 25, 3: 50, 4: 75, 5: 90, 6: 100 };
 
 const decodeBatteryLevel = level => {
-  if (level === null || level === undefined) {
-    return null;
+  console.log('Battery Debug:', {
+    level,
+    batteryLevel: decodeBatteryLevel(level),
+    batteryEncoding: batteryEncoding(level)
+  });
+  if (level === null || level === undefined) return null;
+
+  if (level <= 6) {
+    const pct = DISCRETE_BATTERY_TABLE[level];
+    return pct !== undefined ? pct : null;
   }
 
-  const value = Number(level);
-
-  if (!Number.isInteger(value) || value < 0 || value > 255) {
-    return null;
-  }
-
-  const discrete = {
-    0: 0,
-    1: 5,
-    2: 25,
-    3: 50,
-    4: 75,
-    5: 90,
-    6: 100
-  };
-
-  if (value <= 6) {
-    return discrete[value];
-  }
-
-  // Do not convert unverified ADC values into battery percentage.
-  return null;
+  // Raw ADC: linear 0-255 → 0-100%
+  return Math.round((level / 255) * 100);
 };
 
 const batteryEncoding = level => {
