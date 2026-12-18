@@ -55,26 +55,31 @@ export const OPTIONS = Object.freeze({
 
 export const SUBSCRIPTIONS = {
   ONE_YEAR: {
-    TITLE: "1 Year Subscription",
+    TITLE: "1 Year",
+    DESCRIPTION: "Stay connected for a full year",
     FEATURES: [
       "Unlimited Locations",
       "3 Months Data Retention",
       "Unlimited Views",
     ],
-    FEE: 999,
+    FEE: 1999,
+    DISCOUNT: 1000,
     VALIDITY: "1 Year",
     DAYS: 365
   },
-  TWO_YEARS: {
-    TITLE: "2 Years Subscription",
+  TWO_YEAR: {
+    TITLE: "2 Years",
+    DESCRIPTION: "Enjoy two years of uninterrupted service",
     FEATURES: [
       "Unlimited Locations",
-      "6 Months Data Retention",
+      "1 Year Data Retention",
       "Unlimited Views",
     ],
-    FEE: 1999,
+    FEE: 2799,
+    DISCOUNT: 1000,
     VALIDITY: "2 Years",
-    DAYS: 730
+    DAYS: 730,
+    BADGE: "Save 50%"
   }
 }
 

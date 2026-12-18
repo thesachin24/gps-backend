@@ -254,10 +254,10 @@ export const foregroundBackgroundData = async (body, registration_id) => {
   if(registration_id){
     createOrUpdateDevice(registration_id, device_id, device_type, push_token, metadata)
   }
-  // const options = await getAllOptionsDashboard()
+  const options = await getAllOptionsDashboard()
   return {
     message: MESSAGE_CONSTANTS.SUCCESS,
-    data: {}
+    data: options
   };
 };
 
