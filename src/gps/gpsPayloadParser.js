@@ -195,17 +195,13 @@ const decodeBatteryLevel = level => {
 
   const value = Number(level);
 
-  if (!Number.isInteger(value) || value < 0 || value > 255) {
-    return null;
-  }
+  if (!Number.isFinite(value)) return null;
 
-  // Known GT06 discrete battery levels
   if (value <= 6) {
-    return DISCRETE_BATTERY_TABLE[value];
+    return DISCRETE_BATTERY_TABLE[value] ?? null;
   }
 
-  // Unknown raw ADC value — don't assume it is a percentage
-  return null;
+  return value; // Return raw value for now, not a percentage
 };
 
 const batteryEncoding = level => {
