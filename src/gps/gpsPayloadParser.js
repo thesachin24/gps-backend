@@ -177,45 +177,23 @@ const crc16Itu = bytes => {
  *
  * Heuristic: ≤ 6 → discrete level, > 6 → raw ADC.
  */
-const DISCRETE_BATTERY_TABLE = {
-  0: 0,
-  1: 5,
-  2: 25,
-  3: 50,
-  4: 75,
-  5: 90,
-  6: 100
-};
-
+const DISCRETE_BATTERY_TABLE = { 0: 0, 1: 5, 2: 25, 3: 50, 4: 75, 5: 90, 6: 100 };
 
 const decodeBatteryLevel = level => {
-  if (level === null || level === undefined || level === '') {
-    return null;
+  if (level === null || level === undefined) return null;
+
+  if (level <= 6) {
+    const pct = DISCRETE_BATTERY_TABLE[level];
+    return pct !== undefined ? pct : null;
   }
 
-  const value = Number(level);
-
-  if (!Number.isFinite(value)) return null;
-
-  if (value <= 6) {
-    return DISCRETE_BATTERY_TABLE[value] ?? null;
-  }
-
-  return value; // Return raw value for now, not a percentage
+  // Raw ADC: linear 0-255 → 0-100%
+  return Math.round((level / 255) * 100);
 };
 
 const batteryEncoding = level => {
-  if (level === null || level === undefined || level === '') {
-    return null;
-  }
-
-  const value = Number(level);
-
-  if (!Number.isInteger(value) || value < 0 || value > 255) {
-    return 'invalid';
-  }
-
-  return value <= 6 ? 'discrete_level' : 'unknown_raw';
+  if (level === null || level === undefined) return null;
+  return level <= 6 ? 'discrete_level' : 'raw_adc';
 };
 
 const decodeGsmSignal = level => {
