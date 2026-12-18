@@ -217,7 +217,8 @@ const buildBridgePayload = (deviceId, parsed, locationReverseGeocode) => ({
 //         "alarmType":"normal"
 //      },
 //      "voltageLevel":240,
-//      "batteryLevel":"raw_adc_240 (~94%)",
+//      "batteryLevel":100,
+//      "externalVoltage":12.8,
 //      "gsmSignalStrength":3,
 //      "gsmSignal":"good",
 //      "alarmLanguage":32770,

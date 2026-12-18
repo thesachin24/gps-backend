@@ -178,6 +178,7 @@ export const saveHeartbeat = async ({ deviceId, parsed }) => {
     // const relayStatus = parsed.heartbeat?.terminalInfoDecoded?.armed ?? null;
     const ignitionOn = parsed.heartbeat?.terminalInfoDecoded?.ignitionOn ?? null;
     const batteryLevel = parsed.heartbeat?.batteryLevel ?? null;
+    const externalVoltage = parsed.heartbeat?.externalVoltage ?? null;
     const gsmSignal = parsed.heartbeat?.gsmSignal ?? null;
     const gpsTracking = parsed.heartbeat?.terminalInfoDecoded?.gpsTracking ?? null;
 
@@ -185,7 +186,12 @@ export const saveHeartbeat = async ({ deviceId, parsed }) => {
     console.log('\x1b[33m%s\x1b[0m', '--------------------------------------------------------------');
     console.log('\x1b[33m%s\x1b[0m', 'HEARTBEAT DATA Received Device:----------->', deviceId,);
     // console.log('\x1b[33m%s\x1b[0m', 'Relay Status:------->', relayStatus);
-    console.log('\x1b[33m%s\x1b[0m', 'Battery Level:------->', batteryLevel);
+    console.log(
+      '\x1b[33m%s\x1b[0m',
+      'Battery Level:------->',
+      batteryLevel,
+      externalVoltage != null ? `(${externalVoltage}V)` : ''
+    );
     console.log('\x1b[33m%s\x1b[0m', 'Ignition:------->', ignitionOn);
     console.log('\x1b[33m%s\x1b[0m', 'GSM Signal:------->', gsmSignal);
     console.log('\x1b[33m%s\x1b[0m', 'GPS Tracking:------->', gpsTracking);

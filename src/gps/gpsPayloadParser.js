@@ -155,45 +155,94 @@ const crc16Itu = bytes => {
 };
 
 /**
- * Decode the raw voltageLevel byte from a GT06 heartbeat packet into a
- * human-readable battery percentage and encoding label.
+ * Heartbeat voltage byte (ET06 §5.3.1.15, WanWay / EV02 heartbeat).
  *
- * Two distinct firmware families exist:
+ * A) 0–6 — discrete tank level, not a voltage.
+ *    0 = no power, 1 ≈ 5%, 2 ≈ 25%, 3 ≈ 50%, 4 ≈ 75%, 5 ≈ 90%, 6 = 100%
  *
- * A) Standard GT06 discrete level  (voltageLevel 0-6)
- *    A scalar "tank" indicator — not a real voltage.
- *    0 = no power / external power cut
- *    1 = very low  (~5%)
- *    2 = low       (~25%)
- *    3 = medium    (~50%)
- *    4 = high      (~75%)
- *    5 = full      (~90%)
- *    6 = full/charging (~100%)
+ * B) 7–100 — the byte is already a percentage (some wireless firmware).
  *
- * B) Raw 8-bit ADC  (voltageLevel 7-255)
- *    A raw ADC sample of the battery voltage circuit.
- *    Linear scale: 0 → 0%, 255 → 100%.
- *    Values seen in the wild: ~180 (70%) to 255 (100%).
+ * C) 0xF0–0xFF — external power, not a percentage.
+ *    High nibble 0xF is a fixed marker. The low nibble plus the first
+ *    language/extension byte is voltage × 10.
+ *    0xF0 + 0x80 → 0x080 → 12.8V. 0xF0 + 0x7E → 12.6V.
+ *    Dividing 0xF0 (240) by 255 is what produced the stuck "94%".
  *
- * Heuristic: ≤ 6 → discrete level, > 6 → raw ADC.
+ * D) 101–239 — wireless Li-ion ADC. Full charge is 0xC8 (200), not 255.
+ *    199/255 was the stuck "78%"; 199/200 is a full battery.
  */
 const DISCRETE_BATTERY_TABLE = { 0: 0, 1: 5, 2: 25, 3: 50, 4: 75, 5: 90, 6: 100 };
 
-const decodeBatteryLevel = level => {
-  if (level === null || level === undefined) return null;
+// 12V flooded lead-acid, open-circuit. 24V packs are normalized by half.
+const LEAD_ACID_SOC = [
+  [11.6, 0],
+  [11.8, 10],
+  [11.9, 20],
+  [12.0, 30],
+  [12.1, 40],
+  [12.2, 50],
+  [12.3, 60],
+  [12.4, 70],
+  [12.5, 80],
+  [12.6, 90],
+  [12.7, 100]
+];
+
+const leadAcidPercent = volts => {
+  if (!Number.isFinite(volts)) return null;
+  const normalized = volts >= 20 && volts <= 32 ? volts / 2 : volts;
+  if (normalized >= 12.7) return 100;
+  if (normalized <= 11.6) return 0;
+  for (let i = 1; i < LEAD_ACID_SOC.length; i += 1) {
+    const [v0, p0] = LEAD_ACID_SOC[i - 1];
+    const [v1, p1] = LEAD_ACID_SOC[i];
+    if (normalized <= v1) {
+      const t = (normalized - v0) / (v1 - v0);
+      return Math.round(p0 + t * (p1 - p0));
+    }
+  }
+  return 100;
+};
+
+const decodeBattery = (level, extensionByte = null) => {
+  if (level === null || level === undefined) {
+    return { batteryLevel: null, batteryEncoding: null, externalVoltage: null };
+  }
+
+  // External supply. Only the heartbeat language/extension low byte carries voltage.
+  if ((level & 0xf0) === 0xf0) {
+    if (extensionByte === null || extensionByte === undefined) {
+      return { batteryLevel: null, batteryEncoding: 'external_voltage', externalVoltage: null };
+    }
+    const raw = ((level & 0x0f) << 8) | (extensionByte & 0xff);
+    const volts = Math.round((raw / 10) * 10) / 10;
+    const inPackRange = (volts >= 10 && volts <= 16) || (volts >= 20 && volts <= 32);
+    return {
+      externalVoltage: volts,
+      batteryLevel: inPackRange ? leadAcidPercent(volts) : null,
+      batteryEncoding: 'external_voltage'
+    };
+  }
 
   if (level <= 6) {
     const pct = DISCRETE_BATTERY_TABLE[level];
-    return pct !== undefined ? pct : null;
+    return {
+      batteryLevel: pct !== undefined ? pct : null,
+      batteryEncoding: 'discrete_level',
+      externalVoltage: null
+    };
   }
 
-  // Raw ADC: linear 0-255 → 0-100%
-  return Math.round((level / 255) * 100);
-};
+  if (level <= 100) {
+    return { batteryLevel: level, batteryEncoding: 'percentage', externalVoltage: null };
+  }
 
-const batteryEncoding = level => {
-  if (level === null || level === undefined) return null;
-  return level <= 6 ? 'discrete_level' : 'raw_adc';
+  // Wireless ADC. 0xC8 (200) = 100%.
+  return {
+    batteryLevel: Math.min(100, Math.round((level * 100) / 200)),
+    batteryEncoding: 'liion_adc',
+    externalVoltage: null
+  };
 };
 
 const decodeGsmSignal = level => {
@@ -272,8 +321,7 @@ const decodeGt06Alarm = infoBuffer => {
     terminalInfo,
     terminalInfoDecoded: decodeHeartbeatTerminalInfo(terminalInfo),
     voltageLevel,
-    batteryLevel: decodeBatteryLevel(voltageLevel),
-    batteryEncoding: batteryEncoding(voltageLevel),
+    ...decodeBattery(voltageLevel),
     gsmSignalStrength,
     gsmSignal: decodeGsmSignal(gsmSignalStrength),
     alarmStatus,
@@ -691,8 +739,9 @@ const decodeGt06StatusExtended = infoBuffer => {
       terminalInfo,
       terminalInfoDecoded: terminalInfo !== null ? decodeHeartbeatTerminalInfo(terminalInfo) : null,
       voltageLevel,
-      batteryLevel: voltageLevel !== null ? decodeBatteryLevel(voltageLevel) : null,
-      batteryEncoding: voltageLevel !== null ? batteryEncoding(voltageLevel) : null,
+      ...(voltageLevel !== null
+        ? decodeBattery(voltageLevel)
+        : { batteryLevel: null, batteryEncoding: null, externalVoltage: null }),
       gsmSignal,
       gsmSignalDecoded: gsmSignal !== null ? decodeGsmSignal(gsmSignal) : null,
       alarmStatus,
@@ -914,13 +963,16 @@ const parseGt06Payload = rawBuffer => {
       const gsmSignalStrength = infoBuffer[2];
       const alarmByte = infoBuffer[3];
       const languageByte = infoBuffer[4];
+      // On external power the first language/extension byte is the voltage low byte.
+      const power = decodeBattery(voltageLevel, alarmByte);
       parsed.heartbeat = {
         messageKind: 'status_keepalive',
         terminalInfo,
         terminalInfoDecoded: decodeHeartbeatTerminalInfo(terminalInfo),
         voltageLevel,
-        batteryLevel: decodeBatteryLevel(voltageLevel),
-        batteryEncoding: batteryEncoding(voltageLevel),
+        batteryLevel: power.batteryLevel,
+        batteryEncoding: power.batteryEncoding,
+        externalVoltage: power.externalVoltage,
         gsmSignalStrength,
         gsmSignal: decodeGsmSignal(gsmSignalStrength),
         alarmLanguage: infoBuffer.readUInt16BE(3),
