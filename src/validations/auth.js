@@ -31,6 +31,7 @@ export const verify = {
       .required()
       .error(() => {
         return { message: MESSAGE_CONSTANTS.INVALID_OTP };
-      })
+      }),
+    hash: Joi.string().optional().allow("", null),
   })
 };

@@ -98,7 +98,7 @@ const getTokenForUser = async (user, device_id, device_type, push_token, metadat
  * @returns {object}
  */
 export const userLogin = async body => {
-  const { phone, type } = body;
+  const { phone, type, hash } = body;
   let user = await getUserWithIgnoreCase(MOBILE, phone, USER_LOGIN_FIELDS);
   // console.log(user.type, type);
   let otp = null;
@@ -159,7 +159,7 @@ export const userLogin = async body => {
     await _notify(
       NOTIFY.OTP_CONFIRM,
       user.id,
-      user
+      { ...user.toJSON(), hash }
     );
   }
 

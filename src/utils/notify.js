@@ -90,10 +90,11 @@ export const _notify = async (template, id, data) => {
         case NOTIFY.OTP_CONFIRM:
             sendTo.isSms = true
             // sendTo.isWhatsApp = true
-            const { verification_code } = data
+            const { verification_code, hash } = data
             variables = {
                 // name,
-                verification_code
+                verification_code,
+                hash: hash || 'Ohhk2MMRcEd'
             }
             _notifyAll(template, sendTo, to, null, variables, data.question_id)
             break;
