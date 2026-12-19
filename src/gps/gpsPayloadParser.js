@@ -160,16 +160,15 @@ const crc16Itu = bytes => {
  * A) 0–6 — discrete tank level, not a voltage.
  *    0 = no power, 1 ≈ 5%, 2 ≈ 25%, 3 ≈ 50%, 4 ≈ 75%, 5 ≈ 90%, 6 = 100%
  *
- * B) 7–100 — the byte is already a percentage (some wireless firmware).
+ * B) 7–200 — wireless Li-ion ADC. Full charge is 0xC8 (200).
+ *    Do NOT treat 7–100 as a literal percentage: byte 78 → fake "78%" while
+ *    CHECK# reports Battery:3.56V (~16%). Use ADC scale instead.
+ *    (199/255 was the old stuck "78%"; correct is 199/200 ≈ 100%.)
  *
  * C) 0xF0–0xFF — external power, not a percentage.
  *    High nibble 0xF is a fixed marker. The low nibble plus the first
  *    language/extension byte is voltage × 10.
  *    0xF0 + 0x80 → 0x080 → 12.8V. 0xF0 + 0x7E → 12.6V.
- *    Dividing 0xF0 (240) by 255 is what produced the stuck "94%".
- *
- * D) 101–239 — wireless Li-ion ADC. Full charge is 0xC8 (200), not 255.
- *    199/255 was the stuck "78%"; 199/200 is a full battery.
  */
 const DISCRETE_BATTERY_TABLE = { 0: 0, 1: 5, 2: 25, 3: 50, 4: 75, 5: 90, 6: 100 };
 
@@ -235,16 +234,18 @@ const decodeBattery = (level, extensionByte = null) => {
     };
   }
 
-  if (level <= 100) {
-    return { batteryLevel: level, batteryEncoding: 'percentage', externalVoltage: null };
+  // Wireless ADC for any value above the ET06 0–6 discrete range. 0xC8 (200) = 100%.
+  // Mid-range bytes (e.g. 78) are ADC counts, not "78%".
+  if (level <= 200) {
+    return {
+      batteryLevel: Math.min(100, Math.round((level * 100) / 200)),
+      batteryEncoding: 'liion_adc',
+      externalVoltage: null
+    };
   }
 
-  // Wireless ADC. 0xC8 (200) = 100%.
-  return {
-    batteryLevel: Math.min(100, Math.round((level * 100) / 200)),
-    batteryEncoding: 'liion_adc',
-    externalVoltage: null
-  };
+  // Out of known range — do not invent a percentage.
+  return { batteryLevel: null, batteryEncoding: 'unknown', externalVoltage: null };
 };
 
 const decodeGsmSignal = level => {

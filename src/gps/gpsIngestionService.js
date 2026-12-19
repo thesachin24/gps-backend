@@ -192,8 +192,8 @@ export const saveHeartbeat = async ({ deviceId, parsed }) => {
       deviceState = await createDeviceState({ device_id: device.id });
     }
 
-    // Heartbeat voltage is ET06 0–6 coarse steps (e.g. 5→90%). CHECK#/STATUS# % is precise.
-    // Do not let discrete steps overwrite a recent status_reply reading.
+    // Heartbeat battery is coarse/ambiguous. CHECK#/STATUS# (volts or %) is authoritative.
+    // Never let heartbeat overwrite a fresh status_reply reading.
     const statusBatteryAt = deviceState.metadata?.battery_updated_at
       ? new Date(deviceState.metadata.battery_updated_at).getTime()
       : 0;
@@ -202,9 +202,7 @@ export const saveHeartbeat = async ({ deviceId, parsed }) => {
       String(batterySource).startsWith('status_reply') &&
       Number.isFinite(statusBatteryAt) &&
       Date.now() - statusBatteryAt < 30 * 60 * 1000;
-    const applyHeartbeatBattery =
-      batteryLevel !== null &&
-      !(batteryEncoding === 'discrete_level' && hasFreshStatusBattery);
+    const applyHeartbeatBattery = batteryLevel !== null && !hasFreshStatusBattery;
 
     // Console to Terminal - Yellow Color Print
     console.log('\x1b[33m%s\x1b[0m', '--------------------------------------------------------------');
@@ -214,7 +212,10 @@ export const saveHeartbeat = async ({ deviceId, parsed }) => {
       'Battery Level:------->',
       applyHeartbeatBattery ? batteryLevel : deviceState.battery_level,
       externalVoltage != null ? `(${externalVoltage}V)` : '',
-      !applyHeartbeatBattery && batteryLevel !== null ? `(heartbeat discrete ${batteryLevel} ignored)` : ''
+      batteryEncoding ? `[${batteryEncoding}]` : '',
+      !applyHeartbeatBattery && batteryLevel !== null
+        ? `(heartbeat ${batteryLevel} ignored; keep status)`
+        : ''
     );
     console.log('\x1b[33m%s\x1b[0m', 'Ignition:------->', ignitionOn);
     console.log('\x1b[33m%s\x1b[0m', 'GSM Signal:------->', gsmSignal);
