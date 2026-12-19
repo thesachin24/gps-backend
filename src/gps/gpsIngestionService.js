@@ -12,7 +12,6 @@ import {
   updateDeviceState
 } from '../dao';
 import { acknowledgeDeviceCommandByFlag, createDeviceCommand } from '../dao/deviceCommandDao';
-import { batteryPercentFromExternalVolts } from './gpsPayloadParser';
 import { RELAY_ON_RESPONSES, RELAY_OFF_RESPONSES } from '../constants/deviceCommand';
 import { EVENT, GEOFENCE_TYPE, NOTIFY } from '../constants';
 import { _notify } from '../utils';
@@ -216,7 +215,7 @@ export const saveHeartbeat = async ({ deviceId, parsed }) => {
 
     await updateDeviceState(deviceState, {
       heartbeat: heartbeatData,
-      ...(batteryLevel !== null ? { battery_level: batteryLevel } : {}),
+      battery_level: batteryLevel,
       gsm_signal: gsmSignal,
       ignition: ignitionOn,
       gps_tracking: gpsTracking,
@@ -684,116 +683,6 @@ export const handleRelayEvent = async ({ deviceId, parsed }) => {
   }
 };
 
-const gsmNameFromStatus = value => {
-  const text = String(value || '').trim().toLowerCase();
-  if (!text) return null;
-  if (['strong', 'good', 'weak', 'very_weak', 'none'].includes(text)) return text;
-  const level = Number(text);
-  if (!Number.isFinite(level)) return text;
-  if (level >= 20) return 'strong';
-  if (level >= 12) return 'good';
-  if (level >= 6) return 'weak';
-  if (level > 0) return 'very_weak';
-  return 'none';
-};
-
-/**
- * Apply a STATUS# / CHECK# text reply to device_state.
- * Used right after login so battery and ignition are stored before the first 0x13 heartbeat.
- */
-const applyStatusReply = async ({ deviceId, responseText }) => {
-  const text = String(responseText || '');
-  // HBT/TIMER replies contain "ACC ON" / "ACC OFF" but no battery. Do not treat them as status.
-  if (/^\s*(HBT|TIMER)\b/i.test(text) || /\b(HBT|TIMER)\s+ACC\b/i.test(text)) {
-    return null;
-  }
-  if (!/Battery|BAT\s*[:=]|Power\s*[:=]|Voltage\s*[:=]|GPRS|GSM/i.test(text)) {
-    return null;
-  }
-
-  const device = await getDevice({ device_id: deviceId, is_active: true });
-  if (!device) return null;
-
-  const acc = text.match(/\bACC\s*[:=]\s*(ON|OFF)\b/i) || text.match(/\bACC\s+(ON|OFF)\b/i);
-  const batteryPct = text.match(/(?:Battery|BAT)\s*[:=]?\s*(\d{1,3})\s*%/i);
-  const powerVolts = text.match(/(?:External(?:\s*Power)?|Power|Voltage)\s*[:=]?\s*(\d+(?:\.\d+)?)\s*V/i);
-  const batteryVolts = text.match(/(?:Battery|BAT)\s*[:=]?\s*(\d+(?:\.\d+)?)\s*V/i);
-  const gsm = text.match(/GSM(?:\s*Signal)?(?:\s*Level)?\s*[:=]?\s*([A-Za-z]+|\d+)/i);
-  const gps = text.match(/GPS\s*[:=]?\s*(ON|OFF|Fixed|Successful[^\s;]*)/i);
-
-  const ignitionOn = acc ? acc[1].toUpperCase() === 'ON' : null;
-  const externalVoltage = powerVolts ? Number(powerVolts[1]) : null;
-  let batteryLevel = batteryPct ? Math.min(100, Number(batteryPct[1])) : null;
-  if (batteryLevel === null && externalVoltage !== null && externalVoltage >= 10) {
-    batteryLevel = batteryPercentFromExternalVolts(externalVoltage);
-  } else if (batteryLevel === null && batteryVolts) {
-    const volts = Number(batteryVolts[1]);
-    if (volts >= 10) {
-      batteryLevel = batteryPercentFromExternalVolts(volts);
-    } else if (volts >= 3 && volts <= 4.5) {
-      // Wireless STATUS replies report cell voltage, e.g. Battery:4.23V
-      batteryLevel = volts >= 4.2 ? 100 : volts <= 3.3 ? 0 : Math.round(((volts - 3.3) / 0.9) * 100);
-    }
-  }
-
-  // A status reply with no battery reading must not print or store a null level.
-  if (batteryLevel === null && ignitionOn === null && externalVoltage === null) {
-    return null;
-  }
-
-  const gsmSignal = gsm ? gsmNameFromStatus(gsm[1]) : null;
-  const gpsTracking = gps ? !/^OFF$/i.test(gps[1]) : null;
-
-  let deviceState = await getDeviceState({ device_id: device.id });
-  if (!deviceState) {
-    deviceState = await createDeviceState({ device_id: device.id });
-  }
-
-  const updates = {
-    updated_at: new Date(),
-    heartbeat: {
-      ...(deviceState.heartbeat || {}),
-      statusReply: text,
-      received_at: new Date().toISOString()
-    }
-  };
-  if (ignitionOn !== null) updates.ignition = ignitionOn;
-  if (batteryLevel !== null) updates.battery_level = batteryLevel;
-  if (gsmSignal) updates.gsm_signal = gsmSignal;
-  if (gpsTracking !== null) updates.gps_tracking = gpsTracking;
-  if (externalVoltage !== null) {
-    updates.metadata = {
-      ...(deviceState.metadata || {}),
-      external_voltage: externalVoltage
-    };
-  }
-
-  await updateDeviceState(deviceState, updates);
-
-  if (batteryLevel === null) {
-    logger.info(`Login status applied without battery: deviceId=${deviceId} reply="${text}"`);
-    return updates;
-  }
-
-  console.log('\x1b[33m%s\x1b[0m', '--------------------------------------------------------------');
-  console.log('\x1b[33m%s\x1b[0m', 'HEARTBEAT DATA Received Device:----------->', deviceId);
-  console.log(
-    '\x1b[33m%s\x1b[0m',
-    'Battery Level:------->',
-    batteryLevel,
-    externalVoltage != null ? `(${externalVoltage}V)` : ''
-  );
-  console.log('\x1b[33m%s\x1b[0m', 'Ignition:------->', ignitionOn);
-  console.log('\x1b[33m%s\x1b[0m', 'GSM Signal:------->', gsmSignal);
-  console.log('\x1b[33m%s\x1b[0m', 'GPS Tracking:------->', gpsTracking);
-  console.log('\x1b[33m%s\x1b[0m', 'Status Reply:------->', text);
-  console.log('\x1b[33m%s\x1b[0m', 'HEARTBEAT DATA Received Device:----------->', deviceId);
-  console.log('\x1b[33m%s\x1b[0m', '--------------------------------------------------------------');
-
-  logger.info(`Login status applied: deviceId=${deviceId} battery=${batteryLevel} ignition=${ignitionOn}`);
-  return updates;
-};
-
 /**
  * Handle a GT06 command response (protocol 0x17).
  * Updates device_commands → status=acknowledged + stores device response text.
@@ -814,19 +703,11 @@ export const handleCommandResponse = async ({ deviceId, parsed }) => {
         `Command ack: deviceId=${deviceId} id=${record.id} flag=${serverFlag} status=acknowledged response="${responseText}"`
       );
     } else {
-      logger.info(
-        `Command ack: no open command for deviceId=${deviceId} flag=${serverFlag} response="${responseText}"`
-      );
+      logger.info(`Command ack: no open command for deviceId=${deviceId} flag=${serverFlag}`);
     }
 
-    // STATUS# / CHECK# reply after login carries the same fields as a heartbeat.
+    // Sync relay from device response text when recognizable
     if (responseText) {
-      await applyStatusReply({ deviceId, responseText });
-    }
-
-    // Sync relay from device response text when recognizable.
-    // HBT/TIMER/STATUS replies contain "ACC ON" / "ACC OFF" and are not relay results.
-    if (responseText && !/^\s*(HBT|TIMER|STATUS|PARAM|CHECK)\b/i.test(String(responseText)) && !/\b(HBT|TIMER)\s+ACC\b/i.test(String(responseText))) {
       const lower = String(responseText).toLowerCase();
       const isRelayOn = RELAY_ON_RESPONSES.some(r => lower.includes(r));
       const isRelayOff = RELAY_OFF_RESPONSES.some(r => lower.includes(r));

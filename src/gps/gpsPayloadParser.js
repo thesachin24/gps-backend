@@ -188,8 +188,6 @@ const LEAD_ACID_SOC = [
   [12.7, 100]
 ];
 
-export const batteryPercentFromExternalVolts = volts => leadAcidPercent(volts);
-
 const leadAcidPercent = volts => {
   if (!Number.isFinite(volts)) return null;
   const normalized = volts >= 20 && volts <= 32 ? volts / 2 : volts;

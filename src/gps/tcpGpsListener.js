@@ -1,6 +1,6 @@
 import net from 'net';
 import logger from '../config/logger';
-import { parseGpsPayload, buildGt06AckHex, buildGt06AddressResponsePacket, buildGt06CommandPacket } from './gpsPayloadParser';
+import { parseGpsPayload, buildGt06AckHex, buildGt06AddressResponsePacket } from './gpsPayloadParser';
 import { publishGpsToMqtt } from './mqttGpsPublisher';
 import {
   saveGpsLocation,
@@ -227,48 +227,6 @@ const buildBridgePayload = (deviceId, parsed, locationReverseGeocode) => ({
 //   },
 //   "ackHex":"787805130030c9fb0d0a"
 // }
-// These GT06/ET06 trackers store HBT,T1,T2# in minutes (1-300). Default is 3 / 5.
-// Sending 60 as if it were seconds sets a 60-minute heartbeat and the device goes quiet.
-const heartbeatMinutes = () => {
-  const value = Number(process.env.GPS_HEARTBEAT_MINUTES || 3);
-  if (!Number.isFinite(value)) return 3;
-  return Math.min(300, Math.max(1, Math.round(value)));
-};
-
-let loginCommandSerial = 1;
-const nextLoginSerial = () => {
-  loginCommandSerial = (loginCommandSerial % 0xffff) + 1;
-  return loginCommandSerial;
-};
-
-const writeDeviceCommand = (socket, command) => {
-  if (!socket || socket.destroyed || !socket.writable) return false;
-  const packet = buildGt06CommandPacket(command, nextLoginSerial());
-  socket.write(packet.buffer);
-  return true;
-};
-
-// After login ACK: restore the heartbeat interval in minutes, then ask for status.
-const scheduleLoginHeartbeatSetup = (socket, deviceId) => {
-  if (!socket || !deviceId || String(deviceId).startsWith('tcp_')) return;
-  const now = Date.now();
-  if (socket._gpsLoginSetupFor === deviceId && now - (socket._gpsLoginSetupAt || 0) < 15000) {
-    return;
-  }
-  socket._gpsLoginSetupFor = deviceId;
-  socket._gpsLoginSetupAt = now;
-
-  const minutes = heartbeatMinutes();
-  setTimeout(() => {
-    if (!writeDeviceCommand(socket, `HBT,${minutes},${minutes}#`)) return;
-    logger.info(`GPS login heartbeat interval sent deviceId=${deviceId} minutes=${minutes}`);
-    setTimeout(() => {
-      if (!writeDeviceCommand(socket, 'STATUS#')) return;
-      logger.info(`GPS login status request sent deviceId=${deviceId} cmd=STATUS#`);
-    }, 800);
-  }, 800);
-};
-
 const buildHeartbeatPayload = (deviceId, parsed) => ({
   device_id: deviceId,
   ignition: parsed?.heartbeat?.terminalInfoDecoded?.ignitionOn || null,
@@ -416,10 +374,6 @@ class GpsTcpListener {
     } else if (parsed?.ackHex) {
       socket.write(Buffer.from(parsed.ackHex, 'hex'));
       // logger.info(`GPS TCP ACK sent (${parsed.protocol || parsed.type}) to ${remote}`);
-    }
-
-    if (parsed?.protocol === 'login' && parsed?.imei) {
-      scheduleLoginHeartbeatSetup(socket, String(parsed.imei));
     }
   }
 
