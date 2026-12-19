@@ -204,6 +204,14 @@ export const saveHeartbeat = async ({ deviceId, parsed }) => {
       Date.now() - statusBatteryAt < 30 * 60 * 1000;
     const applyHeartbeatBattery = batteryLevel !== null && !hasFreshStatusBattery;
 
+
+    const terminalDecoded = parsed.heartbeat?.terminalInfoDecoded || {};
+    const oilElectricityCut = terminalDecoded.oilElectricityCut ?? null;
+    const charging = terminalDecoded.charging ?? null;
+    const heartbeatAlarmType = terminalDecoded.alarmType || 'normal';
+    const prevHeartbeatAlarm = deviceState.metadata?.terminal?.alarm_type || 'normal';
+
+    
     // Console to Terminal - Yellow Color Print
     console.log('\x1b[33m%s\x1b[0m', '--------------------------------------------------------------');
     console.log('\x1b[33m%s\x1b[0m', 'HEARTBEAT DATA Received Device:----------->', deviceId,);
@@ -220,15 +228,10 @@ export const saveHeartbeat = async ({ deviceId, parsed }) => {
     console.log('\x1b[33m%s\x1b[0m', 'Ignition:------->', ignitionOn);
     console.log('\x1b[33m%s\x1b[0m', 'GSM Signal:------->', gsmSignal);
     console.log('\x1b[33m%s\x1b[0m', 'GPS Tracking:------->', gpsTracking);
+    console.log('\x1b[33m%s\x1b[0m', 'Charging:------->', charging);
     console.log('\x1b[33m%s\x1b[0m', 'HEARTBEAT DATA Received Device:----------->', deviceId,);
     console.log('\x1b[33m%s\x1b[0m', '--------------------------------------------------------------');
     // Console to Terminal - Yellow Color Print
-
-    const terminalDecoded = parsed.heartbeat?.terminalInfoDecoded || {};
-    const oilElectricityCut = terminalDecoded.oilElectricityCut ?? null;
-    const charging = terminalDecoded.charging ?? null;
-    const heartbeatAlarmType = terminalDecoded.alarmType || 'normal';
-    const prevHeartbeatAlarm = deviceState.metadata?.terminal?.alarm_type || 'normal';
 
     const nextMetadata = {
       ...(deviceState.metadata || {}),
@@ -251,6 +254,7 @@ export const saveHeartbeat = async ({ deviceId, parsed }) => {
       ...(applyHeartbeatBattery ? { battery_level: batteryLevel } : {}),
       gsm_signal: gsmSignal,
       ignition: ignitionOn,
+      charging: charging,
       gps_tracking: gpsTracking,
       // Only update gps_fixed from heartbeat if no GPS packet has set it yet
       ...(deviceState.gps_fixed === null && gpsCourseValid !== null ? { gps_fixed: gpsCourseValid } : {}),
@@ -944,6 +948,9 @@ export const handleDeviceStatus = async ({ deviceId, parsed }) => {
     }
     if (status.terminalInfoDecoded?.ignitionOn !== undefined) {
       updates.ignition = status.terminalInfoDecoded.ignitionOn;
+    }
+    if (status.terminalInfoDecoded?.charging !== undefined) {
+      updates.charging = status.terminalInfoDecoded.charging;
     }
 
     await updateDeviceState(deviceState, updates);

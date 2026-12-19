@@ -17,7 +17,7 @@ export const getDeviceList = (filter, page, pageSize, order = []) =>
       {
         model: DeviceState,
         as: 'device_state',
-        attributes: ['latitude', 'longitude', 'speed', 'heading', 'ignition', 'relay_status', 'last_location_at', 'last_heartbeat_at', 'gsm_signal', 'battery_level', 'gps_fixed', 'satellites', 'gps_tracking', 'address', 'location']
+        attributes: ['latitude', 'longitude', 'speed', 'heading', 'ignition', 'relay_status', 'last_location_at', 'last_heartbeat_at', 'gsm_signal', 'battery_level', 'gps_fixed', 'satellites', 'gps_tracking', 'address', 'location', 'charging']
       },
       {
         model: DeviceAssetMap,
@@ -68,7 +68,7 @@ export const getDeviceById = filters =>
       {
         model: DeviceState,
         as: 'device_state',
-        attributes: ['latitude', 'longitude', 'speed', 'heading', 'ignition', 'relay_status', 'last_location_at', 'last_heartbeat_at', 'gsm_signal', 'battery_level', 'gps_fixed', 'satellites', 'gps_tracking', 'address', 'location', 'metadata']
+        attributes: ['latitude', 'longitude', 'speed', 'heading', 'ignition', 'relay_status', 'last_location_at', 'last_heartbeat_at', 'gsm_signal', 'battery_level', 'gps_fixed', 'satellites', 'gps_tracking', 'address', 'location', 'metadata', 'charging']
       },
       {
         model: DeviceAssetMap,

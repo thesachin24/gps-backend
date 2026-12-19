@@ -45,6 +45,11 @@ const DeviceState = sequelize.define(
       type: Sequelize.BOOLEAN,
       comment: 'ACC/ignition state from heartbeat terminalInfo bit 1'
     },
+    charging: {
+      allowNull: true,
+      type: Sequelize.BOOLEAN,
+      comment: 'Charging state from heartbeat terminalInfo bit 2'
+    },
     relay_status: {
       allowNull: true,
       type: Sequelize.BOOLEAN,
