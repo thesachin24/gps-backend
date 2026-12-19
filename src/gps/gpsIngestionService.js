@@ -197,8 +197,9 @@ export const saveHeartbeat = async ({ deviceId, parsed }) => {
     const statusBatteryAt = deviceState.metadata?.battery_updated_at
       ? new Date(deviceState.metadata.battery_updated_at).getTime()
       : 0;
+    const batterySource = deviceState.metadata?.battery_source || '';
     const hasFreshStatusBattery =
-      deviceState.metadata?.battery_source === 'status_reply' &&
+      String(batterySource).startsWith('status_reply') &&
       Number.isFinite(statusBatteryAt) &&
       Date.now() - statusBatteryAt < 30 * 60 * 1000;
     const applyHeartbeatBattery =
@@ -717,6 +718,34 @@ const gsmNameFromStatus = value => {
   return 'none';
 };
 
+/** Li-ion cell OCV → rough SoC when STATUS has volts but no %. */
+const LIION_SOC = [
+  [3.3, 0],
+  [3.5, 10],
+  [3.6, 20],
+  [3.7, 40],
+  [3.8, 55],
+  [3.9, 70],
+  [4.0, 85],
+  [4.1, 95],
+  [4.2, 100]
+];
+
+const batteryPercentFromCellVolts = volts => {
+  if (!Number.isFinite(volts)) return null;
+  if (volts >= 4.2) return 100;
+  if (volts <= 3.3) return 0;
+  for (let i = 1; i < LIION_SOC.length; i += 1) {
+    const [v0, p0] = LIION_SOC[i - 1];
+    const [v1, p1] = LIION_SOC[i];
+    if (volts <= v1) {
+      const t = (volts - v0) / (v1 - v0);
+      return Math.round(p0 + t * (p1 - p0));
+    }
+  }
+  return 100;
+};
+
 /**
  * Apply a STATUS# / CHECK# text reply to device_state.
  * Used right after login so battery and ignition are stored before the first 0x13 heartbeat.
@@ -727,7 +756,7 @@ const applyStatusReply = async ({ deviceId, responseText }) => {
   if (/^\s*(HBT|TIMER)\b/i.test(text) || /\b(HBT|TIMER)\s+ACC\b/i.test(text)) {
     return null;
   }
-  if (!/Battery|BAT\s*[:=]|Power\s*[:=]|Voltage\s*[:=]|GPRS|GSM/i.test(text)) {
+  if (!/Battery|BAT\s*[:=]|Power\s*[:=]|Voltage\s*[:=]|GPRS|GSM|NW\s*Signal/i.test(text)) {
     return null;
   }
 
@@ -735,18 +764,21 @@ const applyStatusReply = async ({ deviceId, responseText }) => {
   if (!device) return null;
 
   const acc = text.match(/\bACC\s*[:=]\s*(ON|OFF)\b/i) || text.match(/\bACC\s+(ON|OFF)\b/i);
-  // ET06 CHECK#: "Battery:4.00V,80%" — prefer the trailing % over voltage math
+  // Prefer device % when present ("Battery:4.00V,80%"); else estimate from volts.
   const batteryPct =
     text.match(/\bBattery\b[^;%]{0,40}?(\d{1,3})\s*%/i) ||
     text.match(/\bBAT\b[^;%]{0,40}?(\d{1,3})\s*%/i) ||
     text.match(/(\d{1,3})\s*%/);
   const powerVolts = text.match(/(?:External(?:\s*Power)?|Power|Voltage)\s*[:=]?\s*(\d+(?:\.\d+)?)\s*V/i);
   const batteryVolts = text.match(/\b(?:Battery|BAT)\b[^;%]{0,20}?(\d+(?:\.\d+)?)\s*V/i);
-  const gsm = text.match(/GSM(?:\s*Signal)?(?:\s*Level)?\s*[:=]?\s*([A-Za-z]+|\d+)/i);
-  const gps = text.match(/GPS\s*[:=]?\s*(ON|OFF|Fixed|Successful[^\s;]*)/i);
+  // Some firmwares say "GSM Signal Level", others "NW Signal Level"
+  const gsm =
+    text.match(/(?:GSM|NW)(?:\s*Signal)?(?:\s*Level)?\s*[:=]?\s*([A-Za-z]+|\d+)/i);
+  const gps = text.match(/GPS\s*[:=]?\s*(ON|OFF|Fixed|Unfixed|Successful[^\s;,]*)/i);
 
   const ignitionOn = acc ? acc[1].toUpperCase() === 'ON' : null;
   const externalVoltage = powerVolts ? Number(powerVolts[1]) : null;
+  let cellVoltage = null;
   let batteryLevel = batteryPct ? Math.min(100, Number(batteryPct[1])) : null;
   if (batteryLevel === null && externalVoltage !== null && externalVoltage >= 10) {
     batteryLevel = batteryPercentFromExternalVolts(externalVoltage);
@@ -755,9 +787,13 @@ const applyStatusReply = async ({ deviceId, responseText }) => {
     if (volts >= 10) {
       batteryLevel = batteryPercentFromExternalVolts(volts);
     } else if (volts >= 3 && volts <= 4.5) {
-      // Wireless STATUS replies report cell voltage, e.g. Battery:4.23V
-      batteryLevel = volts >= 4.2 ? 100 : volts <= 3.3 ? 0 : Math.round(((volts - 3.3) / 0.9) * 100);
+      // No % in reply — estimate SoC from Li-ion cell voltage (e.g. Battery:3.57V)
+      cellVoltage = volts;
+      batteryLevel = batteryPercentFromCellVolts(volts);
     }
+  } else if (batteryVolts) {
+    const volts = Number(batteryVolts[1]);
+    if (volts >= 3 && volts <= 4.5) cellVoltage = volts;
   }
 
   // A status reply with no battery reading must not print or store a null level.
@@ -766,7 +802,7 @@ const applyStatusReply = async ({ deviceId, responseText }) => {
   }
 
   const gsmSignal = gsm ? gsmNameFromStatus(gsm[1]) : null;
-  const gpsTracking = gps ? !/^OFF$/i.test(gps[1]) : null;
+  const gpsTracking = gps ? !/^(OFF|UNFIXED)$/i.test(gps[1]) : null;
 
   let deviceState = await getDeviceState({ device_id: device.id });
   if (!deviceState) {
@@ -788,11 +824,12 @@ const applyStatusReply = async ({ deviceId, responseText }) => {
 
   const meta = { ...(deviceState.metadata || {}) };
   if (externalVoltage !== null) meta.external_voltage = externalVoltage;
+  if (cellVoltage !== null) meta.battery_voltage = cellVoltage;
   if (batteryLevel !== null) {
-    meta.battery_source = 'status_reply';
+    meta.battery_source = batteryPct ? 'status_reply_pct' : 'status_reply_voltage';
     meta.battery_updated_at = new Date().toISOString();
   }
-  if (externalVoltage !== null || batteryLevel !== null) {
+  if (externalVoltage !== null || cellVoltage !== null || batteryLevel !== null) {
     updates.metadata = meta;
   }
 
