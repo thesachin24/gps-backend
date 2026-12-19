@@ -179,27 +179,10 @@ export const saveHeartbeat = async ({ deviceId, parsed }) => {
     // const relayStatus = parsed.heartbeat?.terminalInfoDecoded?.armed ?? null;
     const ignitionOn = parsed.heartbeat?.terminalInfoDecoded?.ignitionOn ?? null;
     const batteryLevel = parsed.heartbeat?.batteryLevel ?? null;
+    const batteryEncoding = parsed.heartbeat?.batteryEncoding ?? null;
     const externalVoltage = parsed.heartbeat?.externalVoltage ?? null;
     const gsmSignal = parsed.heartbeat?.gsmSignal ?? null;
     const gpsTracking = parsed.heartbeat?.terminalInfoDecoded?.gpsTracking ?? null;
-
-    // Console to Terminal - Yellow Color Print
-    console.log('\x1b[33m%s\x1b[0m', '--------------------------------------------------------------');
-    console.log('\x1b[33m%s\x1b[0m', 'HEARTBEAT DATA Received Device:----------->', deviceId,);
-    // console.log('\x1b[33m%s\x1b[0m', 'Relay Status:------->', relayStatus);
-    console.log(
-      '\x1b[33m%s\x1b[0m',
-      'Battery Level:------->',
-      batteryLevel,
-      externalVoltage != null ? `(${externalVoltage}V)` : ''
-    );
-    console.log('\x1b[33m%s\x1b[0m', 'Ignition:------->', ignitionOn);
-    console.log('\x1b[33m%s\x1b[0m', 'GSM Signal:------->', gsmSignal);
-    console.log('\x1b[33m%s\x1b[0m', 'GPS Tracking:------->', gpsTracking);
-    console.log('\x1b[33m%s\x1b[0m', 'HEARTBEAT DATA Received Device:----------->', deviceId,);
-    console.log('\x1b[33m%s\x1b[0m', '--------------------------------------------------------------');
-    // Console to Terminal - Yellow Color Print
-
 
     // gpsCourseValid from heartbeat is advisory only — overwritten by GPS packet data
     const gpsCourseValid = parsed.heartbeat?.terminalInfoDecoded?.gpsCourseValid ?? null;
@@ -208,31 +191,68 @@ export const saveHeartbeat = async ({ deviceId, parsed }) => {
     if (!deviceState) {
       deviceState = await createDeviceState({ device_id: device.id });
     }
+
+    // Heartbeat voltage is ET06 0–6 coarse steps (e.g. 5→90%). CHECK#/STATUS# % is precise.
+    // Do not let discrete steps overwrite a recent status_reply reading.
+    const statusBatteryAt = deviceState.metadata?.battery_updated_at
+      ? new Date(deviceState.metadata.battery_updated_at).getTime()
+      : 0;
+    const hasFreshStatusBattery =
+      deviceState.metadata?.battery_source === 'status_reply' &&
+      Number.isFinite(statusBatteryAt) &&
+      Date.now() - statusBatteryAt < 30 * 60 * 1000;
+    const applyHeartbeatBattery =
+      batteryLevel !== null &&
+      !(batteryEncoding === 'discrete_level' && hasFreshStatusBattery);
+
+    // Console to Terminal - Yellow Color Print
+    console.log('\x1b[33m%s\x1b[0m', '--------------------------------------------------------------');
+    console.log('\x1b[33m%s\x1b[0m', 'HEARTBEAT DATA Received Device:----------->', deviceId,);
+    console.log(
+      '\x1b[33m%s\x1b[0m',
+      'Battery Level:------->',
+      applyHeartbeatBattery ? batteryLevel : deviceState.battery_level,
+      externalVoltage != null ? `(${externalVoltage}V)` : '',
+      !applyHeartbeatBattery && batteryLevel !== null ? `(heartbeat discrete ${batteryLevel} ignored)` : ''
+    );
+    console.log('\x1b[33m%s\x1b[0m', 'Ignition:------->', ignitionOn);
+    console.log('\x1b[33m%s\x1b[0m', 'GSM Signal:------->', gsmSignal);
+    console.log('\x1b[33m%s\x1b[0m', 'GPS Tracking:------->', gpsTracking);
+    console.log('\x1b[33m%s\x1b[0m', 'HEARTBEAT DATA Received Device:----------->', deviceId,);
+    console.log('\x1b[33m%s\x1b[0m', '--------------------------------------------------------------');
+    // Console to Terminal - Yellow Color Print
+
     const terminalDecoded = parsed.heartbeat?.terminalInfoDecoded || {};
     const oilElectricityCut = terminalDecoded.oilElectricityCut ?? null;
     const charging = terminalDecoded.charging ?? null;
     const heartbeatAlarmType = terminalDecoded.alarmType || 'normal';
     const prevHeartbeatAlarm = deviceState.metadata?.terminal?.alarm_type || 'normal';
 
+    const nextMetadata = {
+      ...(deviceState.metadata || {}),
+      terminal: {
+        ...(deviceState.metadata?.terminal || {}),
+        charging,
+        oil_electricity_cut: oilElectricityCut,
+        defense_activated: terminalDecoded.defenseActivated ?? terminalDecoded.armed ?? null,
+        alarm_type: heartbeatAlarmType,
+        updated_at: new Date().toISOString()
+      }
+    };
+    if (applyHeartbeatBattery) {
+      nextMetadata.battery_source = batteryEncoding || 'heartbeat';
+      nextMetadata.battery_updated_at = new Date().toISOString();
+    }
+
     await updateDeviceState(deviceState, {
       heartbeat: heartbeatData,
-      ...(batteryLevel !== null ? { battery_level: batteryLevel } : {}),
+      ...(applyHeartbeatBattery ? { battery_level: batteryLevel } : {}),
       gsm_signal: gsmSignal,
       ignition: ignitionOn,
       gps_tracking: gpsTracking,
       // Only update gps_fixed from heartbeat if no GPS packet has set it yet
       ...(deviceState.gps_fixed === null && gpsCourseValid !== null ? { gps_fixed: gpsCourseValid } : {}),
-      metadata: {
-        ...(deviceState.metadata || {}),
-        terminal: {
-          ...(deviceState.metadata?.terminal || {}),
-          charging,
-          oil_electricity_cut: oilElectricityCut,
-          defense_activated: terminalDecoded.defenseActivated ?? terminalDecoded.armed ?? null,
-          alarm_type: heartbeatAlarmType,
-          updated_at: new Date().toISOString()
-        }
-      },
+      metadata: nextMetadata,
       last_heartbeat_at: new Date(),
       updated_at: new Date()
     });
@@ -715,9 +735,13 @@ const applyStatusReply = async ({ deviceId, responseText }) => {
   if (!device) return null;
 
   const acc = text.match(/\bACC\s*[:=]\s*(ON|OFF)\b/i) || text.match(/\bACC\s+(ON|OFF)\b/i);
-  const batteryPct = text.match(/(?:Battery|BAT)\s*[:=]?\s*(\d{1,3})\s*%/i);
+  // ET06 CHECK#: "Battery:4.00V,80%" — prefer the trailing % over voltage math
+  const batteryPct =
+    text.match(/\bBattery\b[^;%]{0,40}?(\d{1,3})\s*%/i) ||
+    text.match(/\bBAT\b[^;%]{0,40}?(\d{1,3})\s*%/i) ||
+    text.match(/(\d{1,3})\s*%/);
   const powerVolts = text.match(/(?:External(?:\s*Power)?|Power|Voltage)\s*[:=]?\s*(\d+(?:\.\d+)?)\s*V/i);
-  const batteryVolts = text.match(/(?:Battery|BAT)\s*[:=]?\s*(\d+(?:\.\d+)?)\s*V/i);
+  const batteryVolts = text.match(/\b(?:Battery|BAT)\b[^;%]{0,20}?(\d+(?:\.\d+)?)\s*V/i);
   const gsm = text.match(/GSM(?:\s*Signal)?(?:\s*Level)?\s*[:=]?\s*([A-Za-z]+|\d+)/i);
   const gps = text.match(/GPS\s*[:=]?\s*(ON|OFF|Fixed|Successful[^\s;]*)/i);
 
@@ -761,11 +785,15 @@ const applyStatusReply = async ({ deviceId, responseText }) => {
   if (batteryLevel !== null) updates.battery_level = batteryLevel;
   if (gsmSignal) updates.gsm_signal = gsmSignal;
   if (gpsTracking !== null) updates.gps_tracking = gpsTracking;
-  if (externalVoltage !== null) {
-    updates.metadata = {
-      ...(deviceState.metadata || {}),
-      external_voltage: externalVoltage
-    };
+
+  const meta = { ...(deviceState.metadata || {}) };
+  if (externalVoltage !== null) meta.external_voltage = externalVoltage;
+  if (batteryLevel !== null) {
+    meta.battery_source = 'status_reply';
+    meta.battery_updated_at = new Date().toISOString();
+  }
+  if (externalVoltage !== null || batteryLevel !== null) {
+    updates.metadata = meta;
   }
 
   await updateDeviceState(deviceState, updates);
@@ -776,18 +804,22 @@ const applyStatusReply = async ({ deviceId, responseText }) => {
   }
 
   console.log('\x1b[33m%s\x1b[0m', '--------------------------------------------------------------');
-  console.log('\x1b[33m%s\x1b[0m', 'HEARTBEAT DATA Received Device:----------->', deviceId);
+  console.log('\x1b[33m%s\x1b[0m', 'STATUS REPLY Applied Device:----------->', deviceId);
   console.log(
     '\x1b[33m%s\x1b[0m',
     'Battery Level:------->',
     batteryLevel,
     externalVoltage != null ? `(${externalVoltage}V)` : ''
   );
-  console.log('\x1b[33m%s\x1b[0m', 'Ignition:------->', ignitionOn);
+  console.log(
+    '\x1b[33m%s\x1b[0m',
+    'Ignition:------->',
+    ignitionOn !== null ? ignitionOn : deviceState.ignition,
+    ignitionOn === null ? '(unchanged)' : ''
+  );
   console.log('\x1b[33m%s\x1b[0m', 'GSM Signal:------->', gsmSignal);
   console.log('\x1b[33m%s\x1b[0m', 'GPS Tracking:------->', gpsTracking);
   console.log('\x1b[33m%s\x1b[0m', 'Status Reply:------->', text);
-  console.log('\x1b[33m%s\x1b[0m', 'HEARTBEAT DATA Received Device:----------->', deviceId);
   console.log('\x1b[33m%s\x1b[0m', '--------------------------------------------------------------');
 
   logger.info(`Login status applied: deviceId=${deviceId} battery=${batteryLevel} ignition=${ignitionOn}`);
