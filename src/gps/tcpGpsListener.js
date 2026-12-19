@@ -284,6 +284,7 @@ const buildHeartbeatPayload = (deviceId, parsed) => ({
   // alarm_byte: parsed?.heartbeat?.alarmByte ?? null,  // not used
   // language_byte: parsed?.heartbeat?.languageByte ?? null,
   last_heartbeat_at: new Date().toISOString(),
+  charging: parsed?.heartbeat?.terminalInfoDecoded?.charging || null,
   source: parsed?.protocol || 'heartbeat'
 });
 
