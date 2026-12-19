@@ -216,7 +216,7 @@ export const saveHeartbeat = async ({ deviceId, parsed }) => {
 
     await updateDeviceState(deviceState, {
       heartbeat: heartbeatData,
-      battery_level: batteryLevel,
+      ...(batteryLevel !== null ? { battery_level: batteryLevel } : {}),
       gsm_signal: gsmSignal,
       ignition: ignitionOn,
       gps_tracking: gpsTracking,
@@ -703,17 +703,21 @@ const gsmNameFromStatus = value => {
  */
 const applyStatusReply = async ({ deviceId, responseText }) => {
   const text = String(responseText || '');
-  if (!/ACC|Battery|GPRS|GSM|GPS|Power/i.test(text)) {
+  // HBT/TIMER replies contain "ACC ON" / "ACC OFF" but no battery. Do not treat them as status.
+  if (/^\s*(HBT|TIMER)\b/i.test(text) || /\b(HBT|TIMER)\s+ACC\b/i.test(text)) {
+    return null;
+  }
+  if (!/Battery|BAT\s*[:=]|Power\s*[:=]|Voltage\s*[:=]|GPRS|GSM/i.test(text)) {
     return null;
   }
 
   const device = await getDevice({ device_id: deviceId, is_active: true });
   if (!device) return null;
 
-  const acc = text.match(/ACC\s*[:=]?\s*(ON|OFF)/i);
-  const batteryPct = text.match(/Battery\s*[:=]?\s*(\d{1,3})\s*%/i);
+  const acc = text.match(/\bACC\s*[:=]\s*(ON|OFF)\b/i) || text.match(/\bACC\s+(ON|OFF)\b/i);
+  const batteryPct = text.match(/(?:Battery|BAT)\s*[:=]?\s*(\d{1,3})\s*%/i);
   const powerVolts = text.match(/(?:External(?:\s*Power)?|Power|Voltage)\s*[:=]?\s*(\d+(?:\.\d+)?)\s*V/i);
-  const batteryVolts = text.match(/Battery\s*[:=]?\s*(\d+(?:\.\d+)?)\s*V/i);
+  const batteryVolts = text.match(/(?:Battery|BAT)\s*[:=]?\s*(\d+(?:\.\d+)?)\s*V/i);
   const gsm = text.match(/GSM(?:\s*Signal)?(?:\s*Level)?\s*[:=]?\s*([A-Za-z]+|\d+)/i);
   const gps = text.match(/GPS\s*[:=]?\s*(ON|OFF|Fixed|Successful[^\s;]*)/i);
 
@@ -726,7 +730,15 @@ const applyStatusReply = async ({ deviceId, responseText }) => {
     const volts = Number(batteryVolts[1]);
     if (volts >= 10) {
       batteryLevel = batteryPercentFromExternalVolts(volts);
+    } else if (volts >= 3 && volts <= 4.5) {
+      // Wireless STATUS replies report cell voltage, e.g. Battery:4.23V
+      batteryLevel = volts >= 4.2 ? 100 : volts <= 3.3 ? 0 : Math.round(((volts - 3.3) / 0.9) * 100);
     }
+  }
+
+  // A status reply with no battery reading must not print or store a null level.
+  if (batteryLevel === null && ignitionOn === null && externalVoltage === null) {
+    return null;
   }
 
   const gsmSignal = gsm ? gsmNameFromStatus(gsm[1]) : null;
@@ -758,6 +770,11 @@ const applyStatusReply = async ({ deviceId, responseText }) => {
   }
 
   await updateDeviceState(deviceState, updates);
+
+  if (batteryLevel === null) {
+    logger.info(`Login status applied without battery: deviceId=${deviceId} reply="${text}"`);
+    return updates;
+  }
 
   console.log('\x1b[33m%s\x1b[0m', '--------------------------------------------------------------');
   console.log('\x1b[33m%s\x1b[0m', 'HEARTBEAT DATA Received Device:----------->', deviceId);
