@@ -319,7 +319,7 @@ class GpsTcpListener {
       const payload = buildBridgePayload(deviceId, parsed, { location, address });
       const topic = await getBridgeTopic(deviceId, 'location');
       publishGpsToMqtt(topic, payload);
-      console.log('PAYLOAD LOCATION:----------->', parsed, payload);
+      
       // Console to Terminal - Bright Cyan Color Print
       console.log('\x1b[96m%s\x1b[0m', '--------------------------------------------------------------');
       console.log('\x1b[96m%s\x1b[0m', 'LOCATION DATA Received Device:----------->', deviceId);
