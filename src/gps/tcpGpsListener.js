@@ -350,6 +350,8 @@ class GpsTcpListener {
       void saveHeartbeat({ deviceId, parsed });
       const payload = buildHeartbeatPayload(deviceId, parsed);
       const topic = await getBridgeTopic(deviceId, 'heartbeat');
+      console.log('\x1b[33m%s\x1b[0m', 'PUBLISHING HEARTBEAT PAYLOAD:------->', payload);
+      console.log('\x1b[33m%s\x1b[0m', 'TOPIC:------->', topic);
       publishGpsToMqtt(topic, payload);
     }
 
