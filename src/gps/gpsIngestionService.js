@@ -332,7 +332,18 @@ export const saveHeartbeat = async ({ deviceId, parsed }) => {
     }
     // Send push notification to the user
 
-    return heartbeatData;
+    // Effective snapshot for MQTT (keep false/0; keep last battery if this packet undecoded)
+    const effectiveBattery = applyHeartbeatBattery
+      ? batteryLevel
+      : deviceState.battery_level ?? batteryLevel;
+    return {
+      ...heartbeatData,
+      ignition: ignitionOn,
+      battery_level: effectiveBattery,
+      charging,
+      gsm_signal: gsmSignal,
+      gsm_signal_strength: parsed.heartbeat?.gsmSignalStrength ?? null
+    };
   } catch (error) {
     logger.error(`Failed to persist heartbeat for ${deviceId}: ${error.message}`);
     return null;

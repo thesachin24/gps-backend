@@ -273,20 +273,25 @@ const scheduleLoginHeartbeatSetup = (socket, deviceId) => {
   }, 800);
 };
 
-const buildHeartbeatPayload = (deviceId, parsed) => ({
-  device_id: deviceId,
-  ignition: parsed?.heartbeat?.terminalInfoDecoded?.ignitionOn || null,
-  // relay_status: parsed?.heartbeat?.terminalInfoDecoded?.armed || null,
-  battery_level: parsed?.heartbeat?.batteryLevel || null,
-  gsm_signal_strength: parsed?.heartbeat?.gsmSignalStrength || null,
-  gsm_signal: parsed?.heartbeat?.gsmSignal || null,
-  // alarm_language: parsed?.heartbeat?.alarmLanguage ?? null,
-  // alarm_byte: parsed?.heartbeat?.alarmByte ?? null,  // not used
-  // language_byte: parsed?.heartbeat?.languageByte ?? null,
-  last_heartbeat_at: new Date().toISOString(),
-  charging: parsed?.heartbeat?.terminalInfoDecoded?.charging || null,
-  source: parsed?.protocol || 'heartbeat'
-});
+/**
+ * Build MQTT heartbeat payload.
+ * Use ?? (not ||) so ignition/charging false and battery 0 are preserved.
+ * `fallback` = last known device_state when this packet omits a field.
+ */
+const buildHeartbeatPayload = (deviceId, parsed, fallback = {}) => {
+  const hb = parsed?.heartbeat;
+  const decoded = hb?.terminalInfoDecoded || {};
+  return {
+    device_id: deviceId,
+    ignition: decoded.ignitionOn ?? fallback.ignition ?? null,
+    battery_level: hb?.batteryLevel ?? fallback.battery_level ?? null,
+    gsm_signal_strength: hb?.gsmSignalStrength ?? fallback.gsm_signal_strength ?? null,
+    gsm_signal: hb?.gsmSignal ?? fallback.gsm_signal ?? null,
+    last_heartbeat_at: new Date().toISOString(),
+    charging: decoded.charging ?? fallback.charging ?? null,
+    source: parsed?.protocol || 'heartbeat'
+  };
+};
 
 class GpsTcpListener {
   constructor() {
@@ -346,9 +351,16 @@ class GpsTcpListener {
 
     // console.log('PARSED:----------->', parsed);
     if (parsed?.protocol === 'heartbeat') {
-      // console.log('HEARTBEAT RECEIVED:', parsed);
-      void saveHeartbeat({ deviceId, parsed });
-      const payload = buildHeartbeatPayload(deviceId, parsed);
+      // Persist first so MQTT can fall back to last known battery/ignition when
+      // this packet's voltage byte is undecodable (common while charging).
+      const persisted = await saveHeartbeat({ deviceId, parsed });
+      const payload = buildHeartbeatPayload(deviceId, parsed, {
+        ignition: persisted?.ignition,
+        battery_level: persisted?.battery_level,
+        charging: persisted?.charging,
+        gsm_signal: persisted?.gsm_signal,
+        gsm_signal_strength: persisted?.gsm_signal_strength
+      });
       const topic = await getBridgeTopic(deviceId, 'heartbeat');
       console.log('\x1b[33m%s\x1b[0m', 'PUBLISHING HEARTBEAT PAYLOAD:------->', payload);
       console.log('\x1b[33m%s\x1b[0m', 'TOPIC:------->', topic);

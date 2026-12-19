@@ -218,9 +218,16 @@ const decodeBattery = (level, extensionByte = null) => {
     const raw = ((level & 0x0f) << 8) | (extensionByte & 0xff);
     const volts = Math.round((raw / 10) * 10) / 10;
     const inPackRange = (volts >= 10 && volts <= 16) || (volts >= 20 && volts <= 32);
+    // While charging, some units report ~3–5V cell/USB rail instead of 12V pack.
+    let batteryLevel = null;
+    if (inPackRange) {
+      batteryLevel = leadAcidPercent(volts);
+    } else if (volts >= 3 && volts <= 5) {
+      batteryLevel = volts >= 4.2 ? 100 : volts <= 3.3 ? 0 : Math.round(((volts - 3.3) / 0.9) * 100);
+    }
     return {
       externalVoltage: volts,
-      batteryLevel: inPackRange ? leadAcidPercent(volts) : null,
+      batteryLevel,
       batteryEncoding: 'external_voltage'
     };
   }
@@ -234,9 +241,10 @@ const decodeBattery = (level, extensionByte = null) => {
     };
   }
 
-  // Wireless ADC for any value above the ET06 0–6 discrete range. 0xC8 (200) = 100%.
-  // Mid-range bytes (e.g. 78) are ADC counts, not "78%".
-  if (level <= 200) {
+  // Wireless ADC above ET06 0–6 discrete range. 0xC8 (200) = 100%.
+  // Mid-range bytes (e.g. 78) are ADC counts, not literal "78%".
+  // Values 201–239 still clamp to 100%; 0xF0–0xFF handled above as external.
+  if (level < 0xf0) {
     return {
       batteryLevel: Math.min(100, Math.round((level * 100) / 200)),
       batteryEncoding: 'liion_adc',
@@ -244,7 +252,6 @@ const decodeBattery = (level, extensionByte = null) => {
     };
   }
 
-  // Out of known range — do not invent a percentage.
   return { batteryLevel: null, batteryEncoding: 'unknown', externalVoltage: null };
 };
 
