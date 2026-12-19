@@ -750,7 +750,6 @@ const applyStatusReply = async ({ deviceId, responseText }) => {
   }
 
   const updates = {
-    last_heartbeat_at: new Date(),
     updated_at: new Date(),
     heartbeat: {
       ...(deviceState.heartbeat || {}),
@@ -815,7 +814,9 @@ export const handleCommandResponse = async ({ deviceId, parsed }) => {
         `Command ack: deviceId=${deviceId} id=${record.id} flag=${serverFlag} status=acknowledged response="${responseText}"`
       );
     } else {
-      logger.info(`Command ack: no open command for deviceId=${deviceId} flag=${serverFlag}`);
+      logger.info(
+        `Command ack: no open command for deviceId=${deviceId} flag=${serverFlag} response="${responseText}"`
+      );
     }
 
     // STATUS# / CHECK# reply after login carries the same fields as a heartbeat.
@@ -823,8 +824,9 @@ export const handleCommandResponse = async ({ deviceId, parsed }) => {
       await applyStatusReply({ deviceId, responseText });
     }
 
-    // Sync relay from device response text when recognizable
-    if (responseText) {
+    // Sync relay from device response text when recognizable.
+    // HBT/TIMER/STATUS replies contain "ACC ON" / "ACC OFF" and are not relay results.
+    if (responseText && !/^\s*(HBT|TIMER|STATUS|PARAM|CHECK)\b/i.test(String(responseText)) && !/\b(HBT|TIMER)\s+ACC\b/i.test(String(responseText))) {
       const lower = String(responseText).toLowerCase();
       const isRelayOn = RELAY_ON_RESPONSES.some(r => lower.includes(r));
       const isRelayOff = RELAY_OFF_RESPONSES.some(r => lower.includes(r));

@@ -227,10 +227,12 @@ const buildBridgePayload = (deviceId, parsed, locationReverseGeocode) => ({
 //   },
 //   "ackHex":"787805130030c9fb0d0a"
 // }
-const heartbeatSeconds = () => {
-  const value = Number(process.env.GPS_HEARTBEAT_SECONDS || 60);
-  if (!Number.isFinite(value)) return 60;
-  return Math.min(300, Math.max(10, Math.round(value)));
+// These GT06/ET06 trackers store HBT,T1,T2# in minutes (1-300). Default is 3 / 5.
+// Sending 60 as if it were seconds sets a 60-minute heartbeat and the device goes quiet.
+const heartbeatMinutes = () => {
+  const value = Number(process.env.GPS_HEARTBEAT_MINUTES || 3);
+  if (!Number.isFinite(value)) return 3;
+  return Math.min(300, Math.max(1, Math.round(value)));
 };
 
 let loginCommandSerial = 1;
@@ -246,8 +248,7 @@ const writeDeviceCommand = (socket, command) => {
   return true;
 };
 
-// After login ACK: set heartbeat interval, then ask for status so the first
-// heartbeat does not wait for the device default of about 3 minutes.
+// After login ACK: restore the heartbeat interval in minutes, then ask for status.
 const scheduleLoginHeartbeatSetup = (socket, deviceId) => {
   if (!socket || !deviceId || String(deviceId).startsWith('tcp_')) return;
   const now = Date.now();
@@ -257,17 +258,13 @@ const scheduleLoginHeartbeatSetup = (socket, deviceId) => {
   socket._gpsLoginSetupFor = deviceId;
   socket._gpsLoginSetupAt = now;
 
-  const seconds = heartbeatSeconds();
+  const minutes = heartbeatMinutes();
   setTimeout(() => {
-    if (!writeDeviceCommand(socket, `HBT,${seconds},${seconds}#`)) return;
-    logger.info(`GPS login heartbeat interval sent deviceId=${deviceId} seconds=${seconds}`);
+    if (!writeDeviceCommand(socket, `HBT,${minutes},${minutes}#`)) return;
+    logger.info(`GPS login heartbeat interval sent deviceId=${deviceId} minutes=${minutes}`);
     setTimeout(() => {
       if (!writeDeviceCommand(socket, 'STATUS#')) return;
       logger.info(`GPS login status request sent deviceId=${deviceId} cmd=STATUS#`);
-      setTimeout(() => {
-        if (!writeDeviceCommand(socket, 'CHECK#')) return;
-        logger.info(`GPS login status request sent deviceId=${deviceId} cmd=CHECK#`);
-      }, 800);
     }, 800);
   }, 800);
 };
