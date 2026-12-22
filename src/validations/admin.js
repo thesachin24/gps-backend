@@ -4,8 +4,51 @@
 import Joi from "joi";
 import { KYC_STATUS, LEAD_STATUS, ORDER_STATUS } from "../constants";
 import { user } from "./user";
+import { getDeviceInventory } from "../dao";
 
 export const admin = {
+  createHolder: {
+    body: {
+      holder_type: Joi.string().valid("DISTRIBUTOR", "DEALER").required(),
+      name: Joi.string().required(),
+      phone: Joi.string().required(),
+      address: Joi.string().optional(),
+      city: Joi.string().required(),
+      state: Joi.string().optional(),
+      pincode: Joi.string().optional(),
+      country: Joi.string().optional(),
+      locality: Joi.string().optional(),
+      latitude: Joi.number().optional(),
+      longitude: Joi.number().optional(),
+  }, 
+},
+  getHoldersList: {
+    query: {
+      search: Joi.string().optional().allow("", null),
+      page: Joi.number().optional(),
+      limit: Joi.number().optional(),
+      sortByName: Joi.string().optional(),
+    },
+  },
+  updateHolder: {
+    params: {
+      id: Joi.number().required(),
+    },
+    body: {
+      holder_type: Joi.string().valid("DISTRIBUTOR", "DEALER").optional(),
+      name: Joi.string().optional(),
+      phone: Joi.string().optional(),
+      address: Joi.string().optional(),
+      city: Joi.string().required(),
+      state: Joi.string().optional(),
+      pincode: Joi.string().optional(),
+      country: Joi.string().optional(),
+      locality: Joi.string().optional(),
+      latitude: Joi.number().optional(),
+      longitude: Joi.number().optional(),
+      status: Joi.string().valid("ACTIVE", "INACTIVE").optional(),
+    },
+  },
   updateUser: {
     body: {
       name: Joi.string().optional(),
@@ -41,6 +84,28 @@ export const admin = {
       page: Joi.number().optional(),
       limit: Joi.number().optional(),
       sortByName: Joi.string().optional(),
+    },
+  },
+  getDeviceInventory: {
+    query: {
+      search: Joi.string().optional().allow("", null),
+      page: Joi.number().optional(),
+      limit: Joi.number().optional(),
+      sortByName: Joi.string().optional(),
+      status: Joi.string().optional().allow("", null),
+      connection_type: Joi.string().optional().allow("", null),
+      device_id: Joi.string().optional().allow("", null),
+      sim_number: Joi.string().optional().allow("", null),
+    },
+  },
+  createDeviceInventory: {
+    body: {
+      device_id: Joi.number().required(),
+      sim_number: Joi.string().required(),
+      connection_type: Joi.string().optional().allow("", null),
+      holder_id: Joi.number().optional().allow("", null),
+      holder_type: Joi.string().optional().allow("", null),
+      status: Joi.string().optional().allow("", null),
     },
   },
   idOnly: {

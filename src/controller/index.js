@@ -9,3 +9,4 @@ export * from './eventController';
 export * from './deviceCommandController';
 export * from './paymentController';
 export * from './webhookController';
+export * from './adminController';

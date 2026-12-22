@@ -12,3 +12,5 @@ export * from './eventService';
 export * from './paymentService';
 export * from './orderService';
 export * from './webhookService';
+export * from './deviceInventoryService';
+export * from './holderService';

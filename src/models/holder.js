@@ -12,6 +12,66 @@ const Holder = sequelize.define(
       type: Sequelize.BIGINT,
     },
 
+    name: {
+      allowNull: true,
+      type: Sequelize.STRING,
+    },
+
+    phone: {
+      allowNull: false,
+      type: Sequelize.STRING,
+    },
+
+    address: {
+      allowNull: true,
+      type: Sequelize.STRING,
+    },
+
+    city: {
+      allowNull: false,
+      type: Sequelize.STRING,
+    },
+
+    state: {
+      allowNull: true,
+      type: Sequelize.STRING,
+    },
+
+    pincode: {
+      allowNull: true,
+      type: Sequelize.STRING,
+    },
+
+    country: {
+      allowNull: true,
+      type: Sequelize.STRING,
+      defaultValue: "India",
+    },
+
+    status: {
+      allowNull: false,
+      type: Sequelize.ENUM(
+        "ACTIVE",
+        "INACTIVE"
+      ),
+      defaultValue: "ACTIVE",
+    },
+
+    locality: {
+      allowNull: true,
+      type: Sequelize.STRING,
+    },
+
+    latitude: {
+      allowNull: true,
+      type: Sequelize.FLOAT,
+    },
+
+    longitude: {
+      allowNull: true,
+      type: Sequelize.FLOAT,
+    },
+
     holder_type: {
       allowNull: false,
       type: Sequelize.ENUM(
@@ -20,11 +80,6 @@ const Holder = sequelize.define(
         "DEALER",
         "CUSTOMER"
       ),
-    },
-
-    holder_id: {
-      allowNull: false,
-      type: Sequelize.BIGINT,
     },
 
     created_at: {

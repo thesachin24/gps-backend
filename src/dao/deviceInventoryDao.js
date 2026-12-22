@@ -10,11 +10,11 @@ export const getDeviceInventoryList = (filter, page, pageSize, order = []) => {
     limit: pageSize || PAGE_LIMIT,
     where: filter,
     order: order.length && [order],
-    include: [{
-      model: Holder,
-      attributes: HOLDER_FIELD,
-      required: true
-    }]
+    // include: [{
+    //   model: Holder,
+    //   attributes: HOLDER_FIELD,
+    //   required: true
+    // }]
   });
 };
 

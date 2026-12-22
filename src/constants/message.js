@@ -8,6 +8,8 @@ export const MESSAGE_CONSTANTS = Object.freeze({
   SOMETHING_WENT_WRONG: 'Something Went Wrong. Please try after sometime.',
   ACCESS_DENIED: `Access denied. You don't have rights to access this resource. `,
   SUCCESS: 'Request Completed Successfully',
+  HOLDER_CREATE_SUCCESS: 'Holder has been successfully created.',
+  HOLDER_ALREADY_EXISTS: 'Holder already exists.',
   /* message used in service folder*/
   INVALID_FILE_SIZE: 'File Size is Invalid.',
   INVALID_LOGIN_CREDENTIALS: 'Invalid login credentials.',
