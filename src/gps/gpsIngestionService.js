@@ -366,8 +366,10 @@ const _emitDeviceEvent = async ({ type, device, asset, telemetryPayload, metadat
   let notifyType = null;
   if(type === EVENT.OVERSPEED) {
     notifyType = NOTIFY.OVERSPEED;
-  } else if(type === EVENT.GEOFENCE_ENTER || type === EVENT.GEOFENCE_EXIT) {
-    notifyType = NOTIFY.GEOFENCE;
+  } else if(type === EVENT.GEOFENCE_ENTER) {
+    notifyType = NOTIFY.GEOFENCE_ENTER;
+  } else if(type === EVENT.GEOFENCE_EXIT) {
+    notifyType = NOTIFY.GEOFENCE_EXIT;
   } else if (
     type === EVENT.SOS ||
     type === EVENT.SHOCK ||

@@ -125,7 +125,8 @@ export const _notify = async (template, id, data) => {
             }
             _notifyAll(template, sendTo, to, tokens, variables, data.device_id)
             break;
-        case NOTIFY.GEOFENCE:
+        case NOTIFY.GEOFENCE_ENTER:
+        case NOTIFY.GEOFENCE_EXIT:
             sendTo = {
                 isPush: true
             }
