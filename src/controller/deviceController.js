@@ -64,6 +64,7 @@ export const createDevice = async (req, res) => {
     const created = await createDevices(body, user_id, 'USER');
     return res.status(CREATED).json(created);
   } catch (err) {
+    console.log(err);
     logger.error(err);
     return res.status(err.status || SERVER_ERROR).json({ ...err, message: err.message });
   }
