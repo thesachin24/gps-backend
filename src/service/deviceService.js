@@ -116,7 +116,15 @@ export const createDevices = async (payload, owner_id, owner_type) => {
 
   const { device_id, device_type, sim_number, name  } = deviceInventory;
   const existing = await getDeviceByDeviceIdIgnoreCase(device_id);
-  if (existing) {
+
+  if (existing && existing.owner_id === owner_id) {
+    return {
+      message: MESSAGE_CONSTANTS.DEVICE_ALREADY_EXISTS_WITH_SAME_OWNER,
+      data: existing
+    };
+  }
+  
+  if (existing & existing.owner_id !== owner_id) {
     throw new CustomError(CONFLICT, MESSAGE_CONSTANTS.DEVICE_ALREADY_EXISTS);
   }
 

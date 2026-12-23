@@ -191,6 +191,7 @@ export const MESSAGE_CONSTANTS = Object.freeze({
     DEVICE_DELETE_SUCCESS: 'Device has been successfully deleted.',
     DEVICE_NOT_FOUND: 'Device not found.',
     DEVICE_ALREADY_EXISTS: 'Device already exists.',
+    DEVICE_ALREADY_EXISTS_WITH_SAME_OWNER: 'Device already exists with same owner. No changes made.',
     DEVICE_NOT_ACTIVE: 'Device is not active.',
     DEVICE_NOT_OWNER: 'Device is not owned by you.',
     DEVICE_NOT_OWNER_TYPE: 'Device is not owned by you.',
@@ -199,7 +200,7 @@ export const MESSAGE_CONSTANTS = Object.freeze({
     DEVICE_UNASSIGNED_FROM_ASSET: 'Device has been successfully unassigned from the asset.',
 
     /* Device Inventory */
-    DEVICE_INVENTORY_NOT_FOUND: 'Device Inventory not found.',
+    DEVICE_INVENTORY_NOT_FOUND: 'We couldn’t find this device in our inventory. Please scan a different device or contact your administrator for assistance.',
 
     /* Geofence */
     GEOFENCE_CREATE_SUCCESS: 'Geofence has been successfully created.',
