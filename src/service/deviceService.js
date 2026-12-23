@@ -151,6 +151,7 @@ export const createDevices = async (payload, owner_id, owner_type) => {
       data: created
     };
   } catch (err) {
+    console.log(err);
     if (err.name === 'SequelizeUniqueConstraintError') {
       throw new CustomError(CONFLICT, MESSAGE_CONSTANTS.DEVICE_ALREADY_EXISTS);
     }
